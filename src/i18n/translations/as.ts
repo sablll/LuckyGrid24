@@ -1,0 +1,156 @@
+import { TranslationDictionary } from '../types';
+
+export const as: TranslationDictionary = {
+  // Brand & Top Header
+  'brand.name': 'MY INDIA LOTTERY',
+  'brand.tagline': 'শেহতীয়া লটাৰী ফলাফল আৰু সংৰক্ষণাগাৰ',
+  'topbar.independent': 'স্বতন্ত্ৰ লটাৰী ফলাফল প’ৰ্টেল • দৈনিক ড্ৰ আপডেট',
+  'topbar.crossChecked': 'চৰকাৰী উৎসৰ দ্বাৰা সত্যাপন কৰা ফলাফল',
+  'topbar.act': 'লটাৰিজ (নিয়ন্ত্ৰণ) আইন, ১৯৯৮',
+
+  // Navigation
+  'nav.home': 'ঘৰ (Home)',
+  'nav.lotterySambad': 'লটাৰী সংবাদ',
+  'nav.dearLottery': 'ডিয়াৰ লটাৰী',
+  'nav.allResults': 'সকলো ফলাফল',
+  'nav.states': 'ৰাজ্যসমূহ',
+  'nav.oldResults': 'পুৰণি ফলাফল',
+  'nav.timingsGuide': 'সময়সূচী নিৰ্দেশিকা',
+  'nav.search': 'সন্ধান কৰক',
+  'nav.verifyTicket': 'টিকট পৰীক্ষা কৰক',
+  'nav.checkWinningNumber': 'বিজয়ী টিকট নম্বৰ পৰীক্ষা',
+  'nav.chooseLanguage': 'ভাষা বাছক',
+
+  // Hero & Search
+  'hero.badge': 'স্বতন্ত্ৰ তথ্য প’ৰ্টেল • দৈনিক লাইভ ড্ৰ',
+  'hero.title': 'আজিৰ সৰ্বভাৰতীয় লটাৰী ফলাফল',
+  'hero.subtitle': 'মাই ইণ্ডিয়া লটাৰী • ৰাজ্যভিত্তিক ফলাফল আৰু সময়সূচী',
+  'hero.description': 'নাগালেণ্ড ডিয়াৰ (দুপৰীয়া ১ বজা, সন্ধিয়া ৬ বজা, ৰাতি ৮ বজা), কেৰেলা (দুপৰীয়া ৩ বজা), ছিকিম আৰু পঞ্জাৱৰ লাইভ ফলাফল। চৰকাৰী গেজেটৰ দ্বাৰা প্ৰত্যক্ষভাৱে সত্যাপন কৰা।',
+  'hero.searchPlaceholder': 'লটাৰীৰ নাম বা টিকট নম্বৰ দিয়ক',
+  'hero.searchButton': 'ফলাফল সন্ধান',
+  'hero.verifyButton': 'টিকট পৰীক্ষা',
+  'hero.quickStateTitle': 'ভাৰতৰ বৈধ ৰাজ্যিক লটাৰীসমূহ:',
+
+  // Results Section
+  'results.latestTitle': 'শেহতীয়া লটাৰী ফলাফল',
+  'results.latestSubtitle': 'চৰকাৰী গেজেট অনুসৰি লাইভ আপডেট কৰা বিজয়ী নম্বৰ।',
+  'results.syncButton': 'অফিচিয়েল ফলাফল সংমিশ্ৰণ কৰক',
+  'results.syncing': 'সংযোগ হৈ আছে...',
+  'results.allLatestButton': 'আজিৰ সকলো ফলাফল',
+  'results.drawNumber': 'ড্ৰ #{number}',
+  'results.gazetteImage': 'গেজেট ছবি',
+  'results.officialBadge': 'অফিচিয়েল',
+  'results.ticketPrice': 'টিকট: {price}',
+  'results.seriesLabel': 'শ্ৰেণী:',
+  'results.firstPrizeJackpot': 'প্ৰথম পুৰস্কাৰ (জেকপট)',
+  'results.consolationPrize': 'সান্ত্বনা পুৰস্কাৰ: {amount}',
+  'results.consolationNote': '(একে ৫/৬ টা সংখ্যা)',
+  'results.otherPrizes': 'অন্যান্য বিজয়ী পুৰস্কাৰ:',
+  'results.verifyTicketAction': 'টিকট পৰীক্ষা',
+  'results.fullResult': 'সম্পূৰ্ণ ফলাফল',
+  'results.viewGazette': 'অফিচিয়েল গেজেট কপি',
+  'results.sourceLabel': 'অফিচিয়েল উৎস',
+  'results.disclaimerNote': 'এই ৱেবছাইটটোৱে কেৱল তথ্যৰ বাবে স্বতন্ত্ৰভাৱে প্ৰকাশ কৰে। চৰকাৰী গেজেটৰ সৈতে মিলাই নিশ্চিত কৰক।',
+  'results.noResultsToday': 'আজিৰ বাবে এতিয়ালৈকে কোনো নতুন ফলাফল নাই। চৰকাৰী ড্ৰ সম্পন্ন হোৱাৰ লগে লগে ইয়াত প্ৰকাশ পাব।',
+
+  // Verification Statuses
+  'status.verifiedOfficial': 'সত্যাপিত অফিচিয়েল ফলাফল',
+  'status.provisional': 'অস্থায়ী (যাচাই প্ৰক্ৰিয়াধীন)',
+  'status.unverified': 'অসত্যাপিত',
+
+  // Upcoming Draws Section
+  'draws.upcomingTitle': 'আসন্ন ড্ৰসমূহ',
+  'draws.upcomingSubtitle': 'ভাৰতৰ বিভিন্ন ৰাজ্যিক লটাৰীৰ নিৰ্ধাৰিত সময়সূচী।',
+  'draws.officialScheduleBadge': 'অফিচিয়েল দৈনিক সময়সূচী',
+  'draws.frequencyDaily': 'দৈনিক ড্ৰ',
+  'draws.frequencyWeekly': 'সাপ্তাহিক ড্ৰ',
+  'draws.frequencyBumper': 'বাম্পাৰ / উৎসৱৰ ড্ৰ',
+  'draws.viewDraws': 'সময়সূচী চাওক',
+
+  // States Section
+  'states.sectionTitle': 'ৰাজ্যিক লটাৰী তথ্য',
+  'states.sectionSubtitle': '১৯৯৮ চনৰ কেন্দ্ৰীয় আইনৰ অধীনত পৰিচালিত আইনী চৰকাৰী লটাৰী।',
+  'states.viewAllButton': 'সকলো নিৰ্দেশিকা চাওক',
+  'states.established': 'প্ৰতিষ্ঠিত: {year}',
+  'states.schemesCount': '{count} টা দৈনিক আঁচনি',
+  'states.drawTimes': 'ড্ৰ সময়: {times}',
+  'states.legalNotice': 'কেন্দ্ৰীয় লটাৰী আইন ১৯৯৮ ৰ দফা ৪ ৰ অধীনত অনুমোদিত।',
+
+  // Ticket Checker Modal
+  'checker.modalTitle': 'অফিচিয়েল টিকট পৰীক্ষণ সঁজুলি',
+  'checker.modalSubtitle': 'গেজেটৰ বিজয়ী তালিকাৰ সৈতে আপোনাৰ টিকট নম্বৰটো মিলাই চাওক।',
+  'checker.ticketLabel': 'টিকট নম্বৰ দিয়ক',
+  'checker.ticketPlaceholder': 'যেনে: 74A 12345 বা 12345',
+  'checker.stateLabel': 'ৰাজ্য বাছক',
+  'checker.allStates': 'সকলো ৰাজ্য',
+  'checker.targetDrawOnly': 'কেৱল নিৰ্বাচিত ড্ৰ পৰীক্ষা কৰক',
+  'checker.verifyButton': 'নম্বৰ পৰীক্ষা কৰক',
+  'checker.verifying': 'গেজেটৰ সৈতে মিলোৱা হৈছে...',
+  'checker.resultFound': 'অভিনন্দন! বিজয়ী নম্বৰ পোৱা গৈছে',
+  'checker.resultNotFound': 'এই ড্ৰ-ত কোনো বিজয়ী নম্বৰ নাই',
+  'checker.congratsMessage': 'আপোনাৰ টিকট এটা অফিচিয়েল পুৰস্কাৰ শ্ৰেণীৰ সৈতে মিলি গৈছে!',
+  'checker.notFoundMessage': 'এই নম্বৰটো নিৰ্বাচিত ড্ৰৰ বিজয়ী তালিকাত পোৱা নগ’ল।',
+  'checker.claimReminder': 'সতৰ্কতা: পুৰস্কাৰপ্ৰাপ্ত টিকট কেৱল চৰকাৰী নিৰ্দেশনালয় বা বেংকত জমা দিয়ক।',
+  'checker.close': 'বন্ধ কৰক',
+
+  // Common UI States
+  'common.loading': 'অফিচিয়েল লটাৰী তথ্য লোড হৈ আছে...',
+  'common.loadingSub': 'চৰকাৰী গেজেট চাৰ্ভাৰৰ সৈতে সংযোগ কৰা হৈছে...',
+  'common.errorTitle': 'তথ্য লোড কৰাত ব্যৰ্থ হ’ল',
+  'common.errorMessage': 'চাৰ্ভাৰৰ সৈতে সংযোগ স্থাপনত সমস্যা হৈছে।',
+  'common.retry': 'পুনৰ চেষ্টা কৰক',
+  'common.emptyTitle': 'কোনো তথ্য পোৱা নগ’ল',
+  'common.emptyMessage': 'অনুগ্ৰহ কৰি অন্য ৰাজ্য নিৰ্বাচন কৰক বা ফিল্টাৰ আতৰাওক।',
+  'common.clearFilters': 'সকলো ফিল্টাৰ আতৰাওক',
+  'common.search': 'সন্ধান',
+  'common.filterByDate': 'তাৰিখ অনুসৰি',
+  'common.back': 'পিছলৈ',
+  'common.backToResults': 'ফলাফললৈ ঘূৰি যাওক',
+  'common.all': 'সকলো',
+  'common.viewAll': 'সকলো চাওক',
+  'common.download': 'গেজেট PDF ডাউনলোড',
+  'common.independentNotice': 'উৎস: অফিচিয়েল লটাৰী গেজেট। এই ছাইটটোৱে তথ্যৰ বাবে স্বতন্ত্ৰভাৱে প্ৰকাশ কৰে।',
+
+  // Legal & Informational Pages
+  'legal.aboutTitle': 'মাই ইণ্ডিয়া লটাৰীৰ বিষয়ে',
+  'legal.aboutSub': 'চৰকাৰী গেজেটৰ পৰা সত্যাপন কৰি তথ্য প্ৰদান কৰা এটা স্বতন্ত্ৰ ৱেবছাইট।',
+  'legal.editorialTitle': 'সম্পাদকীয় নীতি আৰু সত্যাপন পদ্ধতি',
+  'legal.disclaimerTitle': 'আইনী অস্বীকৃতি (Disclaimer)',
+  'legal.privacyTitle': 'গোপনীয়তা নীতি (Privacy Policy)',
+  'legal.termsTitle': 'নিয়ম আৰু চৰ্তাৱলী (Terms)',
+  'legal.contactTitle': 'যোগাযোগ কৰক',
+  'legal.contactSub': 'কোনো সংশোধনী বা প্ৰশ্ন থাকিলে আমাৰ সম্পাদকীয় ডেস্কৰ সৈতে যোগাযোগ কৰক।',
+  'legal.nonAffiliation': 'মাই ইণ্ডিয়া লটাৰী এটা স্বতন্ত্ৰ প’ৰ্টেল। চৰকাৰ বা কোনো লটাৰী বিভাগৰ সৈতে ইয়াৰ কোনো সম্পৰ্ক নাই।',
+  'legal.eighteenPlus': 'অংশগ্ৰহণ কেৱল ১৮ বছৰ বা তাতকৈ অধিক বয়সৰ ব্যক্তিৰ বাবে আইনীভাৱে স্বীকৃত।',
+
+  // Footer
+  'footer.independentSummary': 'ভাৰতীয় ৰাজ্যিক লটাৰী ফলাফলৰ বাবে স্বতন্ত্ৰ তথ্য প’ৰ্টেল। চৰকাৰী গেজেটৰ সৈতে সত্যাপিত।',
+  'footer.quickLinks': 'দ্ৰুত নেভিগেচন',
+  'footer.legalTitle': 'আইন আৰু অনুশাসন',
+  'footer.statesTitle': 'ৰাজ্যিক লটাৰীসমূহ',
+  'footer.cookieSettings': 'কুকি ছেটিংছ',
+  'footer.copyright': '© {year} My India Lottery. সৰ্বস্বত্ব সংৰক্ষিত। কেৱল তথ্যৰ উদ্দেশ্যে।',
+
+  // Cookie Consent
+  'cookie.bannerTitle': 'কুকি আৰু গোপনীয়তা স্বচ্ছতা',
+  'cookie.bannerText': 'ৱেবছাইটৰ সঠিক কাৰ্যক্ষমতাৰ বাবে আমি কুকিজ ব্যৱহাৰ কৰোঁ। আপুনি যিকোনো সময়তে পছন্দ সলনি কৰিব পাৰে।',
+  'cookie.acceptAll': 'সকলো গ্ৰহণ কৰক',
+  'cookie.essentialOnly': 'কেৱল প্ৰয়োজনীয়',
+  'cookie.customize': 'পছন্দ সলনি কৰক',
+  'cookie.modalTitle': 'কুকি পছন্দসমূহ',
+  'cookie.essentialLabel': 'অত্যাৱশ্যকীয় (সদায় সক্ৰিয়)',
+  'cookie.essentialDesc': 'সুৰক্ষা আৰু ভাষা নিৰ্বাচনৰ বাবে অপৰিহাৰ্য।',
+  'cookie.analyticsLabel': 'এনালাইটিক্স',
+  'cookie.analyticsDesc': 'ৱেবছাইটৰ অভিজ্ঞতা উন্নত কৰাত সহায় কৰে।',
+  'cookie.advertisingLabel': 'বিজ্ঞাপন',
+  'cookie.advertisingDesc': 'বিনামূলীয়া সেৱা অব্যাহত ৰখাত সহায়ক।',
+  'cookie.savePreferences': 'পছন্দ সংৰক্ষণ কৰক',
+
+  // Language Selector UI
+  'lang.title': 'ৱেবছাইটৰ ভাষা নিৰ্বাচন কৰক',
+  'lang.subtitle': 'মেনু আৰু ফলাফলৰ বাবে আপোনাৰ ভাষা বাছক।',
+  'lang.searchPlaceholder': 'ভাষা বিচাৰক...',
+  'lang.note': 'আপোনাৰ পছন্দ ভৱিষ্যতৰ বাবে সংৰক্ষিত থাকিব। লটাৰী নম্বৰসমূহ অপৰিৱৰ্তিত থাকিব।',
+  'lang.current': 'বৰ্তমান',
+  'lang.fallbackNotice': 'প্ৰস্তুত ভাষা: স্থানীয় লিপিত প্ৰাথমিক তথ্য উপলব্ধ।'
+};

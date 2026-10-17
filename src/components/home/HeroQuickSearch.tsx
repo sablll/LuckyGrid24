@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
-import { Search, MapPin, Sparkles, CheckCircle2, ArrowRight } from 'lucide-react';
+import { Search, MapPin, Sparkles, ArrowRight } from 'lucide-react';
+import { useTranslation } from '../../i18n/LanguageContext';
 
 interface HeroQuickSearchProps {
   onSearch?: (query: string) => void;
@@ -11,10 +12,10 @@ interface HeroQuickSearchProps {
 export const HeroQuickSearch: React.FC<HeroQuickSearchProps> = ({
   onSearch,
   onSearchSubmit,
-  onSelectState,
-  onOpenChecker
+  onSelectState
 }) => {
   const [searchInput, setSearchInput] = useState('');
+  const { t } = useTranslation();
 
   const handleSearchSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -49,14 +50,21 @@ export const HeroQuickSearch: React.FC<HeroQuickSearchProps> = ({
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
         {/* Main Title Section */}
         <div className="text-center space-y-2">
+          <div className="inline-flex items-center gap-2 bg-blue-50 border border-blue-200 px-3.5 py-1 rounded-full text-xs font-bold text-blue-900 mb-1">
+            <Sparkles className="w-3.5 h-3.5 text-blue-600" />
+            <span>{t('hero.badge', 'Independent Informational Portal • Daily Live Draws')}</span>
+          </div>
           <h1 className="text-3xl sm:text-5xl font-black text-blue-900 tracking-tight uppercase">
-            MY INDIA LOTTERY
+            {t('hero.title', 'All India Lottery Result Today')}
           </h1>
-          <p className="text-lg sm:text-2xl font-bold text-blue-600">
-            Latest Lottery Results
+          <p className="text-base sm:text-xl font-bold text-blue-700">
+            {t('hero.subtitle', 'My India Lottery • State-Wise Draw Results, Timings & Archives')}
           </p>
-          <p className="text-xs sm:text-sm text-slate-600 max-w-xl mx-auto pt-1 font-medium">
-            Daily winning numbers cross-checked with official State Government Gazettes across India.
+          <p className="text-xs sm:text-sm text-slate-600 max-w-2xl mx-auto pt-1 font-medium leading-relaxed">
+            {t(
+              'hero.description',
+              'Live winning numbers for Kerala (3 PM), Nagaland Dear (1 PM, 6 PM, 8 PM), Sikkim, and Punjab. Cross-checked with official State Government Gazettes across authorized legal states.'
+            )}
           </p>
         </div>
 
@@ -68,7 +76,7 @@ export const HeroQuickSearch: React.FC<HeroQuickSearchProps> = ({
                 type="text"
                 value={searchInput}
                 onChange={(e) => setSearchInput(e.target.value)}
-                placeholder="Search Lottery / Ticket Number"
+                placeholder={t('hero.searchPlaceholder', 'Search Lottery / Ticket Number')}
                 className="w-full h-14 pl-4 pr-4 bg-white border-2 border-blue-600 rounded-lg text-slate-900 text-base sm:text-lg font-semibold placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-700 shadow-xs"
               />
             </div>
@@ -77,12 +85,14 @@ export const HeroQuickSearch: React.FC<HeroQuickSearchProps> = ({
               className="h-14 px-8 bg-blue-600 hover:bg-blue-700 active:bg-blue-800 text-white font-extrabold text-base sm:text-lg rounded-lg transition-colors uppercase tracking-wider flex items-center justify-center gap-2 shadow-sm cursor-pointer"
             >
               <Search className="w-5 h-5" />
-              <span>SEARCH</span>
+              <span>{t('common.search', 'SEARCH')}</span>
             </button>
           </form>
           
           <div className="flex items-center justify-center gap-4 mt-3 text-xs sm:text-sm font-semibold text-slate-600">
-            <span>Examples: <button type="button" onClick={() => handleQuickClick('Fifty Fifty')} className="text-blue-700 underline hover:text-blue-900">Fifty Fifty</button>, <button type="button" onClick={() => handleQuickClick('Dear')} className="text-blue-700 underline hover:text-blue-900">Dear Morning</button>, or enter ticket number like <button type="button" onClick={() => handleQuickClick('892341')} className="text-blue-700 underline hover:text-blue-900">892341</button></span>
+            <span>
+              Examples: <button type="button" onClick={() => handleQuickClick('Fifty Fifty')} className="text-blue-700 underline hover:text-blue-900">Fifty Fifty</button>, <button type="button" onClick={() => handleQuickClick('Dear')} className="text-blue-700 underline hover:text-blue-900">Dear Morning</button>, or enter ticket number like <button type="button" onClick={() => handleQuickClick('892341')} className="text-blue-700 underline hover:text-blue-900">892341</button>
+            </span>
           </div>
         </div>
 
@@ -91,7 +101,7 @@ export const HeroQuickSearch: React.FC<HeroQuickSearchProps> = ({
           <div className="flex items-center justify-between pb-2 border-b-2 border-blue-600">
             <h2 className="text-lg sm:text-xl font-black text-blue-900 uppercase tracking-tight flex items-center gap-2">
               <MapPin className="w-5 h-5 text-blue-600" />
-              Select State for Results
+              {t('hero.quickStateTitle', 'Select State for Results')}
             </h2>
             <span className="text-xs sm:text-sm font-bold text-blue-700 bg-blue-50 px-3 py-1 rounded-md border border-blue-200">
               10 State Lotteries

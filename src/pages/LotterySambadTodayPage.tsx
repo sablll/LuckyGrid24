@@ -5,7 +5,10 @@ import { LotteryCard } from '../components/lottery/LotteryCard';
 import { LoadingState } from '../components/common/LoadingState';
 import { ErrorState } from '../components/common/ErrorState';
 import { SEOHead } from '../components/common/SEOHead';
+import { IndependentResultNotice } from '../components/common/IndependentResultNotice';
+import { Breadcrumbs } from '../components/common/Breadcrumbs';
 import { buildBreadcrumbSchema } from '../utils/seoHelpers';
+import { useTranslation } from '../i18n/LanguageContext';
 import {
   Calendar,
   Clock,
@@ -33,6 +36,7 @@ export const LotterySambadTodayPage: React.FC<LotterySambadTodayPageProps> = ({
   onOpenChecker,
   onNavigate
 }) => {
+  const { t } = useTranslation();
   const [results, setResults] = useState<LotteryResult[]>([]);
   const [upcoming, setUpcoming] = useState<UpcomingDraw[]>([]);
   const [loading, setLoading] = useState(true);
@@ -99,8 +103,8 @@ export const LotterySambadTodayPage: React.FC<LotterySambadTodayPageProps> = ({
   ];
 
   const breadcrumbs = [
-    { name: 'Home', url: '/' },
-    { name: 'Lottery Sambad Today', url: '/lottery-sambad-today' }
+    { name: t('nav.home', 'Home'), url: '/' },
+    { name: t('nav.lotterySambad', 'Lottery Sambad Today'), url: '/lottery-sambad-today' }
   ];
 
   const jsonLd = {
@@ -121,11 +125,13 @@ export const LotterySambadTodayPage: React.FC<LotterySambadTodayPageProps> = ({
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
       <SEOHead
-        title={`Lottery Sambad Result Today (${formattedToday}) | 1 PM, 6 PM, 8 PM Live Draw`}
+        title={`Lottery Sambad Result Today (${formattedToday}) | 1 PM, 6 PM, 8 PM Live Winning Numbers`}
         description={`Check Lottery Sambad today result for 1:00 PM, 6:00 PM, and 8:00 PM draws (${formattedToday}). Verified 1st prize ₹1 Crore winning numbers and official PDF gazette download.`}
         jsonLd={jsonLd}
         url="https://myindialottery.online/lottery-sambad-today"
       />
+
+      <Breadcrumbs items={breadcrumbs} onNavigate={onNavigate} />
 
       {/* Page Header */}
       <div className="bg-white border-2 border-blue-600 rounded-lg p-6 sm:p-8 relative overflow-hidden shadow-xs space-y-4">
@@ -162,7 +168,7 @@ export const LotterySambadTodayPage: React.FC<LotterySambadTodayPageProps> = ({
             Lottery Sambad Result Today
           </h1>
           <p className="text-sm sm:text-base text-slate-600 font-medium mt-1 max-w-3xl">
-            Live winning numbers for daily <strong>1:00 PM Dear Morning</strong>, <strong>6:00 PM Dear Day</strong>, and <strong>8:00 PM Dear Evening</strong> draws. Authenticated directly from official state directorates and published state gazettes.
+            Live winning numbers for daily <strong>1:00 PM Dear Morning</strong>, <strong>6:00 PM Dear Day</strong>, and <strong>8:00 PM Dear Evening</strong> draws. Cross-checked against publicly available official state directorates and published state gazettes.
           </p>
         </div>
 
@@ -221,6 +227,9 @@ export const LotterySambadTodayPage: React.FC<LotterySambadTodayPageProps> = ({
           Showing <strong>{filteredResults.length}</strong> verified draws today
         </div>
       </div>
+
+      {/* Independent Result Notice */}
+      <IndependentResultNotice sourceDetail="Directorate of Nagaland, Sikkim & West Bengal State Lotteries" />
 
       {/* Results Listing */}
       {loading ? (

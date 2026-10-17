@@ -5,6 +5,8 @@ import { LotteryCard } from '../components/lottery/LotteryCard';
 import { LoadingState } from '../components/common/LoadingState';
 import { ErrorState } from '../components/common/ErrorState';
 import { SEOHead } from '../components/common/SEOHead';
+import { IndependentResultNotice } from '../components/common/IndependentResultNotice';
+import { Breadcrumbs } from '../components/common/Breadcrumbs';
 import { STATE_SEO_MAP } from '../utils/seoHelpers';
 import {
   Calendar,
@@ -78,8 +80,8 @@ export const LotteryResultTodayPage: React.FC<LotteryResultTodayPageProps> = ({
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
-    'name': `Lottery Result Today (${formattedToday}) - All Indian State Government Lotteries`,
-    'description': `Official lottery result today for Kerala, Nagaland, Sikkim, Punjab, Goa, Mizoram, Maharashtra & West Bengal. Verified winning numbers and state gazettes.`,
+    'name': `Lottery Result Today (${formattedToday}) - Indian State Lotteries`,
+    'description': `Lottery result today for Kerala, Nagaland, Sikkim, Punjab, Goa, Mizoram, Maharashtra & West Bengal. Winning numbers and state gazette references.`,
     'url': 'https://myindialottery.online/lottery-result-today',
     'datePublished': `${todayStr}T07:00:00+05:30`,
     'dateModified': new Date().toISOString(),
@@ -97,6 +99,14 @@ export const LotteryResultTodayPage: React.FC<LotteryResultTodayPageProps> = ({
         description={`Check all Indian lottery results today (${formattedToday}). Live winning numbers for Kerala 3 PM, Nagaland Sambad 1 PM, 6 PM, 8 PM, Sikkim, Goa, Punjab & official state gazettes.`}
         jsonLd={jsonLd}
         url="https://myindialottery.online/lottery-result-today"
+      />
+
+      <Breadcrumbs
+        items={[
+          { name: 'Home', url: '/' },
+          { name: 'Lottery Result Today' }
+        ]}
+        onNavigate={onNavigate}
       />
 
       {/* Header Banner */}
@@ -134,7 +144,7 @@ export const LotteryResultTodayPage: React.FC<LotteryResultTodayPageProps> = ({
             Lottery Result Today
           </h1>
           <p className="text-sm sm:text-base text-slate-600 font-medium mt-1 max-w-3xl leading-relaxed">
-            Real-time verified draw announcements and official winning numbers across authorized state lottery directorates in India. Governed by <strong>The Lotteries (Regulation) Act, 1998</strong>.
+            Real-time winning numbers and draw information cross-checked against official state lottery gazettes in India. Governed by <strong>The Lotteries (Regulation) Act, 1998</strong>.
           </p>
         </div>
 
@@ -177,6 +187,9 @@ export const LotteryResultTodayPage: React.FC<LotteryResultTodayPageProps> = ({
           </div>
         </div>
       </div>
+
+      {/* Independent Result Notice */}
+      <IndependentResultNotice sourceDetail="State Lottery Directorates of Kerala, Nagaland, Sikkim, Punjab, Goa, etc." />
 
       {/* Grid of Results */}
       {loading ? (

@@ -185,7 +185,7 @@ export const OfficialResultImageViewer: React.FC<OfficialResultImageViewerProps>
 
             <img
               src={currentSrc}
-              alt={`Official Government Result Sheet - ${result.lotteryName} ${result.drawDate}`}
+              alt={`Result Gazette Reference - ${result.lotteryName} ${result.drawDate}`}
               onLoad={() => setImageLoading(false)}
               onError={handleImageError}
               className="w-auto h-auto max-h-[580px] object-contain mx-auto transition-transform duration-200 cursor-pointer"
@@ -219,7 +219,7 @@ export const OfficialResultImageViewer: React.FC<OfficialResultImageViewerProps>
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-2">
             <div className="flex items-center gap-2 text-xs font-bold text-slate-700">
               <ShieldCheck className="w-4 h-4 text-emerald-600 shrink-0" />
-              <span>Official Government Source Verified ({result.officialSource.sourceName})</span>
+              <span>Source Reference: {result.officialSource.sourceName}</span>
             </div>
 
             <div className="flex items-center gap-3">

@@ -1,0 +1,156 @@
+import { TranslationDictionary } from '../types';
+
+export const ml: TranslationDictionary = {
+  // Brand & Top Header
+  'brand.name': 'MY INDIA LOTTERY',
+  'brand.tagline': 'ഏറ്റവും പുതിയ ലോട്ടറി ഫലങ്ങളും ആർക്കൈവുകളും',
+  'topbar.independent': 'സ്വതന്ത്ര ലോട്ടറി ഫല പോർട്ടൽ • ദൈനംദിന നറുക്കെടുപ്പ് വിവരങ്ങൾ',
+  'topbar.crossChecked': 'ഔദ്യോഗിക ഗസറ്റ് പരിശോധിച്ച് ഉറപ്പുവരുത്തിയ ഫലങ്ങൾ',
+  'topbar.act': 'ലോട്ടറീസ് (റെഗുലേഷൻ) ആക്ട്, 1998',
+
+  // Navigation
+  'nav.home': 'ഹോം',
+  'nav.lotterySambad': 'ലോട്ടറി സംബാദ്',
+  'nav.dearLottery': 'ഡിയർ ലോട്ടറി',
+  'nav.allResults': 'എല്ലാ ഫലങ്ങളും',
+  'nav.states': 'സംസ്ഥാനങ്ങൾ',
+  'nav.oldResults': 'പഴയ ഫലങ്ങൾ',
+  'nav.timingsGuide': 'സമയ ഗൈഡ്',
+  'nav.search': 'തിരയുക',
+  'nav.verifyTicket': 'ടിക്കറ്റ് പരിശോധിക്കുക',
+  'nav.checkWinningNumber': 'വിജയിച്ച ടിക്കറ്റ് നമ്പർ പരിശോധിക്കുക',
+  'nav.chooseLanguage': 'ഭാഷ തിരഞ്ഞെടുക്കുക',
+
+  // Hero & Search
+  'hero.badge': 'സ്വതന്ത്ര വിവര പോർട്ടൽ • ദൈനംദിന ലൈവ് നറുക്കെടുപ്പ്',
+  'hero.title': 'ഇന്നത്തെ ഓൾ ഇന്ത്യ ലോട്ടറി ഫലം',
+  'hero.subtitle': 'മൈ ഇന്ത്യ ലോട്ടറി • സംസ്ഥാനതല നറുക്കെടുപ്പ് ഫലങ്ങളും ആർക്കൈവുകളും',
+  'hero.description': 'കേരള ലോട്ടറി (ഉച്ചകഴിഞ്ഞ് 3 മണി), നാഗാലാൻഡ് ഡിയർ (ഉച്ചയ്ക്ക് 1, വൈകിട്ട് 6, രാത്രി 8), സിക്കിം, പഞ്ചാബ് എന്നിവയുടെ തത്സമയ ഫലങ്ങൾ. ഔദ്യോഗിക സർക്കാർ ഗസറ്റിൽ നിന്ന് നേരിട്ട് ഉറപ്പാക്കിയത്.',
+  'hero.searchPlaceholder': 'ലോട്ടറിയുടെ പേരോ ടിക്കറ്റ് നമ്പറോ നൽകുക',
+  'hero.searchButton': 'ഫലങ്ങൾ തിരയുക',
+  'hero.verifyButton': 'ടിക്കറ്റ് പരിശോധിക്കുക',
+  'hero.quickStateTitle': 'ഇന്ത്യയിലെ ഔദ്യോഗിക സംസ്ഥാന ലോട്ടറികൾ:',
+
+  // Results Section
+  'results.latestTitle': 'ഏറ്റവും പുതിയ ലോട്ടറി ഫലങ്ങൾ',
+  'results.latestSubtitle': 'ഔദ്യോഗിക ഗസറ്റ് അടിസ്ഥാനമാക്കി ലൈവായി അപ്‌ഡേറ്റ് ചെയ്ത വിജയിച്ച നമ്പറുകൾ.',
+  'results.syncButton': 'ഔദ്യോഗിക ഫലങ്ങൾ സിങ്ക് ചെയ്യുക',
+  'results.syncing': 'കണക്റ്റ് ചെയ്യുന്നു...',
+  'results.allLatestButton': 'ഇന്നത്തെ എല്ലാ ഫലങ്ങളും',
+  'results.drawNumber': 'നറുക്കെടുപ്പ് #{number}',
+  'results.gazetteImage': 'ഗസറ്റ് ഇമേജ്',
+  'results.officialBadge': 'ഔദ്യോഗികം',
+  'results.ticketPrice': 'ടിക്കറ്റ് വില: {price}',
+  'results.seriesLabel': 'സീരീസ്:',
+  'results.firstPrizeJackpot': 'ഒന്നാം സമ്മാനം (ജാക്ക്പോട്ട്)',
+  'results.consolationPrize': 'സമാശ്വാസ സമ്മാനം: {amount}',
+  'results.consolationNote': '(ഒരേ 5/6 അക്കങ്ങൾ)',
+  'results.otherPrizes': 'മറ്റ് സമ്മാനങ്ങൾ:',
+  'results.verifyTicketAction': 'ടിക്കറ്റ് പരിശോധിക്കുക',
+  'results.fullResult': 'പൂർണ്ണ ഫലം',
+  'results.viewGazette': 'ഔദ്യോഗിക ഗസറ്റ് സ്കാൻ',
+  'results.sourceLabel': 'ഔദ്യോഗിക ഉറവിടം',
+  'results.disclaimerNote': 'ഈ വെബ്‌സൈറ്റ് വിവര ആവശ്യങ്ങൾക്കായി മാത്രം ഇത് പ്രസിദ്ധീകരിക്കുന്നു. ഔദ്യോഗിക ഗസറ്റുമായി ഒത്തുനോക്കി ഉറപ്പുവരുത്തുക.',
+  'results.noResultsToday': 'ഇന്നത്തെ പുതിയ ഫലങ്ങൾ ഇതുവരെ ലഭ്യമായിട്ടില്ല. ഔദ്യോഗിക നറുക്കെടുപ്പിന് ശേഷം ഉടൻ ലഭ്യമാകും.',
+
+  // Verification Statuses
+  'status.verifiedOfficial': 'സ്ഥിരീകരിച്ച ഔദ്യോഗിക ഫലം',
+  'status.provisional': 'താൽക്കാലികം (പരിശോധനയിൽ)',
+  'status.unverified': 'സ്ഥിരീകരിക്കാത്തത്',
+
+  // Upcoming Draws Section
+  'draws.upcomingTitle': 'വരാനിരിക്കുന്ന നറുക്കെടുപ്പുകൾ',
+  'draws.upcomingSubtitle': 'ഇന്ത്യയിലെ വിവിധ ലോട്ടറി നറുക്കെടുപ്പുകളുടെ കൃത്യമായ സമയവിവരങ്ങൾ.',
+  'draws.officialScheduleBadge': 'ഔദ്യോഗിക ദൈനംദിന ഷെഡ്യൂൾ',
+  'draws.frequencyDaily': 'ദിവസേനയുള്ള നറുക്കെടുപ്പ്',
+  'draws.frequencyWeekly': 'പ്രതിവാര നറുക്കെടുപ്പ്',
+  'draws.frequencyBumper': 'ബമ്പർ / ഉത്സവ നറുക്കെടുപ്പ്',
+  'draws.viewDraws': 'ഷെഡ്യൂൾ കാണുക',
+
+  // States Section
+  'states.sectionTitle': 'സംസ്ഥാന ലോട്ടറി വിവരങ്ങൾ',
+  'states.sectionSubtitle': '1998 ലെ കേന്ദ്ര നിയമം അനുസരിച്ച് പ്രവർത്തിക്കുന്ന സർക്കാർ ലോട്ടറികൾ.',
+  'states.viewAllButton': 'എല്ലാ സംസ്ഥാന ഗൈഡുകളും കാണുക',
+  'states.established': 'ആരംഭിച്ചത്: {year}',
+  'states.schemesCount': '{count} പ്രതിദിന പദ്ധതികൾ',
+  'states.drawTimes': 'നറുക്കെടുപ്പ് സമയം: {times}',
+  'states.legalNotice': 'കേന്ദ്ര ലോട്ടറി നിയമം 1998 സെക്ഷൻ 4 പ്രകാരം നിയമാനുസൃതം.',
+
+  // Ticket Checker Modal
+  'checker.modalTitle': 'ഔദ്യോഗിക ടിക്കറ്റ് പരിശോധന ടൂൾ',
+  'checker.modalSubtitle': 'ഗസറ്റ് വിജയി പട്ടികയുമായി നിങ്ങളുടെ ടിക്കറ്റ് നമ്പർ ഒത്തുനോക്കുക.',
+  'checker.ticketLabel': 'ടിക്കറ്റ് നമ്പർ നൽകുക',
+  'checker.ticketPlaceholder': 'ഉദാഹരണത്തിന്: 74A 12345 അല്ലെങ്കിൽ 12345',
+  'checker.stateLabel': 'സംസ്ഥാനം തിരഞ്ഞെടുക്കുക',
+  'checker.allStates': 'എല്ലാ സംസ്ഥാനങ്ങളും',
+  'checker.targetDrawOnly': 'തിരഞ്ഞെടുത്ത നറുക്കെടുപ്പ് മാത്രം',
+  'checker.verifyButton': 'നമ്പർ പരിശോധിക്കുക',
+  'checker.verifying': 'ഗസറ്റുമായി ഒത്തുനോക്കുന്നു...',
+  'checker.resultFound': 'അഭിനന്ദനങ്ങൾ! വിജയിച്ച നമ്പർ കണ്ടെത്തി',
+  'checker.resultNotFound': 'ഈ നറുക്കെടുപ്പിൽ സമ്മാനമില്ല',
+  'checker.congratsMessage': 'നിങ്ങളുടെ ടിക്കറ്റ് ഔദ്യോഗിക സമ്മാന അർഹതയുള്ളവയിൽ ഉൾപ്പെട്ടിരിക്കുന്നു!',
+  'checker.notFoundMessage': 'തിരഞ്ഞെടുത്ത നറുക്കെടുപ്പിലെ സമ്മാനപ്പട്ടികയിൽ ഈ നമ്പർ ഇല്ല.',
+  'checker.claimReminder': 'ശ്രദ്ധിക്കുക: സമ്മാനാർഹമായ ടിക്കറ്റുകൾ സർക്കാർ ലോട്ടറി ഡയറക്ടറേറ്റിലോ ബാങ്കിലോ മാത്രം ഹാജരാക്കുക.',
+  'checker.close': 'അടയ്ക്കുക',
+
+  // Common UI States
+  'common.loading': 'ഔദ്യോഗിക ലോട്ടറി വിവരങ്ങൾ ലഭ്യമാക്കുന്നു...',
+  'common.loadingSub': 'സംസ്ഥാന ലോട്ടറി ഡയറക്ടറേറ്റ് ഗസറ്റുമായി ബന്ധിപ്പിക്കുന്നു...',
+  'common.errorTitle': 'വിവരങ്ങൾ ലഭ്യമാക്കാൻ സാധിച്ചില്ല',
+  'common.errorMessage': 'ഔദ്യോഗിക സെർവറുമായി ബന്ധപ്പെടുന്നതിൽ തടസ്സം നേരിട്ടു.',
+  'common.retry': 'വീണ്ടും ശ്രമിക്കുക',
+  'common.emptyTitle': 'ലോട്ടറി വിവരങ്ങൾ ലഭ്യമല്ല',
+  'common.emptyMessage': 'മറ്റൊരു സംസ്ഥാനം തിരഞ്ഞെടുക്കുകയോ ഫിൽട്ടറുകൾ മാറ്റുകയോ ചെയ്യുക.',
+  'common.clearFilters': 'എല്ലാ ഫിൽട്ടറുകളും ഒഴിവാക്കുക',
+  'common.search': 'തിരയുക',
+  'common.filterByDate': 'തീയതി പ്രകാരം',
+  'common.back': 'തിരികെ',
+  'common.backToResults': 'ഫലങ്ങളിലേക്ക് മടങ്ങുക',
+  'common.all': 'എല്ലാം',
+  'common.viewAll': 'എല്ലാം കാണുക',
+  'common.download': 'ഗസറ്റ് PDF ഡൗൺലോഡ്',
+  'common.independentNotice': 'ഉറവിടം: ഔദ്യോഗിക ലോട്ടറി ഗസറ്റ്. ഈ വെബ്‌സൈറ്റ് വിവരങ്ങൾക്കായി മാത്രം സ്വതന്ത്രമായി പ്രസിദ്ധീകരിക്കുന്നു.',
+
+  // Legal & Informational Pages
+  'legal.aboutTitle': 'മൈ ഇന്ത്യ ലോട്ടറിയെക്കുറിച്ച്',
+  'legal.aboutSub': 'ഔദ്യോഗിക സർക്കാർ ഗസറ്റുകളിൽ നിന്ന് വിവരങ്ങൾ ശേഖരിച്ച് പ്രസിദ്ധീകരിക്കുന്ന സ്വതന്ത്ര വിവര പോർട്ടൽ.',
+  'legal.editorialTitle': 'എഡിറ്റോറിയൽ നയവും പരിശോധനാ രീതിയും',
+  'legal.disclaimerTitle': 'നിയമപരമായ അറിയിപ്പ് (Disclaimer)',
+  'legal.privacyTitle': 'സ്വകാര്യതാ നയം (Privacy Policy)',
+  'legal.termsTitle': 'നിബന്ധനകളും വ്യവസ്ഥകളും (Terms)',
+  'legal.contactTitle': 'ഞങ്ങളെ ബന്ധപ്പെടുക',
+  'legal.contactSub': 'സംശയങ്ങളോ തിരുത്തലുകളോ ഉണ്ടെങ്കിൽ ഞങ്ങളുടെ എഡിറ്റോറിയൽ ഡെസ്കുമായി ബന്ധപ്പെടാം.',
+  'legal.nonAffiliation': 'മൈ ഇന്ത്യ ലോട്ടറി ഒരു സ്വതന്ത്ര വെബ്‌സൈറ്റാണ്. സർക്കാരുമായോ ലോട്ടറി വകുപ്പുമായോ ഇതിന് ഔദ്യോഗിക പങ്കാളിത്തമില്ല. ടിക്കറ്റുകൾ വിൽക്കുന്നില്ല.',
+  'legal.eighteenPlus': 'പങ്കാളിത്തം 18 വയസോ അതിൽ കൂടുതലോ പ്രായമുള്ള വ്യക്തികൾക്ക് മാത്രം നിയമപരമായി അനുവദിക്കപ്പെട്ടതാണ്.',
+
+  // Footer
+  'footer.independentSummary': 'ഇന്ത്യൻ സംസ്ഥാന ലോട്ടറി ഫലങ്ങൾക്കായുള്ള സ്വതന്ത്ര വിവര പോർട്ടൽ. സർക്കാർ ഗസറ്റുകളുമായി ഒത്തുനോക്കിയത്.',
+  'footer.quickLinks': 'വേഗത്തിലുള്ള വഴികൾ',
+  'footer.legalTitle': 'നിയമം & സുതാര്യത',
+  'footer.statesTitle': 'സംസ്ഥാന ലോട്ടറികൾ',
+  'footer.cookieSettings': 'കുക്കി ക്രമീകരണങ്ങൾ',
+  'footer.copyright': '© {year} My India Lottery. എല്ലാ അവകാശങ്ങളും നിക്ഷിപ്തം. വിവര ആവശ്യങ്ങൾക്ക് മാത്രം.',
+
+  // Cookie Consent
+  'cookie.bannerTitle': 'കുക്കി & സ്വകാര്യത സുതാര്യത',
+  'cookie.bannerText': 'വെബ്‌സൈറ്റിന്റെ പ്രവർത്തനങ്ങൾ മികച്ചതാക്കാൻ ഞങ്ങൾ കുക്കികൾ ഉപയോഗിക്കുന്നു. നിങ്ങൾക്ക് മുൻഗണനകൾ മാറ്റാവുന്നതാണ്.',
+  'cookie.acceptAll': 'എല്ലാം സ്വീകരിക്കുക',
+  'cookie.essentialOnly': 'ആവശ്യമായവ മാത്രം',
+  'cookie.customize': 'മുൻഗണനകൾ മാറ്റുക',
+  'cookie.modalTitle': 'കുക്കി മുൻഗണനകൾ',
+  'cookie.essentialLabel': 'അത്യാവശ്യം വേണ്ടവ (എപ്പോഴും സജീവം)',
+  'cookie.essentialDesc': 'സുരക്ഷയ്ക്കും ഭാഷാ ക്രമീകരണങ്ങൾക്കും അത്യന്താപേക്ഷിതം.',
+  'cookie.analyticsLabel': 'അനലിറ്റിക്സ്',
+  'cookie.analyticsDesc': 'വെബ്‌സൈറ്റിന്റെ വേഗതയും അനുഭവവും മെച്ചപ്പെടുത്താൻ സഹായിക്കുന്നു.',
+  'cookie.advertisingLabel': 'പരസ്യങ്ങൾ',
+  'cookie.advertisingDesc': 'സൗജന്യ സേവനം നിലനിർത്താൻ സഹായിക്കുന്നു.',
+  'cookie.savePreferences': 'സേവ് ചെയ്യുക',
+
+  // Language Selector UI
+  'lang.title': 'വെബ്‌സൈറ്റ് ഭാഷ തിരഞ്ഞെടുക്കുക',
+  'lang.subtitle': 'മെനുകൾക്കും ഫലങ്ങൾക്കുമായി നിങ്ങളുടെ ഇഷ്ട ഭാഷ തിരഞ്ഞെടുക്കുക.',
+  'lang.searchPlaceholder': 'ഭാഷ തിരയുക...',
+  'lang.note': 'തിരഞ്ഞെടുത്ത ഭാഷ ഭാവി സന്ദർശനങ്ങൾക്കായി സംരക്ഷിക്കപ്പെടും. ലോട്ടറി നമ്പറുകൾ മാറ്റമില്ലാതെ തുടരും.',
+  'lang.current': 'നിലവിലുള്ളത്',
+  'lang.fallbackNotice': 'തയ്യാറാക്കിയ ഭാഷ: പ്രധാന മെനുകൾ പ്രാദേശിക ലിപിയിൽ ലഭ്യമാണ്.'
+};

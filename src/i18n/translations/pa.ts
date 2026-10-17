@@ -1,0 +1,156 @@
+import { TranslationDictionary } from '../types';
+
+export const pa: TranslationDictionary = {
+  // Brand & Top Header
+  'brand.name': 'MY INDIA LOTTERY',
+  'brand.tagline': 'ਤਾਜ਼ਾ ਲਾਟਰੀ ਨਤੀਜੇ ਅਤੇ ਪੁਰਾਲੇਖ',
+  'topbar.independent': 'ਸੁਤੰਤਰ ਲਾਟਰੀ ਨਤੀਜਾ ਪੋਰਟਲ • ਰੋਜ਼ਾਨਾ ਡਰਾਅ ਅੱਪਡੇਟ',
+  'topbar.crossChecked': 'ਸਰਕਾਰੀ ਸਰੋਤਾਂ ਨਾਲ ਤਸਦੀਕਸ਼ੁਦਾ ਨਤੀਜੇ',
+  'topbar.act': 'ਲਾਟਰੀਜ਼ (ਰੈਗੂਲੇਸ਼ਨ) ਐਕਟ, 1998',
+
+  // Navigation
+  'nav.home': 'ਮੁੱਖ ਪੰਨਾ',
+  'nav.lotterySambad': 'ਲਾਟਰੀ ਸੰਬਾਦ',
+  'nav.dearLottery': 'ਡੀਅਰ ਲਾਟਰੀ',
+  'nav.allResults': 'ਸਾਰੇ ਨਤੀਜੇ',
+  'nav.states': 'ਸੂਬੇ',
+  'nav.oldResults': 'ਪੁਰਾਣੇ ਨਤੀਜੇ',
+  'nav.timingsGuide': 'ਸਮਾਂ ਸੂਚੀ ਗਾਈਡ',
+  'nav.search': 'ਖੋਜੋ',
+  'nav.verifyTicket': 'ਟਿਕਟ ਚੈੱਕ ਕਰੋ',
+  'nav.checkWinningNumber': 'ਜੇਤੂ ਟਿਕਟ ਨੰਬਰ ਚੈੱਕ ਕਰੋ',
+  'nav.chooseLanguage': 'ਭਾਸ਼ਾ ਚੁਣੋ',
+
+  // Hero & Search
+  'hero.badge': 'ਸੁਤੰਤਰ ਜਾਣਕਾਰੀ ਪੋਰਟਲ • ਰੋਜ਼ਾਨਾ ਲਾਈਵ ਡਰਾਅ',
+  'hero.title': 'ਅੱਜ ਦਾ ਆਲ ਇੰਡੀਆ ਲਾਟਰੀ ਨਤੀਜਾ',
+  'hero.subtitle': 'ਮਾਈ ਇੰਡੀਆ ਲਾਟਰੀ • ਸੂਬੇ-ਵਾਰ ਡਰਾਅ ਨਤੀਜੇ, ਸਮਾਂ ਅਤੇ ਪੁਰਾਲੇਖ',
+  'hero.description': 'ਪੰਜਾਬ ਲਾਟਰੀ (ਬੰਪਰ ਡਰਾਅ), ਨਾਗਾਲੈਂਡ ਡੀਅਰ (ਦੁਪਹਿਰ 1 ਵਜੇ, ਸ਼ਾਮ 6 ਵਜੇ, ਰਾਤ 8 ਵਜੇ), ਕੇਰਲਾ (ਦੁਪਹਿਰ 3 ਵਜੇ) ਅਤੇ ਸਿੱਕਮ ਦੇ ਲਾਈਵ ਜੇਤੂ ਨੰਬਰ। ਸਰਕਾਰੀ ਗਜ਼ਟ ਤੋਂ ਸਿੱਧਾ ਤਸਦੀਕਸ਼ੁਦਾ।',
+  'hero.searchPlaceholder': 'ਲਾਟਰੀ ਦਾ ਨਾਂ ਜਾਂ ਟਿਕਟ ਨੰਬਰ ਦਰਜ ਕਰੋ',
+  'hero.searchButton': 'ਨਤੀਜੇ ਲੱਭੋ',
+  'hero.verifyButton': 'ਟਿਕਟ ਚੈੱਕ ਕਰੋ',
+  'hero.quickStateTitle': 'ਭਾਰਤ ਦੀਆਂ ਕਾਨੂੰਨੀ ਰਾਜ ਲਾਟਰੀਆਂ:',
+
+  // Results Section
+  'results.latestTitle': 'ਤਾਜ਼ਾ ਲਾਟਰੀ ਨਤੀਜੇ',
+  'results.latestSubtitle': 'ਸਰਕਾਰੀ ਗਜ਼ਟ ਪ੍ਰਕਾਸ਼ਨਾਂ ਅਨੁਸਾਰ ਲਾਈਵ ਅੱਪਡੇਟ ਕੀਤੇ ਗਏ ਜੇਤੂ ਨੰਬਰ।',
+  'results.syncButton': 'ਸਰਕਾਰੀ ਨਤੀਜੇ ਸਿੰਕ ਕਰੋ',
+  'results.syncing': 'ਕਨੈਕਟ ਹੋ ਰਿਹਾ ਹੈ...',
+  'results.allLatestButton': 'ਅੱਜ ਦੇ ਸਾਰੇ ਨਤੀਜੇ',
+  'results.drawNumber': 'ਡਰਾਅ #{number}',
+  'results.gazetteImage': 'ਗਜ਼ਟ ਤਸਵੀਰ',
+  'results.officialBadge': 'ਅਧਿਕਾਰਤ',
+  'results.ticketPrice': 'ਟਿਕਟ ਮੁੱਲ: {price}',
+  'results.seriesLabel': 'ਸੀਰੀਜ਼:',
+  'results.firstPrizeJackpot': 'ਪਹਿਲਾ ਇਨਾਮ (ਜੈਕਪਾਟ)',
+  'results.consolationPrize': 'ਦਿਲਾਸਾ ਇਨਾਮ: {amount}',
+  'results.consolationNote': '(ਇੱਕੋ ਜਿਹੇ 5/6 ਅੰਕ)',
+  'results.otherPrizes': 'ਹੋਰ ਜੇਤੂ ਇਨਾਮ:',
+  'results.verifyTicketAction': 'ਟਿਕਟ ਚੈੱਕ ਕਰੋ',
+  'results.fullResult': 'ਪੂਰਾ ਨਤੀਜਾ',
+  'results.viewGazette': 'ਅਧਿਕਾਰਤ ਗਜ਼ਟ ਸਕੈਨ',
+  'results.sourceLabel': 'ਸਰਕਾਰੀ ਸਰੋਤ',
+  'results.disclaimerNote': 'ਇਹ ਵੈੱਬਸਾਈਟ ਸਿਰਫ਼ ਜਾਣਕਾਰੀ ਲਈ ਸੁਤੰਤਰ ਤੌਰ ਤੇ ਪ੍ਰਕਾਸ਼ਿਤ ਕਰਦੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਅਧਿਕਾਰਤ ਗਜ਼ਟ ਨਾਲ ਜ਼ਰੂਰ ਮਿਲਾਓ।',
+  'results.noResultsToday': 'ਅੱਜ ਲਈ ਅਜੇ ਕੋਈ ਨਵਾਂ ਨਤੀਜਾ ਦਰਜ ਨਹੀਂ ਹੋਇਆ। ਸਰਕਾਰੀ ਡਰਾਅ ਤੋਂ ਤੁਰੰਤ ਬਾਅਦ ਇੱਥੇ ਉਪਲਬਧ ਹੋਵੇਗਾ।',
+
+  // Verification Statuses
+  'status.verifiedOfficial': 'ਤਸਦੀਕਸ਼ੁਦਾ ਅਧਿਕਾਰਤ',
+  'status.provisional': 'ਆਰਜ਼ੀ (ਤਸਦੀਕ ਜਾਰੀ)',
+  'status.unverified': 'ਗੈਰ-ਤਸਦੀਕਸ਼ੁਦਾ',
+
+  // Upcoming Draws Section
+  'draws.upcomingTitle': 'ਆਉਣ ਵਾਲੇ ਡਰਾਅ',
+  'draws.upcomingSubtitle': 'ਭਾਰਤ ਭਰ ਵਿੱਚ ਲਾਟਰੀ ਡਰਾਅ ਅਤੇ ਸਰਕਾਰੀ ਗਜ਼ਟ ਦਾ ਸਮਾਂ।',
+  'draws.officialScheduleBadge': 'ਅਧਿਕਾਰਤ ਰੋਜ਼ਾਨਾ ਸਮਾਂ-ਸੂਚੀ',
+  'draws.frequencyDaily': 'ਰੋਜ਼ਾਨਾ ਡਰਾਅ',
+  'draws.frequencyWeekly': 'ਹਫ਼ਤਾਵਾਰੀ ਡਰਾਅ',
+  'draws.frequencyBumper': 'ਬੰਪਰ / ਤਿਉਹਾਰੀ ਡਰਾਅ',
+  'draws.viewDraws': 'ਸਮਾਂ-ਸੂਚੀ ਦੇਖੋ',
+
+  // States Section
+  'states.sectionTitle': 'ਰਾਜ ਲਾਟਰੀ ਜਾਣਕਾਰੀ',
+  'states.sectionSubtitle': 'ਕੇਂਦਰੀ ਐਕਟ 39, 1998 ਅਧੀਨ ਕਾਨੂੰਨੀ ਸਰਕਾਰੀ ਲਾਟਰੀਆਂ ਦੀ ਡਾਇਰੈਕਟਰੀ।',
+  'states.viewAllButton': 'ਸਾਰੇ ਰਾਜ ਗਾਈਡ ਦੇਖੋ',
+  'states.established': 'ਸਥਾਪਨਾ: {year}',
+  'states.schemesCount': '{count} ਰੋਜ਼ਾਨਾ ਸਕੀਮਾਂ',
+  'states.drawTimes': 'ਡਰਾਅ ਸਮਾਂ: {times}',
+  'states.legalNotice': 'ਕੇਂਦਰੀ ਲਾਟਰੀ ਐਕਟ 1998 ਦੀ ਧਾਰਾ 4 ਅਧੀਨ ਅਧਿਕਾਰਤ।',
+
+  // Ticket Checker Modal
+  'checker.modalTitle': 'ਅਧਿਕਾਰਤ ਟਿਕਟ ਜਾਂਚ ਟੂਲ',
+  'checker.modalSubtitle': 'ਗਜ਼ਟ ਜੇਤੂ ਸੂਚੀ ਨਾਲ ਆਪਣੇ ਟਿਕਟ ਨੰਬਰ ਦਾ ਮਿਲਾਨ ਕਰੋ।',
+  'checker.ticketLabel': 'ਟਿਕਟ ਨੰਬਰ ਦਰਜ ਕਰੋ',
+  'checker.ticketPlaceholder': 'ਜਿਵੇਂ: 74A 12345 ਜਾਂ 12345',
+  'checker.stateLabel': 'ਰਾਜ ਚੁਣੋ (ਵਿਕਲਪਿਕ)',
+  'checker.allStates': 'ਸਾਰੇ ਰਾਜ',
+  'checker.targetDrawOnly': 'ਸਿਰਫ਼ ਚੁਣਿਆ ਡਰਾਅ ਚੈੱਕ ਕਰੋ',
+  'checker.verifyButton': 'ਨੰਬਰ ਚੈੱਕ ਕਰੋ',
+  'checker.verifying': 'ਗਜ਼ਟ ਨਾਲ ਮਿਲਾਨ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ...',
+  'checker.resultFound': 'ਵਧਾਈਆਂ! ਜੇਤੂ ਨੰਬਰ ਮਿਲ ਗਿਆ',
+  'checker.resultNotFound': 'ਚੁਣੇ ਡਰਾਅ ਵਿੱਚ ਕੋਈ ਜੇਤੂ ਮੈਚ ਨਹੀਂ ਮਿਲਿਆ',
+  'checker.congratsMessage': 'ਤੁਹਾਡੀ ਟਿਕਟ ਅਧਿਕਾਰਤ ਇਨਾਮੀ ਸ਼੍ਰੇਣੀ ਵਿੱਚ ਸ਼ਾਮਲ ਹੈ!',
+  'checker.notFoundMessage': 'ਇਹ ਨੰਬਰ ਚੁਣੇ ਹੋਏ ਡਰਾਅ ਦੀ ਜੇਤੂ ਸੂਚੀ ਵਿੱਚ ਨਹੀਂ ਹੈ।',
+  'checker.claimReminder': 'ਸਰੀਰਕ ਪੁਸ਼ਟੀ: ਜੇਤੂ ਟਿਕਟਾਂ ਸਿਰਫ਼ ਸਰਕਾਰੀ ਡਾਇਰੈਕਟੋਰੇਟ ਜਾਂ ਬੈਂਕ ਵਿੱਚ ਜਮ੍ਹਾਂ ਕਰਵਾਓ।',
+  'checker.close': 'ਬੰਦ ਕਰੋ',
+
+  // Common UI States
+  'common.loading': 'ਅਧਿਕਾਰਤ ਲਾਟਰੀ ਡਾਟਾ ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ...',
+  'common.loadingSub': 'ਸਰਕਾਰੀ ਗਜ਼ਟ ਨਾਲ ਕਨੈਕਟ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ...',
+  'common.errorTitle': 'ਡਾਟਾ ਲੋਡ ਕਰਨ ਵਿੱਚ ਅਸਫਲ',
+  'common.errorMessage': 'ਨਤੀਜਾ ਸਰਵਰ ਨਾਲ ਸੰਪਰਕ ਕਰਨ ਵਿੱਚ ਸਮੱਸਿਆ ਆਈ ਹੈ।',
+  'common.retry': 'ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ',
+  'common.emptyTitle': 'ਕੋਈ ਰਿਕਾਰਡ ਨਹੀਂ ਮਿਲਿਆ',
+  'common.emptyMessage': 'ਕਿਰਪਾ ਕਰਕੇ ਆਪਣੀ ਖੋਜ ਬਦਲੋ ਜਾਂ ਕੋਈ ਹੋਰ ਰਾਜ ਚੁਣੋ।',
+  'common.clearFilters': 'ਸਾਰੇ ਫਿਲਟਰ ਹਟਾਓ',
+  'common.search': 'ਖੋਜੋ',
+  'common.filterByDate': 'ਮਿਤੀ ਅਨੁਸਾਰ',
+  'common.back': 'ਪਿੱਛੇ',
+  'common.backToResults': 'ਨਤੀਜਿਆਂ ਤੇ ਵਾਪਸ ਜਾਓ',
+  'common.all': 'ਸਾਰੇ',
+  'common.viewAll': 'ਸਾਰੇ ਦੇਖੋ',
+  'common.download': 'ਗਜ਼ਟ PDF ਡਾਊਨਲੋਡ ਕਰੋ',
+  'common.independentNotice': 'ਸਰੋਤ: ਅਧਿਕਾਰਤ ਲਾਟਰੀ ਗਜ਼ਟ। ਇਹ ਵੈੱਬਸਾਈਟ ਸਿਰਫ਼ ਜਾਣਕਾਰੀ ਲਈ ਸੁਤੰਤਰ ਤੌਰ ਤੇ ਪੇਸ਼ ਕਰਦੀ ਹੈ।',
+
+  // Legal & Informational Pages
+  'legal.aboutTitle': 'ਮਾਈ ਇੰਡੀਆ ਲਾਟਰੀ ਬਾਰੇ',
+  'legal.aboutSub': 'ਇੱਕ ਸੁਤੰਤਰ ਜਾਣਕਾਰੀ ਵੈੱਬਸਾਈਟ ਜੋ ਸਰਕਾਰੀ ਗਜ਼ਟਾਂ ਤੋਂ ਤਸਦੀਕ ਕੀਤੇ ਲਾਟਰੀ ਨਤੀਜੇ ਪ੍ਰਦਾਨ ਕਰਦੀ ਹੈ।',
+  'legal.editorialTitle': 'ਸੰਪਾਦਕੀ ਨੀਤੀ ਅਤੇ ਤਸਦੀਕ ਵਿਧੀ',
+  'legal.disclaimerTitle': 'ਕਾਨੂੰਨੀ ਬੇਦਾਅਵਾ (Disclaimer)',
+  'legal.privacyTitle': 'ਪਰਦੇਦਾਰੀ ਨੀਤੀ (Privacy Policy)',
+  'legal.termsTitle': 'ਨਿਯਮ ਅਤੇ ਸ਼ਰਤਾਂ (Terms)',
+  'legal.contactTitle': 'ਸੰਪਰਕ ਕਰੋ',
+  'legal.contactSub': 'ਕੋਈ ਸੁਝਾਅ ਜਾਂ ਪੁੱਛਗਿੱਛ ਹੈ? ਸਾਡੇ ਸੰਪਾਦਕੀ ਡੈਸਕ ਨਾਲ ਸੰਪਰਕ ਕਰੋ।',
+  'legal.nonAffiliation': 'ਮਾਈ ਇੰਡੀਆ ਲਾਟਰੀ ਇੱਕ ਸੁਤੰਤਰ ਵੈੱਬਸਾਈਟ ਹੈ। ਇਸ ਦਾ ਕਿਸੇ ਸਰਕਾਰ ਜਾਂ ਲਾਟਰੀ ਵਿਭਾਗ ਨਾਲ ਕੋਈ ਸਬੰਧ ਨਹੀਂ ਹੈ। ਅਸੀਂ ਟਿਕਟਾਂ ਨਹੀਂ ਵੇਚਦੇ।',
+  'legal.eighteenPlus': 'ਭਾਗੀਦਾਰੀ ਸਿਰਫ਼ 18 ਸਾਲ ਜਾਂ ਇਸ ਤੋਂ ਵੱਧ ਉਮਰ ਦੇ ਵਿਅਕਤੀਆਂ ਲਈ ਕਾਨੂੰਨੀ ਤੌਰ ਤੇ ਮਨਜ਼ੂਰ ਰਾਜਾਂ ਵਿੱਚ ਹੈ।',
+
+  // Footer
+  'footer.independentSummary': 'ਭਾਰਤੀ ਰਾਜ ਲਾਟਰੀ ਨਤੀਜਿਆਂ ਲਈ ਸੁਤੰਤਰ ਜਾਣਕਾਰੀ ਪੋਰਟਲ। ਸਰਕਾਰੀ ਗਜ਼ਟਾਂ ਨਾਲ ਮਿਲਾਨ ਕੀਤਾ ਗਿਆ।',
+  'footer.quickLinks': 'ਤੇਜ਼ ਨੇਵੀਗੇਸ਼ਨ',
+  'footer.legalTitle': 'ਕਾਨੂੰਨੀ ਤੇ ਨਿਯਮ',
+  'footer.statesTitle': 'ਰਾਜ ਲਾਟਰੀਆਂ',
+  'footer.cookieSettings': 'ਕੂਕੀ ਸੈਟਿੰਗਜ਼',
+  'footer.copyright': '© {year} My India Lottery. ਸਾਰੇ ਹੱਕ ਰਾਖਵੇਂ ਹਨ। ਸਿਰਫ਼ ਜਾਣਕਾਰੀ ਹਿੱਤ।',
+
+  // Cookie Consent
+  'cookie.bannerTitle': 'ਕੂਕੀਜ਼ ਅਤੇ ਗੋਪਨੀਯਤਾ ਪਾਰਦਰਸ਼ਤਾ',
+  'cookie.bannerText': 'ਵੈੱਬਸਾਈਟ ਦੀ ਬਿਹਤਰੀ ਲਈ ਅਸੀਂ ਕੂਕੀਜ਼ ਵਰਤਦੇ ਹਾਂ। ਤੁਸੀਂ ਕਿਸੇ ਵੀ ਸਮੇਂ ਤਰਜੀਹਾਂ ਬਦਲ ਸਕਦੇ ਹੋ।',
+  'cookie.acceptAll': 'ਸਾਰੇ ਸਵੀਕਾਰ ਕਰੋ',
+  'cookie.essentialOnly': 'ਸਿਰਫ਼ ਜ਼ਰੂਰੀ',
+  'cookie.customize': 'ਤਰਜੀਹਾਂ ਬਦਲੋ',
+  'cookie.modalTitle': 'ਕੂਕੀ ਤਰਜੀਹਾਂ',
+  'cookie.essentialLabel': 'ਬਹੁਤ ਜ਼ਰੂਰੀ (ਹਮੇਸ਼ਾ ਚਾਲੂ)',
+  'cookie.essentialDesc': 'ਸੁਰੱਖਿਆ ਅਤੇ ਭਾਸ਼ਾ ਚੋਣ ਲਈ ਲਾਜ਼ਮੀ।',
+  'cookie.analyticsLabel': 'ਐਨਾਲਿਟਿਕਸ',
+  'cookie.analyticsDesc': 'ਵੈੱਬਸਾਈਟ ਦੇ ਤਜਰਬੇ ਨੂੰ ਸੁਧਾਰਨ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ।',
+  'cookie.advertisingLabel': 'ਇਸ਼ਤਿਹਾਰ',
+  'cookie.advertisingDesc': 'ਮੁਫ਼ਤ ਸੇਵਾ ਚਾਲੂ ਰੱਖਣ ਲਈ ਸਹਾਇਕ।',
+  'cookie.savePreferences': 'ਤਰਜੀਹਾਂ ਸੁਰੱਖਿਅਤ ਕਰੋ',
+
+  // Language Selector UI
+  'lang.title': 'ਵੈੱਬਸਾਈਟ ਦੀ ਭਾਸ਼ਾ ਚੁਣੋ',
+  'lang.subtitle': 'ਨੈਵੀਗੇਸ਼ਨ ਅਤੇ ਨਤੀਜਿਆਂ ਲਈ ਆਪਣੀ ਪਸੰਦੀਦਾ ਭਾਸ਼ਾ ਚੁਣੋ।',
+  'lang.searchPlaceholder': 'ਭਾਸ਼ਾ ਲੱਭੋ...',
+  'lang.note': 'ਤੁਹਾਡੀ ਚੋਣ ਅਗਲੀ ਵਾਰ ਲਈ ਸੁਰੱਖਿਅਤ ਰਹੇਗੀ। ਲਾਟਰੀ ਨੰਬਰ ਅਸਲ ਰੂਪ ਵਿੱਚ ਹੀ ਰਹਿਣਗੇ।',
+  'lang.current': 'ਮੌਜੂਦਾ',
+  'lang.fallbackNotice': 'ਤਿਆਰ ਭਾਸ਼ਾ: ਸਥਾਨਕ ਲਿੱਪੀ ਵਿੱਚ ਮੁੱਖ ਜਾਣਕਾਰੀ ਉਪਲਬਧ ਹੈ।'
+};

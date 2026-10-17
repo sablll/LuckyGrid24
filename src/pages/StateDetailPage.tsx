@@ -5,11 +5,14 @@ import { LotteryCard } from '../components/lottery/LotteryCard';
 import { LoadingState } from '../components/common/LoadingState';
 import { ErrorState } from '../components/common/ErrorState';
 import { SEOHead } from '../components/common/SEOHead';
+import { Breadcrumbs } from '../components/common/Breadcrumbs';
+import { useTranslation } from '../i18n/LanguageContext';
 import {
   STATE_SEO_MAP,
   resolveStateCode,
   getStateCanonicalUrl,
-  getStateCanonicalPath
+  getStateCanonicalPath,
+  buildBreadcrumbSchema
 } from '../utils/seoHelpers';
 import {
   Building2,
@@ -43,6 +46,7 @@ export const StateDetailPage: React.FC<StateDetailPageProps> = ({
   onOpenChecker,
   onNavigate
 }) => {
+  const { t } = useTranslation();
   const [data, setData] = useState<{
     state: LotteryState;
     schemes: LotteryScheme[];
@@ -94,14 +98,6 @@ export const StateDetailPage: React.FC<StateDetailPageProps> = ({
       '@type': 'Organization',
       'name': 'My India Lottery',
       'url': 'https://myindialottery.online'
-    },
-    'about': {
-      '@type': 'GovernmentOrganization',
-      'name': state.directorateName,
-      'areaServed': {
-        '@type': 'AdministrativeArea',
-        'name': state.name
-      }
     }
   };
 
@@ -114,6 +110,15 @@ export const StateDetailPage: React.FC<StateDetailPageProps> = ({
         url={canonicalUrl}
       />
 
+      <Breadcrumbs
+        items={[
+          { name: t('nav.home', 'Home'), url: '/' },
+          { name: t('nav.states', 'State Lotteries'), url: '/states' },
+          { name: `${state.name} Lottery Result` }
+        ]}
+        onNavigate={onNavigate}
+      />
+
       {/* Navigation & Controls Bar */}
       <div className="flex flex-wrap items-center justify-between gap-3">
         <button
@@ -121,26 +126,26 @@ export const StateDetailPage: React.FC<StateDetailPageProps> = ({
           className="inline-flex items-center gap-2 text-sm font-extrabold text-blue-700 hover:text-blue-900 transition-colors cursor-pointer"
         >
           <ArrowLeft className="w-4 h-4" />
-          <span>Back to All States</span>
+          <span>{t('common.back', 'Back to All States')}</span>
         </button>
 
         <div className="flex items-center gap-2">
           {onOpenChecker && (
             <button
               onClick={onOpenChecker}
-              className="inline-flex items-center gap-1.5 text-xs font-bold bg-blue-600 text-white hover:bg-blue-700 px-3.5 py-1.5 rounded transition-colors"
+              className="inline-flex items-center gap-1.5 text-xs font-bold bg-blue-600 text-white hover:bg-blue-700 px-3.5 py-1.5 rounded transition-colors cursor-pointer"
             >
               <Search className="w-3.5 h-3.5" />
-              <span>Verify Ticket</span>
+              <span>{t('nav.verifyTicket', 'Verify Ticket')}</span>
             </button>
           )}
           {onNavigate && (
             <button
               onClick={() => onNavigate('/lottery-sambad-old-result')}
-              className="inline-flex items-center gap-1.5 text-xs font-bold bg-slate-100 text-slate-800 hover:bg-slate-200 border border-slate-300 px-3.5 py-1.5 rounded transition-colors"
+              className="inline-flex items-center gap-1.5 text-xs font-bold bg-slate-100 text-slate-800 hover:bg-slate-200 border border-slate-300 px-3.5 py-1.5 rounded transition-colors cursor-pointer"
             >
               <History className="w-3.5 h-3.5 text-blue-600" />
-              <span>Old Results Archive</span>
+              <span>{t('nav.oldResults', 'Old Results Archive')}</span>
             </button>
           )}
         </div>
@@ -152,7 +157,7 @@ export const StateDetailPage: React.FC<StateDetailPageProps> = ({
           <div className="space-y-2">
             <div className="flex items-center gap-2 flex-wrap">
               <span className="text-xs font-extrabold uppercase bg-blue-600 text-white px-3 py-1 rounded">
-                Authorized Government Lottery
+                {t('states.stateLotteryBadge', 'State Lottery Directory')}
               </span>
               <span className="text-xs text-slate-700 font-bold bg-slate-100 px-2.5 py-0.5 rounded border border-slate-300">
                 Code: {state.code}
@@ -173,7 +178,7 @@ export const StateDetailPage: React.FC<StateDetailPageProps> = ({
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-4 space-y-2 text-xs text-slate-700 min-w-[280px] self-start md:self-auto">
             <div className="text-blue-900 font-extrabold uppercase text-xs tracking-wider flex items-center gap-1.5">
               <Building2 className="w-4 h-4 text-blue-600" />
-              Directorate Department
+              {t('states.officialDirectorate', 'Directorate Department')}
             </div>
             <div className="font-bold text-slate-900 text-sm">{state.directorateName}</div>
             <div className="text-xs text-slate-600">{state.gazetteDept}</div>
@@ -185,7 +190,7 @@ export const StateDetailPage: React.FC<StateDetailPageProps> = ({
                 className="text-blue-700 hover:text-blue-900 font-extrabold flex items-center gap-1 text-xs"
               >
                 <ExternalLink className="w-3.5 h-3.5" />
-                Visit Directorate Portal
+                {t('states.govPortal', 'Visit Directorate Portal')}
               </a>
             </div>
           </div>
@@ -200,7 +205,7 @@ export const StateDetailPage: React.FC<StateDetailPageProps> = ({
               {seoConfig?.h2 || `Recent ${state.name} Draw Results & Gazette`}
             </h2>
             <p className="text-xs sm:text-sm text-slate-600 font-medium mt-0.5">
-              Live winning ticket numbers and gazette sheets for today and recent draws.
+              {t('states.recentDrawsSubtitle', 'Live winning ticket numbers and gazette sheets for today and recent draws.')}
             </p>
           </div>
 
@@ -211,6 +216,50 @@ export const StateDetailPage: React.FC<StateDetailPageProps> = ({
             </div>
           )}
         </div>
+
+        {/* Mandatory Independent Result Notice */}
+        <div className="bg-slate-50 border border-slate-300 rounded-md p-3 text-xs text-slate-700 leading-relaxed font-medium space-y-1">
+          <p className="font-bold text-slate-900">
+            Source/reference: Official lottery source ({state.directorateName})
+          </p>
+          <p>
+            This website independently publishes this information for reference. Verify important results with the relevant official source.
+          </p>
+        </div>
+
+        {/* Kerala 1:00 PM vs 3:00 PM Draw Timing Clarification Callout */}
+        {state.code === 'KL' && (
+          <div className="bg-blue-50/90 border-2 border-blue-600 rounded-lg p-5 space-y-3 text-xs leading-relaxed">
+            <div className="flex items-center gap-2 font-black text-blue-900 text-sm uppercase">
+              <Clock className="w-4 h-4 text-blue-600" />
+              <span>Search Clarification: Does Kerala Have a 1:00 PM Lottery Draw?</span>
+            </div>
+            <p className="text-slate-800 font-medium">
+              If you searched for <strong>"Kerala lottery 1:00 p.m."</strong> or <strong>"Kerala lottery result 1 PM"</strong>:
+              Please note that <strong>Kerala State Lotteries are conducted daily strictly at 3:00 PM</strong> at Gorky Bhavan, Thiruvananthapuram. The Government of Kerala Taxes Department does not organize any 1:00 PM draw.
+            </p>
+            <p className="text-slate-700 font-medium">
+              In India, the popular 1:00 PM daily draw is the <strong>Nagaland State Dear Morning lottery (Dear Lottery Sambad)</strong>. If you hold a 1:00 PM ticket, you can view the 1:00 PM winning numbers on our Dear Lottery page below:
+            </p>
+            <div className="flex flex-wrap gap-2 pt-1">
+              <button
+                type="button"
+                onClick={() => onNavigate && onNavigate('/dear-lottery-result-today')}
+                className="px-3.5 py-1.5 bg-blue-600 text-white font-bold rounded hover:bg-blue-700 transition-colors cursor-pointer"
+              >
+                View Dear Lottery 1:00 PM Result &rarr;
+              </button>
+              <button
+                type="button"
+                onClick={() => onNavigate && onNavigate('/previous')}
+                className="px-3.5 py-1.5 bg-white text-blue-900 border border-blue-300 font-bold rounded hover:bg-blue-50 transition-colors cursor-pointer flex items-center gap-1"
+              >
+                <History className="w-3.5 h-3.5 text-blue-600" />
+                <span>Search Kerala Lottery Previous Results Archive</span>
+              </button>
+            </div>
+          </div>
+        )}
 
         {recentDraws.length === 0 ? (
           <div className="p-8 bg-white border-2 border-slate-200 rounded-lg text-center space-y-2 shadow-xs">

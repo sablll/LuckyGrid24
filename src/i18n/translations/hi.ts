@@ -1,0 +1,156 @@
+import { TranslationDictionary } from '../types';
+
+export const hi: TranslationDictionary = {
+  // Brand & Top Header
+  'brand.name': 'MY INDIA LOTTERY',
+  'brand.tagline': 'नवीनतम लॉटरी परिणाम और पुरालेख',
+  'topbar.independent': 'स्वतंत्र लॉटरी परिणाम पोर्टल • दैनिक ड्रॉ अपडेट्स',
+  'topbar.crossChecked': 'आधिकारिक स्रोतों से सत्यापित परिणाम',
+  'topbar.act': 'लॉटरी (विनियमन) अधिनियम, 1998',
+
+  // Navigation
+  'nav.home': 'होम',
+  'nav.lotterySambad': 'लॉटरी संबाद',
+  'nav.dearLottery': 'डियर लॉटरी',
+  'nav.allResults': 'सभी परिणाम',
+  'nav.states': 'राज्य',
+  'nav.oldResults': 'पुराने परिणाम',
+  'nav.timingsGuide': 'समय गाइड',
+  'nav.search': 'खोजें',
+  'nav.verifyTicket': 'टिकट जांचें',
+  'nav.checkWinningNumber': 'विजेता टिकट संख्या जांचें',
+  'nav.chooseLanguage': 'भाषा बदलें',
+
+  // Hero & Search
+  'hero.badge': 'स्वतंत्र सूचना पोर्टल • दैनिक लाइव ड्रॉ',
+  'hero.title': 'आज का ऑल इंडिया लॉटरी परिणाम',
+  'hero.subtitle': 'माई इंडिया लॉटरी • राज्य-वार ड्रॉ परिणाम, समय और पुरालेख',
+  'hero.description': 'केरल (दोपहर 3 बजे), नागालैंड डियर (दोपहर 1 बजे, शाम 6 बजे, रात 8 बजे), सिक्किम और पंजाब के लाइव विजेता नंबर। अधिकृत राज्यों के आधिकारिक सरकारी राजपत्र से सत्यापित।',
+  'hero.searchPlaceholder': 'लॉटरी नाम या टिकट नंबर खोजें',
+  'hero.searchButton': 'परिणाम खोजें',
+  'hero.verifyButton': 'टिकट जांचें',
+  'hero.quickStateTitle': 'भारत के कानूनी राज्य लॉटरी देखें:',
+
+  // Results Section
+  'results.latestTitle': 'नवीनतम लॉटरी परिणाम',
+  'results.latestSubtitle': 'राजपत्र प्रकाशनों से क्रॉस-चेक किए गए लाइव विजेता नंबर।',
+  'results.syncButton': 'आधिकारिक परिणाम सिंक करें',
+  'results.syncing': 'कनेक्ट हो रहा है...',
+  'results.allLatestButton': 'आज के सभी परिणाम',
+  'results.drawNumber': 'ड्रॉ #{number}',
+  'results.gazetteImage': 'राजपत्र छवि',
+  'results.officialBadge': 'आधिकारिक',
+  'results.ticketPrice': 'टिकट: {price}',
+  'results.seriesLabel': 'सीरीज़:',
+  'results.firstPrizeJackpot': 'प्रथम पुरस्कार (जैकपॉट)',
+  'results.consolationPrize': 'सांत्वना पुरस्कार: {amount}',
+  'results.consolationNote': '(समान 5/6 अंक)',
+  'results.otherPrizes': 'अन्य विजेता पुरस्कार:',
+  'results.verifyTicketAction': 'टिकट जांचें',
+  'results.fullResult': 'पूर्ण परिणाम',
+  'results.viewGazette': 'आधिकारिक राजपत्र स्कैन',
+  'results.sourceLabel': 'आधिकारिक स्रोत',
+  'results.disclaimerNote': 'यह वेबसाइट केवल संदर्भ हेतु स्वतंत्र रूप से यह जानकारी प्रकाशित करती है। कृपया महत्वपूर्ण परिणामों को संबंधित आधिकारिक स्रोत से अवश्य सत्यापित करें।',
+  'results.noResultsToday': 'आज के लिए अभी तक कोई परिणाम दर्ज नहीं हुआ है। आधिकारिक ड्रॉ के तुरंत बाद परिणाम यहां दिखाई देते हैं।',
+
+  // Verification Statuses
+  'status.verifiedOfficial': 'सत्यापित आधिकारिक',
+  'status.provisional': 'अनंतिम (सत्यापन जारी)',
+  'status.unverified': 'असत्यापित',
+
+  // Upcoming Draws Section
+  'draws.upcomingTitle': 'आगामी ड्रॉ',
+  'draws.upcomingSubtitle': 'पूरे भारत में निर्धारित लॉटरी ड्रॉ और आधिकारिक राजपत्र समय।',
+  'draws.officialScheduleBadge': 'आधिकारिक दैनिक समय सारणी',
+  'draws.frequencyDaily': 'दैनिक ड्रॉ',
+  'draws.frequencyWeekly': 'साप्ताहिक ड्रॉ',
+  'draws.frequencyBumper': 'बम्पर / उत्सव ड्रॉ',
+  'draws.viewDraws': 'राज्य समय-सारणी देखें',
+
+  // States Section
+  'states.sectionTitle': 'राज्य लॉटरी जानकारी',
+  'states.sectionSubtitle': 'केंद्रीय अधिनियम 39, 1998 के तहत संचालित कानूनी सरकारी राज्य लॉटरी की निर्देशिका।',
+  'states.viewAllButton': 'सभी राज्य गाइड देखें',
+  'states.established': 'स्थापना: {year}',
+  'states.schemesCount': '{count} दैनिक योजनाएं',
+  'states.drawTimes': 'ड्रॉ का समय: {times}',
+  'states.legalNotice': 'केंद्रीय लॉटरी अधिनियम 1998 की धारा 4 के तहत अधिकृत।',
+
+  // Ticket Checker Modal
+  'checker.modalTitle': 'आधिकारिक टिकट सत्यापन टूल',
+  'checker.modalSubtitle': 'सत्यापित राजपत्र विजेता सूचियों के साथ अपने भौतिक टिकट नंबर का मिलान करें।',
+  'checker.ticketLabel': 'टिकट नंबर दर्ज करें',
+  'checker.ticketPlaceholder': 'उदा. 74A 12345 या 12345',
+  'checker.stateLabel': 'राज्य चुनें (वैकल्पिक)',
+  'checker.allStates': 'सभी राज्य',
+  'checker.targetDrawOnly': 'केवल चयनित ड्रॉ जांचें',
+  'checker.verifyButton': 'नंबर सत्यापित करें',
+  'checker.verifying': 'राजपत्र से मिलान जारी है...',
+  'checker.resultFound': 'बधाई हो! विजेता टिकट मिल गया',
+  'checker.resultNotFound': 'जांचे गए ड्रॉ में कोई विजेता मेल नहीं मिला',
+  'checker.congratsMessage': 'आपका टिकट एक आधिकारिक विजेता श्रेणी से मेल खाता है!',
+  'checker.notFoundMessage': 'यह नंबर चयनित ड्रॉ के किसी भी विजेता श्रेणी में उपलब्ध नहीं है।',
+  'checker.claimReminder': 'भौतिक सत्यापन: विजेता टिकट केवल आधिकारिक निदेशालय या अधिकृत राष्ट्रीयकृत बैंक में ही जमा करें।',
+  'checker.close': 'बंद करें',
+
+  // Common UI States
+  'common.loading': 'आधिकारिक लॉटरी डेटा लोड हो रहा है...',
+  'common.loadingSub': 'आधिकारिक राज्य निदेशालय राजपत्रों से कनेक्ट हो रहा है...',
+  'common.errorTitle': 'लॉटरी रिकॉर्ड लोड करने में विफल',
+  'common.errorMessage': 'आधिकारिक राज्य परिणाम सर्वर से संपर्क करने में त्रुटि हुई।',
+  'common.retry': 'पुनः प्रयास करें',
+  'common.emptyTitle': 'कोई लॉटरी रिकॉर्ड नहीं मिला',
+  'common.emptyMessage': 'कृपया अपनी खोज मानदंड बदलें, अन्य राज्य चुनें या फ़िल्टर साफ़ करें।',
+  'common.clearFilters': 'सभी फ़िल्टर साफ़ करें',
+  'common.search': 'खोजें',
+  'common.filterByDate': 'तिथि अनुसार फ़िल्टर करें',
+  'common.back': 'पीछे',
+  'common.backToResults': 'परिणामों पर वापस जाएं',
+  'common.all': 'सभी',
+  'common.viewAll': 'सभी देखें',
+  'common.download': 'राजपत्र PDF / स्कैन डाउनलोड करें',
+  'common.independentNotice': 'स्रोत/संदर्भ: आधिकारिक लॉटरी स्रोत। यह वेबसाइट केवल संदर्भ के लिए स्वतंत्र रूप से प्रकाशित करती है। आधिकारिक स्रोत से जांच अवश्य करें।',
+
+  // Legal & Informational Pages
+  'legal.aboutTitle': 'माई इंडिया लॉटरी के बारे में',
+  'legal.aboutSub': 'एक स्वतंत्र सूचनात्मक वेबसाइट जो सार्वजनिक रूप से उपलब्ध आधिकारिक स्रोतों से सत्यापित लॉटरी परिणाम और पुरालेख प्रदान करती है।',
+  'legal.editorialTitle': 'संपादकीय नीति और सत्यापन पद्धति',
+  'legal.disclaimerTitle': 'सांविधिक कानूनी अस्वीकरण',
+  'legal.privacyTitle': 'गोपनीयता नीति (Privacy Policy)',
+  'legal.termsTitle': 'नियम और शर्तें (Terms & Conditions)',
+  'legal.contactTitle': 'हमसे संपर्क करें और निदेशालय पूछताछ',
+  'legal.contactSub': 'क्या आपके पास कोई सुधार, राजपत्र सत्यापन अनुरोध या सामान्य प्रश्न है? हमारे संपादकीय डेस्क को भेजें।',
+  'legal.nonAffiliation': 'माई इंडिया लॉटरी एक स्वतंत्र सूचनात्मक वेबसाइट है। यह किसी भी राज्य सरकार या सरकारी लॉटरी विभाग से संबद्ध या स्वामित्व में नहीं है। हम टिकट नहीं बेचते हैं।',
+  'legal.eighteenPlus': 'भागीदारी केवल 18 वर्ष या उससे अधिक आयु के व्यक्तियों के लिए उन राज्यों में सीमित है जहाँ लॉटरी कानूनी रूप से मान्य है।',
+
+  // Footer
+  'footer.independentSummary': 'भारतीय राज्य लॉटरी परिणामों के लिए स्वतंत्र सूचनात्मक और अभिलेखीय संसाधन। आधिकारिक सरकारी राजपत्रों से सत्यापित।',
+  'footer.quickLinks': 'त्वरित नेविगेशन',
+  'footer.legalTitle': 'कानूनी और अनुपालन',
+  'footer.statesTitle': 'राज्य लॉटरी',
+  'footer.cookieSettings': 'कुकी सेटिंग्स',
+  'footer.copyright': '© {year} My India Lottery. सर्वाधिकार सुरक्षित। केवल सूचना और संदर्भ हेतु।',
+
+  // Cookie Consent
+  'cookie.bannerTitle': 'कुकी और गोपनीयता पारदर्शिता',
+  'cookie.bannerText': 'हम वेबसाइट की कार्यक्षमता और आपकी गोपनीयता प्राथमिकताओं के सम्मान के लिए कुकीज़ का उपयोग करते हैं। आप किसी भी समय अपनी पसंद बदल सकते हैं।',
+  'cookie.acceptAll': 'सभी स्वीकार करें',
+  'cookie.essentialOnly': 'केवल आवश्यक',
+  'cookie.customize': 'प्राथमिकताएं बदलें',
+  'cookie.modalTitle': 'कुकी प्राथमिकताएं',
+  'cookie.essentialLabel': 'अति आवश्यक (हमेशा सक्रिय)',
+  'cookie.essentialDesc': 'सुरक्षा, सत्र और भाषा चयन के लिए आवश्यक। इसे बंद नहीं किया जा सकता।',
+  'cookie.analyticsLabel': 'विश्लेषिकी और प्रदर्शन',
+  'cookie.analyticsDesc': 'वेबसाइट के अनुभव और सत्यापन गति को बेहतर बनाने में सहायता करता है।',
+  'cookie.advertisingLabel': 'विज्ञापन और वैयक्तिकरण',
+  'cookie.advertisingDesc': 'इस निःशुल्क सूचना पोर्टल के रखरखाव में सहायता करता है।',
+  'cookie.savePreferences': 'प्राथमिकताएं सहेजें',
+
+  // Language Selector UI
+  'lang.title': 'वेबसाइट की भाषा चुनें',
+  'lang.subtitle': 'नेविगेशन, परिणाम और सत्यापन गाइड के लिए अपनी पसंदीदा भाषा चुनें।',
+  'lang.searchPlaceholder': 'भाषा या लिपि खोजें...',
+  'lang.note': 'आपकी चुनी हुई भाषा अगली बार के लिए सहेज ली जाएगी। आधिकारिक लॉटरी संख्या और ड्रॉ आईडी अपरिवर्तित रहेंगे।',
+  'lang.current': 'वर्तमान',
+  'lang.fallbackNotice': 'तैयार भाषा: स्थानीय लिपि में मुख्य नेविगेशन उपलब्ध है, कानूनी विवरण हेतु अंग्रेजी फॉलबैक है।'
+};

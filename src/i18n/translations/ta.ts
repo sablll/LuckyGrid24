@@ -1,0 +1,156 @@
+import { TranslationDictionary } from '../types';
+
+export const ta: TranslationDictionary = {
+  // Brand & Top Header
+  'brand.name': 'MY INDIA LOTTERY',
+  'brand.tagline': 'சமீபத்திய லாட்டரி முடிவுகள் மற்றும் காப்பகங்கள்',
+  'topbar.independent': 'சுயாதீன லாட்டரி முடிவு தளம் • தினசரி குலுக்கல் தகவல்கள்',
+  'topbar.crossChecked': 'அதிகாரப்பூர்வ வர்த்தமானி மூலம் சரிபார்க்கப்பட்ட முடிவுகள்',
+  'topbar.act': 'லாட்டரி (ஒழுங்குமுறை) சட்டம், 1998',
+
+  // Navigation
+  'nav.home': 'முகப்பு',
+  'nav.lotterySambad': 'லாட்டரி சம்பாத்',
+  'nav.dearLottery': 'டியர் லாட்டரி',
+  'nav.allResults': 'அனைத்து முடிவுகள்',
+  'nav.states': 'மாநிலங்கள்',
+  'nav.oldResults': 'பழைய முடிவுகள்',
+  'nav.timingsGuide': 'நேர வழிகாட்டி',
+  'nav.search': 'தேடு',
+  'nav.verifyTicket': 'டிக்கெட்டைச் சரிபார்க்கவும்',
+  'nav.checkWinningNumber': 'வெற்றி பெற்ற டிக்கெட் எண்ணைச் சரிபார்க்கவும்',
+  'nav.chooseLanguage': 'மொழி தேர்வு',
+
+  // Hero & Search
+  'hero.badge': 'சுயாதீன தகவல் தளம் • தினசரி நேரடி குலுக்கல்',
+  'hero.title': 'இன்றைய அகில இந்திய லாட்டரி முடிவுகள்',
+  'hero.subtitle': 'மை இந்தியா லாட்டரி • மாநில அளவிலான குலுக்கல் முடிவுகள் மற்றும் காப்பகங்கள்',
+  'hero.description': 'கேரளா (பிற்பகல் 3 மணி), நாகாலாந்து டியர் (மதியம் 1, மாலை 6, இரவு 8), சிக்கிம் மற்றும் பஞ்சாப் லாட்டரி முடிவுகள். அதிகாரப்பூர்வ அரசு வர்த்தமானி மூலம் சரிபார்க்கப்பட்டது.',
+  'hero.searchPlaceholder': 'லாட்டரி பெயர் அல்லது டிக்கெட் எண்ணை உள்ளிடவும்',
+  'hero.searchButton': 'முடிவுகளைத் தேடு',
+  'hero.verifyButton': 'டிக்கெட்டைச் சரிபார்',
+  'hero.quickStateTitle': 'இந்தியாவில் உள்ள சட்டப்பூர்வ மாநில லாட்டரிகள்:',
+
+  // Results Section
+  'results.latestTitle': 'சமீபத்திய லாட்டரி முடிவுகள்',
+  'results.latestSubtitle': 'அரசு வர்த்தமானி வெளியீட்டின்படி உடனுக்குடன் புதுப்பிக்கப்படும் வெற்றி எண்கள்.',
+  'results.syncButton': 'அதிகாரப்பூர்வ முடிவுகளை ஒத்திசைக்கவும்',
+  'results.syncing': 'இணைக்கப்படுகிறது...',
+  'results.allLatestButton': 'இன்றைய அனைத்து முடிவுகள்',
+  'results.drawNumber': 'குலுக்கல் #{number}',
+  'results.gazetteImage': 'வர்த்தமானி படம்',
+  'results.officialBadge': 'அதிகாரப்பூர்வமானது',
+  'results.ticketPrice': 'டிக்கெட் விலை: {price}',
+  'results.seriesLabel': 'தொடர்:',
+  'results.firstPrizeJackpot': 'முதல் பரிசு (ஜாக்பாட்)',
+  'results.consolationPrize': 'ஆறுதல் பரிசு: {amount}',
+  'results.consolationNote': '(ஒரே 5/6 இலக்கங்கள்)',
+  'results.otherPrizes': 'மற்ற வெற்றிப் பரிசுகள்:',
+  'results.verifyTicketAction': 'டிக்கெட்டைச் சரிபார்',
+  'results.fullResult': 'முழு முடிவு',
+  'results.viewGazette': 'அதிகாரப்பூர்வ வர்த்தமானி நகல்',
+  'results.sourceLabel': 'அதிகாரப்பூர்வ மூலம்',
+  'results.disclaimerNote': 'இந்த இணையதளம் தகவல் நோக்கங்களுக்காக மட்டுமே சுயாதீனமாக இதை வெளியிடுகிறது. அரசு வர்த்தமானியுடன் சரிபார்க்கவும்.',
+  'results.noResultsToday': 'இன்றைய புதிய முடிவுகள் இன்னும் பதிவு செய்யப்படவில்லை. அதிகாரப்பூர்வ குலுக்கலுக்குப் பின் உடனடியாகக் கிடைக்கும்.',
+
+  // Verification Statuses
+  'status.verifiedOfficial': 'சரிபார்க்கப்பட்ட அதிகாரப்பூர்வ முடிவு',
+  'status.provisional': 'தற்காலிகமானது (சரிபார்ப்பில் உள்ளது)',
+  'status.unverified': 'சரிபார்க்கப்படாதது',
+
+  // Upcoming Draws Section
+  'draws.upcomingTitle': 'வரவிருக்கும் குலுக்கல்கள்',
+  'draws.upcomingSubtitle': 'இந்திய மாநில லாட்டரி குலுக்கல்களின் சரியான நேர அட்டவணை.',
+  'draws.officialScheduleBadge': 'அதிகாரப்பூர்வ தினசரி அட்டவணை',
+  'draws.frequencyDaily': 'தினசரி குலுக்கல்',
+  'draws.frequencyWeekly': 'வாராந்திர குலுக்கல்',
+  'draws.frequencyBumper': 'பம்பர் / பண்டிகை குலுக்கல்',
+  'draws.viewDraws': 'அட்டவணையைப் பார்க்கவும்',
+
+  // States Section
+  'states.sectionTitle': 'மாநில லாட்டரி தகவல்கள்',
+  'states.sectionSubtitle': '1998 ஆம் ஆண்டின் மத்திய சட்டத்தின் கீழ் இயங்கும் சட்டப்பூர்வ அரசு லாட்டரிகள்.',
+  'states.viewAllButton': 'அனைத்து மாநில வழிகாட்டிகளையும் பார்க்கவும்',
+  'states.established': 'தொடங்கப்பட்டது: {year}',
+  'states.schemesCount': '{count} தினசரி திட்டங்கள்',
+  'states.drawTimes': 'குலுக்கல் நேரம்: {times}',
+  'states.legalNotice': 'மத்திய லாட்டரி சட்டம் 1998 பிரிவு 4 இன் கீழ் அங்கீகரிக்கப்பட்டது.',
+
+  // Ticket Checker Modal
+  'checker.modalTitle': 'அதிகாரப்பூர்வ டிக்கெட் சரிபார்ப்பு கருவி',
+  'checker.modalSubtitle': 'வர்த்தமானி வெற்றிப் பட்டியலுடன் உங்கள் டிக்கெட் எண்ணை ஒப்பிட்டுப் பார்க்கவும்.',
+  'checker.ticketLabel': 'டிக்கெட் எண்ணை உள்ளிடவும்',
+  'checker.ticketPlaceholder': 'எ.கா. 74A 12345 அல்லது 12345',
+  'checker.stateLabel': 'மாநிலத்தைத் தேர்ந்தெடுக்கவும்',
+  'checker.allStates': 'அனைத்து மாநிலங்கள்',
+  'checker.targetDrawOnly': 'தேர்ந்தெடுத்த குலுக்கல் மட்டும்',
+  'checker.verifyButton': 'எண்ணைச் சரிபார்க்கவும்',
+  'checker.verifying': 'வர்த்தமானியுடன் ஒப்பிடப்படுகிறது...',
+  'checker.resultFound': 'வாழ்த்துகள்! வெற்றி பெற்ற எண் கிடைத்தது',
+  'checker.resultNotFound': 'தேர்ந்தெடுக்கப்பட்ட குலுக்கலில் பரிசு எண் பொருந்தவில்லை',
+  'checker.congratsMessage': 'உங்கள் டிக்கெட் அதிகாரப்பூர்வ பரிசுப் பட்டியலுடன் பொருந்துகிறது!',
+  'checker.notFoundMessage': 'இந்த எண் தேர்ந்தெடுக்கப்பட்ட குலுக்கலின் வெற்றிப் பட்டியலில் இல்லை.',
+  'checker.claimReminder': 'உறுதிப்படுத்தல்: பரிசு பெற்ற டிக்கெட்டுகளை அரசு இயக்குநரகம் அல்லது வங்கியில் மட்டுமே ஒப்படைக்கவும்.',
+  'checker.close': 'மூடு',
+
+  // Common UI States
+  'common.loading': 'அதிகாரப்பூர்வ லாட்டரி தகவல்கள் ஏற்றப்படுகின்றன...',
+  'common.loadingSub': 'மாநில அரசு வர்த்தமானியோடு இணைக்கப்படுகிறது...',
+  'common.errorTitle': 'தகவல்களை ஏற்றுவதில் தோல்வி',
+  'common.errorMessage': 'அரசு சேவையகத்துடன் தொடர்பு கொள்வதில் பிழை ஏற்பட்டது.',
+  'common.retry': 'மீண்டும் முயற்சிக்கவும்',
+  'common.emptyTitle': 'தகவல்கள் எதுவும் கிடைக்கவில்லை',
+  'common.emptyMessage': 'வேறு மாநிலத்தைத் தேர்ந்தெடுக்கவும் அல்லது வடிப்பான்களை அழிக்கவும்.',
+  'common.clearFilters': 'அனைத்து வடிப்பான்களையும் அழி',
+  'common.search': 'தேடு',
+  'common.filterByDate': 'தேதி வாரியாக',
+  'common.back': 'பின்னால்',
+  'common.backToResults': 'முடிவுகளுக்குத் திரும்பு',
+  'common.all': 'அனைத்தும்',
+  'common.viewAll': 'அனைத்தையும் பார்க்கவும்',
+  'common.download': 'வர்த்தமானி PDF பதிவிறக்கம்',
+  'common.independentNotice': 'ஆதாரம்: அதிகாரப்பூர்வ வர்த்தமானி. இந்த தளம் தகவல் நோக்கங்களுக்காக மட்டுமே செயல்படுகிறது.',
+
+  // Legal & Informational Pages
+  'legal.aboutTitle': 'மை இந்தியா லாட்டரி பற்றி',
+  'legal.aboutSub': 'அரசு வர்த்தமானிகளிலிருந்து தகவல்களைச் சேகரித்து வழங்கும் ஒரு சுயாதீன தகவல் தளம்.',
+  'legal.editorialTitle': 'தலையங்கக் கொள்கை & சரிபார்ப்பு முறை',
+  'legal.disclaimerTitle': 'சட்டப்பூர்வ மறுப்புரை (Disclaimer)',
+  'legal.privacyTitle': 'தனியுரிமைக் கொள்கை (Privacy Policy)',
+  'legal.termsTitle': 'விதிமுறைகள் மற்றும் நிபந்தனைகள் (Terms)',
+  'legal.contactTitle': 'எங்களைத் தொடர்பு கொள்ள',
+  'legal.contactSub': 'ஏதேனும் திருத்தங்கள் அல்லது விசாரணைகள் இருந்தால் எங்கள் ஆசிரியப் பிரிவைத் தொடர்பு கொள்ளவும்.',
+  'legal.nonAffiliation': 'மை இந்தியா லாட்டரி ஒரு சுயாதீன இணையதளம். அரசுடனோ அல்லது லாட்டரி துறையுடனோ இதற்கு நேரடி தொடர்பு இல்லை.',
+  'legal.eighteenPlus': '18 வயது அல்லது அதற்கு மேற்பட்டவர்களுக்கு மட்டுமே பங்கேற்பு அனுமதிக்கப்படுகிறது.',
+
+  // Footer
+  'footer.independentSummary': 'இந்திய மாநில லாட்டரி முடிவுகளுக்கான சுயாதீன தகவல் தளம். அரசு வர்த்தமானிகளோடு சரிபார்க்கப்பட்டது.',
+  'footer.quickLinks': 'விரைவு வழிகள்',
+  'footer.legalTitle': 'சட்டம் மற்றும் இணக்கம்',
+  'footer.statesTitle': 'மாநில லாட்டரிகள்',
+  'footer.cookieSettings': 'குக்கீ அமைப்புகள்',
+  'footer.copyright': '© {year} My India Lottery. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை. தகவல் பயன்பாட்டிற்கு மட்டுமே.',
+
+  // Cookie Consent
+  'cookie.bannerTitle': 'குக்கீ & தனியுரிமை வெளிப்படைத்தன்மை',
+  'cookie.bannerText': 'சிறந்த அனுபவத்தை வழங்க நாங்கள் குக்கீகளைப் பயன்படுத்துகிறோம். உங்கள் விருப்பங்களை எப்போது வேண்டுமானாலும் மாற்றலாம்.',
+  'cookie.acceptAll': 'அனைத்தையும் ஏற்றுக்கொள்',
+  'cookie.essentialOnly': 'அவசியமானது மட்டும்',
+  'cookie.customize': 'விருப்பங்களை மாற்று',
+  'cookie.modalTitle': 'குக்கீ விருப்பங்கள்',
+  'cookie.essentialLabel': 'அத்தியாவசியமானவை (எப்போதும் செயல்படும்)',
+  'cookie.essentialDesc': 'பாதுகாப்பு மற்றும் மொழித் தேர்வுக்கு இன்றியமையாதது.',
+  'cookie.analyticsLabel': 'பகுப்பாய்வு',
+  'cookie.analyticsDesc': 'இணையதளத்தின் வேகத்தை மேம்படுத்த உதவுகிறது.',
+  'cookie.advertisingLabel': 'விளம்பரங்கள்',
+  'cookie.advertisingDesc': 'இலவச சேவையைத் தொடர உதவுகிறது.',
+  'cookie.savePreferences': 'விருப்பங்களைச் சேமிக்கவும்',
+
+  // Language Selector UI
+  'lang.title': 'இணையதள மொழியைத் தேர்ந்தெடுக்கவும்',
+  'lang.subtitle': 'மெனுக்கள் மற்றும் முடிவுகளுக்கு உங்கள் விருப்பமான மொழியைத் தேர்ந்தெடுக்கவும்.',
+  'lang.searchPlaceholder': 'மொழியைத் தேடு...',
+  'lang.note': 'உங்கள் தேர்வு எதிர்கால வருகைகளுக்காகச் சேமிக்கப்படும். லாட்டரி எண்கள் மாற்றமின்றி இருக்கும்.',
+  'lang.current': 'தற்போதைய',
+  'lang.fallbackNotice': 'தயாராக உள்ள மொழி: முதன்மை மெனுக்கள் உள்ளூர் மொழியில் கிடைக்கின்றன.'
+};

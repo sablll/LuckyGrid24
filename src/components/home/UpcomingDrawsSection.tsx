@@ -1,6 +1,7 @@
 import React from 'react';
 import { UpcomingDraw } from '../../types/lottery';
-import { Clock, Trophy, Calendar, Sparkles } from 'lucide-react';
+import { Clock, Trophy, Calendar } from 'lucide-react';
+import { useTranslation } from '../../i18n/LanguageContext';
 
 interface UpcomingDrawsSectionProps {
   draws: UpcomingDraw[];
@@ -8,6 +9,8 @@ interface UpcomingDrawsSectionProps {
 }
 
 export const UpcomingDrawsSection: React.FC<UpcomingDrawsSectionProps> = ({ draws, onSelectState }) => {
+  const { t } = useTranslation();
+
   return (
     <section className="my-10">
       {/* Section Header */}
@@ -16,15 +19,15 @@ export const UpcomingDrawsSection: React.FC<UpcomingDrawsSectionProps> = ({ draw
           <div className="flex items-center gap-2">
             <Clock className="w-6 h-6 text-blue-600" />
             <h2 className="text-2xl sm:text-3xl font-black text-blue-900 tracking-tight uppercase">
-              Upcoming Draws
+              {t('draws.upcomingTitle', 'Upcoming Draws')}
             </h2>
           </div>
           <p className="text-xs sm:text-sm text-slate-600 mt-1 font-semibold">
-            Scheduled lottery draws and official gazette timings across India.
+            {t('draws.upcomingSubtitle', 'Scheduled lottery draws and official gazette timings across India.')}
           </p>
         </div>
         <div className="text-xs font-bold text-blue-900 self-start sm:self-auto bg-blue-50 px-3 py-1.5 rounded-lg border border-blue-200">
-          Official Daily Schedule
+          {t('draws.officialScheduleBadge', 'Official Daily Schedule')}
         </div>
       </div>
 
@@ -56,20 +59,31 @@ export const UpcomingDrawsSection: React.FC<UpcomingDrawsSectionProps> = ({ draw
                   {draw.lotteryName}
                 </h3>
                 <p className="text-xs text-slate-500 font-medium">
-                  Draw Schedule: {draw.frequency || 'Daily Draw'}
+                  {t('draws.frequencyDaily', 'Daily Authorized Draw')}
                 </p>
+              </div>
+
+              {/* Prize Badge */}
+              <div className="bg-blue-50 rounded-lg p-3 border border-blue-200 mb-2">
+                <div className="text-[11px] font-bold text-blue-800 uppercase flex items-center gap-1">
+                  <Trophy className="w-3.5 h-3.5 text-blue-600" />
+                  <span>{t('results.firstPrizeJackpot', '1st Prize (Jackpot)')}</span>
+                </div>
+                <div className="text-base font-black text-blue-900 font-mono-code mt-0.5">
+                  {draw.firstPrize}
+                </div>
               </div>
             </div>
 
-            {/* Prize & Price summary bar */}
-            <div className="pt-3 border-t border-slate-200 flex items-center justify-between text-xs mt-auto">
-              <div className="flex items-center gap-1.5 text-blue-900 font-black text-xs sm:text-sm font-mono-code">
-                <Trophy className="w-4 h-4 text-blue-600 shrink-0" />
-                <span>1st: {draw.firstPrize}</span>
-              </div>
-              <div className="text-xs text-slate-700 bg-slate-100 px-2.5 py-1 rounded font-bold">
-                Ticket: <span className="text-blue-900 font-black">{draw.ticketPrice}</span>
-              </div>
+            {/* Action Row */}
+            <div className="pt-2.5 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500 font-semibold">
+              <span className="flex items-center gap-1">
+                <Calendar className="w-3.5 h-3.5 text-blue-600" />
+                <span>{draw.drawDate}</span>
+              </span>
+              <span className="text-blue-600 font-bold hover:underline">
+                {t('draws.viewDraws', 'View State Schedule')} &rarr;
+              </span>
             </div>
           </div>
         ))}

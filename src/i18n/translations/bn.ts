@@ -1,0 +1,156 @@
+import { TranslationDictionary } from '../types';
+
+export const bn: TranslationDictionary = {
+  // Brand & Top Header
+  'brand.name': 'MY INDIA LOTTERY',
+  'brand.tagline': 'তাজা লটারি রেজাল্ট ও আর্কাইভ',
+  'topbar.independent': 'স্বাধীন লটারি রেজাল্ট পোর্টাল • দৈনিক ড্র আপডেট',
+  'topbar.crossChecked': 'অফিসিয়াল সোর্স থেকে যাচাইকৃত ফলাফল',
+  'topbar.act': 'লটারিজ (রেগুলেশন) আইন, ১৯৯৮',
+
+  // Navigation
+  'nav.home': 'হোম',
+  'nav.lotterySambad': 'লটারি সংবাদ',
+  'nav.dearLottery': 'ডিয়ার লটারি',
+  'nav.allResults': 'সব ফলাফল',
+  'nav.states': 'রাজ্যসমূহ',
+  'nav.oldResults': 'পুরনো ফলাফল',
+  'nav.timingsGuide': 'সময়সূচি গাইড',
+  'nav.search': 'অনুসন্ধান',
+  'nav.verifyTicket': 'টিকিট যাচাই',
+  'nav.checkWinningNumber': 'বিজয়ী টিকিট নম্বর পরীক্ষা করুন',
+  'nav.chooseLanguage': 'ভাষা নির্বাচন',
+
+  // Hero & Search
+  'hero.badge': 'স্বাধীন তথ্য পোর্টাল • দৈনিক লাইভ ড্র',
+  'hero.title': 'আজকের অল ইন্ডিয়া লটারি রেজাল্ট',
+  'hero.subtitle': 'মাই ইন্ডিয়া লটারি • রাজ্যভিত্তিক ড্র ফলাফল, সময়সূচি ও আর্কাইভ',
+  'hero.description': 'নাগাল্যান্ড ডিয়ার (দুপুর ১টা, সন্ধ্যা ৬টা, রাত ৮টা), কেরালা (দুপুর ৩টা), সিকিম এবং পাঞ্জাব লটারির তাজা লাইভ রেজাল্ট। রাজ্য সরকারের অফিসিয়াল গেজেট থেকে সরাসরি যাচাইকৃত।',
+  'hero.searchPlaceholder': 'লটারি বা টিকিট নম্বর লিখুন',
+  'hero.searchButton': 'রেজাল্ট খুঁজুন',
+  'hero.verifyButton': 'টিকিট যাচাই',
+  'hero.quickStateTitle': 'ভারতের বৈধ রাজ্য লটারিসমূহ:',
+
+  // Results Section
+  'results.latestTitle': 'সর্বশেষ লটারি ফলাফল',
+  'results.latestSubtitle': 'অফিসিয়াল গেজেট অনুযায়ী লাইভ আপডেট করা বিজয়ী নম্বর।',
+  'results.syncButton': 'অফিসিয়াল রেজাল্ট সিঙ্ক করুন',
+  'results.syncing': 'সংযুক্ত হচ্ছে...',
+  'results.allLatestButton': 'আজকের সকল ফলাফল',
+  'results.drawNumber': 'ড্র #{number}',
+  'results.gazetteImage': 'গেজেট চিত্র',
+  'results.officialBadge': 'অফিসিয়াল',
+  'results.ticketPrice': 'টিকিট: {price}',
+  'results.seriesLabel': 'সিরিজ:',
+  'results.firstPrizeJackpot': '১ম পুরস্কার (জ্যাকপট)',
+  'results.consolationPrize': 'সান্ত্বনা পুরস্কার: {amount}',
+  'results.consolationNote': '(একই ৫/৬ অঙ্ক)',
+  'results.otherPrizes': 'অন্যান্য পুরস্কার:',
+  'results.verifyTicketAction': 'টিকিট যাচাই',
+  'results.fullResult': 'সম্পূর্ণ রেজাল্ট',
+  'results.viewGazette': 'অফিসিয়াল গেজেট কপি',
+  'results.sourceLabel': 'অফিসিয়াল সোর্স',
+  'results.disclaimerNote': 'এই ওয়েবসাইটটি কেবলমাত্র তথ্যের উদ্দেশ্যে স্বাধীনভাবে এটি প্রকাশ করে। যেকোনো ফলাফলের জন্য সরকারি গেজেট নিশ্চিত করুন।',
+  'results.noResultsToday': 'আজকের জন্য এখনও কোনো নতুন ফলাফল রেকর্ড করা হয়নি। অফিসিয়াল ড্র সম্পন্ন হওয়ার সাথে সাথে এখানে প্রদর্শিত হবে।',
+
+  // Verification Statuses
+  'status.verifiedOfficial': 'যাচাইকৃত অফিসিয়াল',
+  'status.provisional': 'অস্থায়ী (যাচাই প্রক্রিয়াধীন)',
+  'status.unverified': 'অযাচাইকৃত',
+
+  // Upcoming Draws Section
+  'draws.upcomingTitle': 'আসন্ন ড্র সমূহ',
+  'draws.upcomingSubtitle': 'ভারতের বিভিন্ন রাজ্যের সময়সূচি এবং গেজেটের আনুষ্ঠানিক সময়।',
+  'draws.officialScheduleBadge': 'অফিসিয়াল দৈনিক সময়সূচি',
+  'draws.frequencyDaily': 'দৈনিক ড্র',
+  'draws.frequencyWeekly': 'সাপ্তাহিক ড্র',
+  'draws.frequencyBumper': 'বাম্পার / উৎসব ড্র',
+  'draws.viewDraws': 'রাজ্যের সময়সূচি দেখুন',
+
+  // States Section
+  'states.sectionTitle': 'রাজ্য লটারি তথ্য নির্দেশিকা',
+  'states.sectionSubtitle': 'কেন্দ্রীয় আইন ৩৯, ১৯৯৮ এর অধীনে পরিচালিত আইনি সরকারি রাজ্য লটারি।',
+  'states.viewAllButton': 'সব রাজ্যের নির্দেশিকা দেখুন',
+  'states.established': 'প্রতিষ্ঠিত: {year}',
+  'states.schemesCount': '{count}টি দৈনিক স্কিম',
+  'states.drawTimes': 'ড্র সময়: {times}',
+  'states.legalNotice': 'কেন্দ্রীয় লটারি আইন ১৯৯৮ এর ধারা ৪ দ্বারা অনুমোদিত।',
+
+  // Ticket Checker Modal
+  'checker.modalTitle': 'অফিসিয়াল টিকিট যাচাইকরণ টুল',
+  'checker.modalSubtitle': 'গেজেটের অফিসিয়াল বিজয়ী তালিকার সাথে আপনার টিকিট নম্বরটি মেলান।',
+  'checker.ticketLabel': 'টিকিট নম্বর লিখুন',
+  'checker.ticketPlaceholder': 'যেমন: 74A 12345 বা 12345',
+  'checker.stateLabel': 'রাজ্য নির্বাচন করুন (ঐচ্ছিক)',
+  'checker.allStates': 'সকল রাজ্য',
+  'checker.targetDrawOnly': 'শুধুমাত্র নির্দিষ্ট ড্র যাচাই করুন',
+  'checker.verifyButton': 'নম্বর যাচাই করুন',
+  'checker.verifying': 'গেজেট মিলিয়ে দেখা হচ্ছে...',
+  'checker.resultFound': 'অভিনন্দন! বিজয়ী নম্বর মিলেছে',
+  'checker.resultNotFound': 'নির্বাচিত ড্র-তে কোনো বিজয়ী নম্বর মেলেনি',
+  'checker.congratsMessage': 'আপনার টিকিট একটি অফিসিয়াল পুরস্কার স্তরের সাথে মিলে গেছে!',
+  'checker.notFoundMessage': 'এই নম্বরটি নির্বাচিত ড্র-এর কোনো বিজয়ী তালিকায় পাওয়া যায়নি।',
+  'checker.claimReminder': 'শারীরিক যাচাইকরণ: পুরস্কার দাবির জন্য আসল টিকিট শুধুমাত্র সরকারি নির্দেশ অনুযায়ী জমা দিন।',
+  'checker.close': 'বন্ধ করুন',
+
+  // Common UI States
+  'common.loading': 'অফিসিয়াল লটারি ডেটা লোড হচ্ছে...',
+  'common.loadingSub': 'রাজ্য লটারি ডিরেক্টরেট গেজেটের সাথে সংযোগ করা হচ্ছে...',
+  'common.errorTitle': 'লটারি রেকর্ড লোড করতে ব্যর্থ হয়েছে',
+  'common.errorMessage': 'ফলাফল সার্ভারের সাথে সংযোগ স্থাপনে সমস্যা দেখা দিয়েছে।',
+  'common.retry': 'পুনরায় চেষ্টা করুন',
+  'common.emptyTitle': 'কোনো লটারি রেকর্ড পাওয়া যায়নি',
+  'common.emptyMessage': 'অনুসন্ধানের মানদণ্ড পরিবর্তন করুন বা অন্য রাজ্য নির্বাচন করুন।',
+  'common.clearFilters': 'সকল ফিল্টার মুছুন',
+  'common.search': 'খুঁজুন',
+  'common.filterByDate': 'তারিখ অনুযায়ী ফিল্টার',
+  'common.back': 'পেছনে',
+  'common.backToResults': 'ফলাফলে ফিরে যান',
+  'common.all': 'সকল',
+  'common.viewAll': 'সব দেখুন',
+  'common.download': 'গেজেট PDF / স্ক্যান ডাউনলোড',
+  'common.independentNotice': 'উৎস/রেফারেন্স: অফিসিয়াল লটারি সোর্স। এই সাইটটি স্বাধীনভাবে তথ্য পরিবেশন করে। সরকারি গেজেট দেখে নিশ্চিত হোন।',
+
+  // Legal & Informational Pages
+  'legal.aboutTitle': 'মাই ইন্ডিয়া লটারি সম্পর্কে',
+  'legal.aboutSub': 'একটি স্বাধীন তথ্যভিত্তিক ওয়েবসাইট যা সরকারি গেজেট ও সর্বজনীন রেকর্ড থেকে যাচাইকৃত লটারি ফলাফল ও আর্কাইভ সরবরাহ করে।',
+  'legal.editorialTitle': 'সম্পাদকীয় নীতি ও যাচাইকরণ পদ্ধতি',
+  'legal.disclaimerTitle': 'সংবিধিবদ্ধ আইনি দাবিত্যাগ (Disclaimer)',
+  'legal.privacyTitle': 'গোপনীয়তা নীতি (Privacy Policy)',
+  'legal.termsTitle': 'শর্তাবলী ও নিয়মাবলী (Terms & Conditions)',
+  'legal.contactTitle': 'যোগাযোগ ও তথ্য সহায়তা',
+  'legal.contactSub': 'আপনার কি কোনো সংশোধন, তথ্য যাচাই বা অনুসন্ধান রয়েছে? আমাদের সম্পাদকীয় ডেস্কে বার্তা পাঠান।',
+  'legal.nonAffiliation': 'মাই ইন্ডিয়া লটারি একটি স্বাধীন তথ্য পোর্টাল। এটি কোনো সরকার বা লটারি সংস্থার মালিকানাধীন বা পরিচালিত নয়। আমরা কোনো টিকিট বিক্রি করি না।',
+  'legal.eighteenPlus': 'অংশগ্রহণ শুধুমাত্র ১৮ বছর বা তার বেশি বয়সের ব্যক্তিদের জন্য যেখানে এটি আইনত অনুমোদিত।',
+
+  // Footer
+  'footer.independentSummary': 'ভারতীয় রাজ্য লটারি ফলাফলের জন্য স্বাধীন তথ্য পোর্টাল ও ডিজিটাল আর্কাইভ। সরকারি গেজেট দ্বারা যাচাইকৃত।',
+  'footer.quickLinks': 'দ্রুত নেভিগেশন',
+  'footer.legalTitle': 'আইনি ও অনুশাসন',
+  'footer.statesTitle': 'রাজ্য লটারি',
+  'footer.cookieSettings': 'কুকি সেটিংস',
+  'footer.copyright': '© {year} My India Lottery. সর্বস্বত্ব সংরক্ষিত। কেবল তথ্য ও রেফারেন্সের জন্য।',
+
+  // Cookie Consent
+  'cookie.bannerTitle': 'কুকি ও গোপনীয়তা স্বচ্ছতা',
+  'cookie.bannerText': 'ওয়েবসাইটের সঠিক কার্যকারিতা নিশ্চিত করতে আমরা কুকিজ ব্যবহার করি। আপনি যেকোনো সময় আপনার পছন্দ পরিবর্তন করতে পারেন।',
+  'cookie.acceptAll': 'সব গ্রহণ করুন',
+  'cookie.essentialOnly': 'শুধু প্রয়োজনীয়',
+  'cookie.customize': 'পছন্দ পরিবর্তন করুন',
+  'cookie.modalTitle': 'কুকি পছন্দসমূহ',
+  'cookie.essentialLabel': 'অপরিহার্য (সর্বদা সক্রিয়)',
+  'cookie.essentialDesc': 'নিরাপত্তা, সেশন এবং ভাষা নির্বাচনের জন্য প্রয়োজনীয়।',
+  'cookie.analyticsLabel': 'অ্যানালিটিক্স ও কর্মক্ষমতা',
+  'cookie.analyticsDesc': 'ওয়েবসাইটের গতি ও অভিজ্ঞতা উন্নত করতে সহায়তা করে।',
+  'cookie.advertisingLabel': 'বিজ্ঞাপন ও ব্যক্তিগতকরণ',
+  'cookie.advertisingDesc': 'এই বিনামূল্যের তথ্য পোর্টাল চালু রাখতে সহায়তা করে।',
+  'cookie.savePreferences': 'পছন্দ সংরক্ষণ করুন',
+
+  // Language Selector UI
+  'lang.title': 'ওয়েবসাইটের ভাষা নির্বাচন করুন',
+  'lang.subtitle': 'মেনু, ফলাফল এবং নির্দেশিকার জন্য আপনার পছন্দের ভাষা বেছে নিন।',
+  'lang.searchPlaceholder': 'ভাষা খুঁজুন...',
+  'lang.note': 'আপনার ভাষা পছন্দটি পরবর্তী পরিদর্শনের জন্য সংরক্ষিত থাকবে। লটারি নম্বর এবং ড্র আইডি অপরিবর্তিত থাকবে।',
+  'lang.current': 'বর্তমান',
+  'lang.fallbackNotice': 'প্রস্তুতকৃত ভাষা: স্থানীয় লিপিতে মূল নেভিগেশন ও তথ্য উপলব্ধ।'
+};

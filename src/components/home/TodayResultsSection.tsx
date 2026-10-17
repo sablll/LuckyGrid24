@@ -1,8 +1,9 @@
 import React, { useState } from 'react';
 import { LotteryResult } from '../../types/lottery';
 import { LotteryCard } from '../lottery/LotteryCard';
-import { ArrowRight, RefreshCw, CheckCircle2, Trophy } from 'lucide-react';
+import { ArrowRight, RefreshCw } from 'lucide-react';
 import { syncAllStateLotteries } from '../../services/api';
+import { useTranslation } from '../../i18n/LanguageContext';
 
 interface TodayResultsSectionProps {
   results: LotteryResult[];
@@ -21,6 +22,7 @@ export const TodayResultsSection: React.FC<TodayResultsSectionProps> = ({
 }) => {
   const [syncing, setSyncing] = useState(false);
   const [syncMessage, setSyncMessage] = useState<string | null>(null);
+  const { t } = useTranslation();
 
   const handleSync = async () => {
     setSyncing(true);
@@ -47,11 +49,11 @@ export const TodayResultsSection: React.FC<TodayResultsSectionProps> = ({
           <div className="flex items-center gap-2">
             <span className="flex h-3 w-3 rounded-full bg-blue-600 animate-ping" />
             <h2 className="text-2xl sm:text-3xl font-black text-blue-900 tracking-tight uppercase">
-              Latest Lottery Results
+              {t('results.latestTitle', 'Latest Lottery Results')}
             </h2>
           </div>
           <p className="text-xs sm:text-sm text-slate-600 mt-1 font-semibold">
-            Winning numbers updated live as cross-checked with gazette publications.
+            {t('results.latestSubtitle', 'Winning numbers updated live as cross-checked with gazette publications.')}
           </p>
         </div>
 
@@ -59,61 +61,45 @@ export const TodayResultsSection: React.FC<TodayResultsSectionProps> = ({
           <button
             onClick={handleSync}
             disabled={syncing}
-            className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-blue-900 hover:text-blue-700 bg-blue-50 hover:bg-blue-100 border border-blue-300 px-4 py-2 rounded-lg transition-colors shadow-xs disabled:opacity-60 cursor-pointer"
-            title="Sync latest verified results from official lottery sources"
+            className="inline-flex items-center gap-1.5 px-3 sm:px-4 py-2 bg-blue-50 hover:bg-blue-100 text-blue-900 text-xs sm:text-sm font-bold border border-blue-300 rounded-lg transition-colors cursor-pointer disabled:opacity-50"
           >
-            <RefreshCw className={`w-4 h-4 ${syncing ? 'animate-spin text-blue-600' : 'text-blue-600'}`} />
-            <span>Sync Live Results</span>
+            <RefreshCw className={`w-3.5 h-3.5 text-blue-600 ${syncing ? 'animate-spin' : ''}`} />
+            <span>{syncing ? t('results.syncing', 'Connecting...') : t('results.syncButton', 'Sync Official Results')}</span>
           </button>
 
           <button
             onClick={onViewAllLatest}
-            className="inline-flex items-center gap-1.5 px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white text-xs sm:text-sm font-extrabold rounded-lg shadow-xs transition-colors uppercase tracking-wider cursor-pointer"
+            className="inline-flex items-center gap-1.5 px-3 sm:px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white text-xs sm:text-sm font-extrabold rounded-lg shadow-xs transition-colors uppercase tracking-wider cursor-pointer"
           >
-            <span>View All Results</span>
+            <span>{t('results.allLatestButton', 'All Today Results')}</span>
             <ArrowRight className="w-4 h-4" />
           </button>
         </div>
       </div>
 
       {syncMessage && (
-        <div className="mb-4 p-3 bg-blue-50 border border-blue-300 rounded-lg text-xs font-bold text-blue-900 flex items-center gap-2">
-          <CheckCircle2 className="w-4 h-4 text-blue-600 shrink-0" />
-          <span>{syncMessage}</span>
+        <div className="mb-4 p-3 bg-blue-50 border border-blue-300 rounded-lg text-xs font-semibold text-blue-900 animate-in fade-in">
+          {syncMessage}
         </div>
       )}
 
-      {/* Results Grid */}
-      {results.length === 0 ? (
-        <div className="p-10 bg-white border-2 border-slate-200 rounded-lg text-center shadow-xs space-y-3">
-          <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-blue-50 border border-blue-200 text-blue-600 mb-1">
-            <RefreshCw className="w-6 h-6" />
-          </div>
-          <h3 className="text-lg font-black text-blue-900">Result unavailable from official source</h3>
-          <p className="text-xs sm:text-sm text-slate-600 max-w-md mx-auto leading-relaxed">
-            No verified draw results are currently loaded. Results are fetched strictly from official State Directorate publications and gazettes.
-          </p>
-          <div className="pt-2">
-            <button
-              onClick={handleSync}
-              disabled={syncing}
-              className="inline-flex items-center gap-2 px-5 py-2.5 bg-blue-600 hover:bg-blue-700 disabled:opacity-60 text-white text-xs sm:text-sm font-bold rounded-lg transition-colors shadow-xs uppercase tracking-wider"
-            >
-              <RefreshCw className={`w-4 h-4 ${syncing ? 'animate-spin' : ''}`} />
-              Sync Live Results
-            </button>
-          </div>
-        </div>
-      ) : (
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {results.slice(0, 6).map(result => (
+      {/* Grid of Results */}
+      {results.length > 0 ? (
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {results.map((res) => (
             <LotteryCard
-              key={result.id}
-              result={result}
+              key={res.id}
+              result={res}
               onViewDetails={onViewDetails}
               onCheckTicket={onCheckTicket}
             />
           ))}
+        </div>
+      ) : (
+        <div className="text-center py-12 bg-white rounded-lg border-2 border-slate-200 p-6">
+          <p className="text-sm font-bold text-slate-600">
+            {t('results.noResultsToday', 'No lottery results have been recorded for today yet. Results appear immediately after official draw publication.')}
+          </p>
         </div>
       )}
     </section>

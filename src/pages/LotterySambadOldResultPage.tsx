@@ -5,6 +5,8 @@ import { LotteryCard } from '../components/lottery/LotteryCard';
 import { LoadingState } from '../components/common/LoadingState';
 import { ErrorState } from '../components/common/ErrorState';
 import { SEOHead } from '../components/common/SEOHead';
+import { IndependentResultNotice } from '../components/common/IndependentResultNotice';
+import { Breadcrumbs } from '../components/common/Breadcrumbs';
 import {
   Calendar,
   Clock,
@@ -111,6 +113,14 @@ export const LotterySambadOldResultPage: React.FC<LotterySambadOldResultPageProp
         url="https://myindialottery.online/lottery-sambad-old-result"
       />
 
+      <Breadcrumbs
+        items={[
+          { name: 'Home', url: '/' },
+          { name: 'Lottery Sambad Old Result Archive' }
+        ]}
+        onNavigate={onNavigate}
+      />
+
       {/* Header Banner */}
       <div className="bg-white border-2 border-blue-600 rounded-lg p-6 sm:p-8 space-y-4 shadow-xs">
         <div className="flex flex-wrap items-center justify-between gap-3">
@@ -146,7 +156,7 @@ export const LotterySambadOldResultPage: React.FC<LotterySambadOldResultPageProp
             Lottery Sambad Old Result Archive
           </h1>
           <p className="text-sm sm:text-base text-slate-600 font-medium mt-1 max-w-3xl leading-relaxed">
-            Look up previous <strong>1:00 PM</strong>, <strong>6:00 PM</strong>, and <strong>8:00 PM</strong> Dear Lottery Sambad draw winning numbers. Access verified official gazette records and download result sheets for past dates.
+            Look up previous <strong>1:00 PM</strong>, <strong>6:00 PM</strong>, and <strong>8:00 PM</strong> Dear Lottery Sambad draw winning numbers. Access archived gazette references and result records for past dates.
           </p>
         </div>
 
@@ -213,6 +223,9 @@ export const LotterySambadOldResultPage: React.FC<LotterySambadOldResultPageProp
           ))}
         </div>
       </div>
+
+      {/* Independent Result Notice */}
+      <IndependentResultNotice sourceDetail="Directorate of Nagaland & Sikkim State Lotteries" />
 
       {/* Grid of Results */}
       {loading ? (

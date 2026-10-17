@@ -1,5 +1,7 @@
 import React from 'react';
 import { SEOHead } from '../components/common/SEOHead';
+import { Breadcrumbs } from '../components/common/Breadcrumbs';
+import { useTranslation } from '../i18n/LanguageContext';
 import {
   AlertTriangle,
   Scale,
@@ -9,11 +11,21 @@ import {
 } from 'lucide-react';
 
 export const DisclaimerPage: React.FC = () => {
+  const { t } = useTranslation();
+
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-8">
       <SEOHead
         title="Disclaimer, Legal Terms & Statutory Compliance | My India Lottery"
         description="Statutory legal disclaimer under The Lotteries (Regulation) Act, 1998, 18+ policy, state legality notices, and prize claim procedures."
+        url="https://myindialottery.online/disclaimer"
+      />
+
+      <Breadcrumbs
+        items={[
+          { name: t('nav.home', 'Home'), url: '/' },
+          { name: t('legal.disclaimerTitle', 'Statutory Disclaimer') }
+        ]}
       />
 
       {/* Header */}
@@ -21,7 +33,7 @@ export const DisclaimerPage: React.FC = () => {
         <div className="flex items-center gap-2">
           <Scale className="w-6 h-6 text-blue-600" />
           <h1 className="text-2xl sm:text-4xl font-black text-blue-900 tracking-tight uppercase">
-            Legal Disclaimer &amp; Statutory Compliance
+            {t('legal.disclaimerTitle', 'Legal Disclaimer & Statutory Compliance')}
           </h1>
         </div>
         <p className="text-xs sm:text-sm text-slate-600 font-semibold mt-1 max-w-2xl leading-relaxed">

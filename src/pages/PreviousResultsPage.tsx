@@ -6,6 +6,8 @@ import { LoadingState } from '../components/common/LoadingState';
 import { ErrorState } from '../components/common/ErrorState';
 import { EmptyState } from '../components/common/EmptyState';
 import { SEOHead } from '../components/common/SEOHead';
+import { IndependentResultNotice } from '../components/common/IndependentResultNotice';
+import { Breadcrumbs } from '../components/common/Breadcrumbs';
 import {
   Calendar,
   Filter,
@@ -14,6 +16,7 @@ import {
   History,
   Printer
 } from 'lucide-react';
+import { useTranslation } from '../i18n/LanguageContext';
 
 interface PreviousResultsPageProps {
   onSelectDraw: (drawId: string) => void;
@@ -24,6 +27,7 @@ export const PreviousResultsPage: React.FC<PreviousResultsPageProps> = ({
   onSelectDraw,
   onCheckTicket
 }) => {
+  const { t } = useTranslation();
   const [results, setResults] = useState<LotteryResult[]>([]);
   const [total, setTotal] = useState(0);
   const [loading, setLoading] = useState(true);
@@ -78,11 +82,33 @@ export const PreviousResultsPage: React.FC<PreviousResultsPageProps> = ({
     setPage(0);
   };
 
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    'name': 'Previous Lottery Results India | State-Wise Draw Archives',
+    'description': 'Search previous lottery results across India by state, scheme name, or date. Historical archives for Kerala 3 PM, Nagaland Dear, Sikkim, and Punjab draws.',
+    'url': 'https://myindialottery.online/previous',
+    'publisher': {
+      '@type': 'Organization',
+      'name': 'My India Lottery',
+      'url': 'https://myindialottery.online'
+    }
+  };
+
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-6">
       <SEOHead
-        title="Previous Lottery Results Archive | Search Historical Draws by Date"
-        description="Search previous winning lottery numbers and gazette archives by draw date, state, scheme, or draw number for Kerala, Nagaland, Sikkim, and Punjab."
+        title="Previous Lottery Results India | Search State-Wise Draw Archives by Date"
+        description="Search previous lottery results across India by state, scheme name, or date. Historical archives for Kerala 3 PM, Nagaland Dear, Sikkim, and Punjab draws."
+        jsonLd={jsonLd}
+        url="https://myindialottery.online/previous"
+      />
+
+      <Breadcrumbs
+        items={[
+          { name: 'Home', url: '/' },
+          { name: 'Previous Lottery Results India' }
+        ]}
       />
 
       {/* Page Header */}
@@ -91,11 +117,11 @@ export const PreviousResultsPage: React.FC<PreviousResultsPageProps> = ({
           <div className="flex items-center gap-2">
             <History className="w-6 h-6 text-blue-600" />
             <h1 className="text-2xl sm:text-4xl font-black text-blue-900 tracking-tight uppercase">
-              Previous Results Archive
+              {t('archive.title', 'Previous Results Archive')}
             </h1>
           </div>
           <p className="text-xs sm:text-sm text-slate-600 font-semibold mt-1">
-            Search and filter past lottery results across Indian states by date, draw number, or scheme.
+            {t('archive.subtitle', 'Search and filter past lottery results across Indian states by date, draw number, or scheme.')}
           </p>
         </div>
 
@@ -104,7 +130,7 @@ export const PreviousResultsPage: React.FC<PreviousResultsPageProps> = ({
           className="flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-bold text-slate-700 bg-white hover:bg-slate-50 border border-slate-300 transition-colors self-start sm:self-auto shadow-2xs no-print cursor-pointer"
         >
           <Printer className="w-3.5 h-3.5 text-blue-600" />
-          <span>Print Archive</span>
+          <span>{t('common.printPage', 'Print Page')}</span>
         </button>
       </div>
 
@@ -113,7 +139,7 @@ export const PreviousResultsPage: React.FC<PreviousResultsPageProps> = ({
         <div className="flex items-center justify-between pb-3 border-b border-slate-200">
           <span className="text-xs font-black uppercase tracking-wider text-blue-900 flex items-center gap-1.5">
             <Filter className="w-4 h-4 text-blue-600" />
-            Archive Filters
+            {t('archive.filterTitle', 'Archive Filters')}
           </span>
           <button
             type="button"
@@ -121,14 +147,14 @@ export const PreviousResultsPage: React.FC<PreviousResultsPageProps> = ({
             className="text-xs text-blue-700 hover:text-blue-900 font-bold flex items-center gap-1 transition-colors cursor-pointer"
           >
             <RotateCcw className="w-3.5 h-3.5" />
-            Reset Filters
+            {t('archive.resetFilters', 'Reset Filters')}
           </button>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           {/* State Filter */}
           <div>
-            <label className="text-xs font-bold text-slate-700 mb-1 block">State / Region</label>
+            <label className="text-xs font-bold text-slate-700 mb-1 block">{t('archive.stateFilterLabel', 'State / Region')}</label>
             <select
               value={stateCode}
               onChange={(e) => {
@@ -137,7 +163,7 @@ export const PreviousResultsPage: React.FC<PreviousResultsPageProps> = ({
               }}
               className="w-full bg-white border-2 border-slate-300 rounded-lg px-3 py-2 text-xs sm:text-sm font-semibold text-slate-900 focus:outline-none focus:border-blue-600"
             >
-              <option value="">All States</option>
+              <option value="">{t('results.allStates', 'All States')}</option>
               <option value="KL">Kerala</option>
               <option value="NL">Nagaland (Dear)</option>
               <option value="SK">Sikkim</option>
@@ -150,7 +176,7 @@ export const PreviousResultsPage: React.FC<PreviousResultsPageProps> = ({
 
           {/* Date From */}
           <div>
-            <label className="text-xs font-bold text-slate-700 mb-1 block">From Date</label>
+            <label className="text-xs font-bold text-slate-700 mb-1 block">{t('archive.fromDate', 'From Date')}</label>
             <input
               type="date"
               value={dateFrom}
@@ -164,7 +190,7 @@ export const PreviousResultsPage: React.FC<PreviousResultsPageProps> = ({
 
           {/* Date To */}
           <div>
-            <label className="text-xs font-bold text-slate-700 mb-1 block">To Date</label>
+            <label className="text-xs font-bold text-slate-700 mb-1 block">{t('archive.toDate', 'To Date')}</label>
             <input
               type="date"
               value={dateTo}
@@ -178,11 +204,11 @@ export const PreviousResultsPage: React.FC<PreviousResultsPageProps> = ({
 
           {/* Draw No / Keyword */}
           <div>
-            <label className="text-xs font-bold text-slate-700 mb-1 block">Scheme / Draw Number</label>
+            <label className="text-xs font-bold text-slate-700 mb-1 block">{t('archive.schemeDrawLabel', 'Scheme / Draw Number')}</label>
             <div className="flex gap-2">
               <input
                 type="text"
-                placeholder="e.g. Fifty Fifty or 128"
+                placeholder={t('archive.searchPlaceholder', 'e.g. Fifty Fifty or 128')}
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 className="w-full bg-white border-2 border-slate-300 rounded-lg px-3 py-2 text-xs sm:text-sm text-slate-900 font-semibold placeholder:text-slate-400 focus:outline-none focus:border-blue-600"
@@ -191,26 +217,34 @@ export const PreviousResultsPage: React.FC<PreviousResultsPageProps> = ({
                 type="submit"
                 className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg text-xs font-extrabold uppercase transition-colors shadow-2xs cursor-pointer"
               >
-                Search
+                {t('common.search', 'Search')}
               </button>
             </div>
           </div>
         </div>
       </form>
 
+      {/* Independent Result Notice */}
+      <IndependentResultNotice sourceDetail="State Government Lottery Directorates" />
+
       {/* Results Presentation */}
       <div className="flex items-center justify-between text-xs text-slate-600 font-bold">
-        <span>Showing <strong className="text-blue-900">{results.length}</strong> of <strong className="text-blue-900">{total}</strong> archived draws</span>
+        <span>
+          {t('archive.showingArchived', `Showing ${results.length} of ${total} archived draws`, {
+            showing: results.length,
+            total
+          })}
+        </span>
       </div>
 
       {loading ? (
-        <LoadingState message="Querying archive records..." />
+        <LoadingState message={t('archive.loading', 'Querying archive records...')} />
       ) : error ? (
         <ErrorState message={error} onRetry={loadArchive} />
       ) : results.length === 0 ? (
         <EmptyState
-          title="No archived draws match your filters"
-          message="Try widening your date range or clearing the state filter."
+          title={t('archive.emptyTitle', 'No archived draws match your filters')}
+          message={t('archive.emptySubtitle', 'Try widening your date range or clearing the state filter.')}
           onReset={handleReset}
         />
       ) : (
@@ -234,17 +268,20 @@ export const PreviousResultsPage: React.FC<PreviousResultsPageProps> = ({
             disabled={page === 0}
             className="px-4 py-2 bg-white border-2 border-slate-300 disabled:opacity-40 rounded-lg text-xs font-extrabold text-slate-700 hover:text-blue-700 hover:bg-blue-50 transition-colors shadow-2xs cursor-pointer"
           >
-            Previous Page
+            {t('common.prev', 'Previous Page')}
           </button>
           <span className="text-xs text-slate-700 px-3 font-bold font-mono-code">
-            Page {page + 1} of {Math.ceil(total / limit)}
+            {t('common.pageOf', `Page ${page + 1} of ${Math.ceil(total / limit)}`, {
+              current: page + 1,
+              total: Math.ceil(total / limit)
+            })}
           </span>
           <button
             onClick={() => setPage(page + 1)}
             disabled={(page + 1) * limit >= total}
             className="px-4 py-2 bg-white border-2 border-slate-300 disabled:opacity-40 rounded-lg text-xs font-extrabold text-slate-700 hover:text-blue-700 hover:bg-blue-50 transition-colors shadow-2xs cursor-pointer"
           >
-            Next Page
+            {t('common.next', 'Next Page')}
           </button>
         </div>
       )}

@@ -1,0 +1,156 @@
+import { TranslationDictionary } from '../types';
+
+export const gu: TranslationDictionary = {
+  // Brand & Top Header
+  'brand.name': 'MY INDIA LOTTERY',
+  'brand.tagline': 'નવીનતમ લોટરી પરિણામો અને આર્કાઇવ્સ',
+  'topbar.independent': 'સ્વતંત્ર લોટરી પરિણામ પોર્ટલ • દૈનિક ડ્રો અપડેટ્સ',
+  'topbar.crossChecked': 'સત્તાવાર સ્ત્રોતો સાથે ચકાસાયેલ પરિણામો',
+  'topbar.act': 'લોટરીઝ (રેગ્યુલેશન) એક્ટ, ૧૯૯૮',
+
+  // Navigation
+  'nav.home': 'હોમ',
+  'nav.lotterySambad': 'લોટરી સંબાદ',
+  'nav.dearLottery': 'ડિયર લોટરી',
+  'nav.allResults': 'તમામ પરિણામો',
+  'nav.states': 'રાજ્યો',
+  'nav.oldResults': 'જૂના પરિણામો',
+  'nav.timingsGuide': 'સમય માર્ગદર્શિકા',
+  'nav.search': 'શોધો',
+  'nav.verifyTicket': 'ટિકિટ ચકાસો',
+  'nav.checkWinningNumber': 'વિજેતા ટિકિટ નંબર તપાસો',
+  'nav.chooseLanguage': 'ભાષા પસંદ કરો',
+
+  // Hero & Search
+  'hero.badge': 'સ્વતંત્ર માહિતી પોર્ટલ • દૈનિક લાઇવ ડ્રો',
+  'hero.title': 'આજનો ઓલ ઇન્ડિયા લોટરી પરિણામ',
+  'hero.subtitle': 'માય ઇન્ડિયા લોટરી • રાજ્યવાર ડ્રો પરિણામો, સમય અને આર્કાઇવ્સ',
+  'hero.description': 'કેરળ (બપોરે ૩ વાગ્યે), નાગાલેન્ડ ડિયર (બપોરે ૧, સાંજે ૬, રાત્રે ૮), સિક્કિમ અને પંજાબના લાઇવ વિજેતા નંબરો. સત્તાવાર સરકારી ગેઝેટ સાથે ચકાસાયેલ.',
+  'hero.searchPlaceholder': 'લોટરી નામ અથવા ટિકિટ નંબર શોધો',
+  'hero.searchButton': 'પરિણામ શોધો',
+  'hero.verifyButton': 'ટિકિટ ચકાસો',
+  'hero.quickStateTitle': 'ભારતની કાયદેસર રાજ્ય લોટરીઓ:',
+
+  // Results Section
+  'results.latestTitle': 'નવીનતમ લોટરી પરિણામો',
+  'results.latestSubtitle': 'સત્તાવાર ગેઝેટ પ્રકાશન અનુસાર લાઇવ અપડેટ થયેલ વિજેતા નંબરો.',
+  'results.syncButton': 'સત્તાવાર પરિણામો સમન્વયિત કરો',
+  'results.syncing': 'કનેક્ટ થઈ રહ્યું છે...',
+  'results.allLatestButton': 'આજના તમામ પરિણામો',
+  'results.drawNumber': 'ડ્રો #{number}',
+  'results.gazetteImage': 'ગેઝેટ ઇમેજ',
+  'results.officialBadge': 'સત્તાવાર',
+  'results.ticketPrice': 'ટિકિટ: {price}',
+  'results.seriesLabel': 'શ્રેણી:',
+  'results.firstPrizeJackpot': 'પ્રથમ ઇનામ (જેકપોટ)',
+  'results.consolationPrize': 'દિલાસો ઇનામ: {amount}',
+  'results.consolationNote': '(સરખા ૫/૬ અંક)',
+  'results.otherPrizes': 'અન્ય વિજેતા ઇનામો:',
+  'results.verifyTicketAction': 'ટિકિટ ચકાસો',
+  'results.fullResult': 'સંપૂર્ણ પરિણામ',
+  'results.viewGazette': 'સત્તાવાર ગેઝેટ સ્કેન',
+  'results.sourceLabel': 'સત્તાવાર સ્ત્રોત',
+  'results.disclaimerNote': 'આ વેબસાઇટ સંદર્ભ હેતુથી સ્વતંત્ર રીતે આ માહિતી પ્રકાશિત કરે છે. સત્તાવાર ગેઝેટ સાથે ચકાસણી કરો.',
+  'results.noResultsToday': 'આજ માટે હજી કોઈ પરિણામ નોંધાયું નથી. સત્તાવાર ડ્રો પછી તરત જ પરિણામો અહીં ઉપલબ્ધ થશે.',
+
+  // Verification Statuses
+  'status.verifiedOfficial': 'ચકાસાયેલ સત્તાવાર',
+  'status.provisional': 'કામચલાઉ (ચકાસણી ચાલુ)',
+  'status.unverified': 'અચકાસાયેલ',
+
+  // Upcoming Draws Section
+  'draws.upcomingTitle': 'આગામી ડ્રો',
+  'draws.upcomingSubtitle': 'સમગ્ર ભારતમાં નિર્ધારિત લોટરી ડ્રો અને સત્તાવાર ગેઝેટ સમય.',
+  'draws.officialScheduleBadge': 'સત્તાવાર દૈનિક સમયપત્રક',
+  'draws.frequencyDaily': 'દૈનિક ડ્રો',
+  'draws.frequencyWeekly': 'સાપ્તાહિક ડ્રો',
+  'draws.frequencyBumper': 'બમ્પર / તહેવાર ડ્રો',
+  'draws.viewDraws': 'સમયપત્રક જુઓ',
+
+  // States Section
+  'states.sectionTitle': 'રાજ્ય લોટરી માહિતી',
+  'states.sectionSubtitle': 'સેન્ટ્રલ એક્ટ ૩૯, ૧૯૯૮ હેઠળ સંચાલિત કાનૂની સરકારી રાજ્ય લોટરીઓની ડિરેક્ટરી.',
+  'states.viewAllButton': 'તમામ માર્ગદર્શિકા જુઓ',
+  'states.established': 'સ્થાપના: {year}',
+  'states.schemesCount': '{count} દૈનિક યોજનાઓ',
+  'states.drawTimes': 'ડ્રો સમય: {times}',
+  'states.legalNotice': 'સેન્ટ્રલ લોટરી એક્ટ ૧૯૯૮ ની કલમ ૪ હેઠળ અધિકૃત.',
+
+  // Ticket Checker Modal
+  'checker.modalTitle': 'સત્તાવાર ટિકિટ ચકાસણી સાધન',
+  'checker.modalSubtitle': 'ગેઝેટ વિજેતા યાદી સાથે તમારા ટિકિટ નંબરની સરખામણી કરો.',
+  'checker.ticketLabel': 'ટિકિટ નંબર દાખલ કરો',
+  'checker.ticketPlaceholder': 'દા.ત. 74A 12345 અથવા 12345',
+  'checker.stateLabel': 'રાજ્ય પસંદ કરો (વૈકલ્પિક)',
+  'checker.allStates': 'તમામ રાજ્યો',
+  'checker.targetDrawOnly': 'માત્ર પસંદ કરેલ ડ્રો તપાસો',
+  'checker.verifyButton': 'નંબર ચકાસો',
+  'checker.verifying': 'ગેઝેટ સાથે મેળવી રહ્યું છે...',
+  'checker.resultFound': 'અભિનંદન! વિજેતા નંબર મળ્યો',
+  'checker.resultNotFound': 'પસંદ કરેલા ડ્રોમાં કોઈ વિજેતા નંબર મળ્યો નથી',
+  'checker.congratsMessage': 'તમારી ટિકિટ સત્તાવાર ઇનામ શ્રેણી સાથે મેળ ખાય છે!',
+  'checker.notFoundMessage': 'આ નંબર પસંદ કરેલા ડ્રોની વિજેતા યાદીમાં નથી.',
+  'checker.claimReminder': 'ચકાસણી: વિજેતા ટિકિટ ફક્ત સત્તાવાર નિયામક કચેરી અથવા બેંકમાં જ જમા કરો.',
+  'checker.close': 'બંધ કરો',
+
+  // Common UI States
+  'common.loading': 'સત્તાવાર લોટરી ડેટા લોડ થઈ રહ્યો છે...',
+  'common.loadingSub': 'રાજ્ય લોટરી ડિરેક્ટોરેટ સાથે જોડાઈ રહ્યું છે...',
+  'common.errorTitle': 'ડેટા લોડ કરવામાં નિષ્ફળ',
+  'common.errorMessage': 'સર્વર સાથે સંપર્ક કરવામાં ભૂલ આવી છે.',
+  'common.retry': 'ફરી પ્રયાસ કરો',
+  'common.emptyTitle': 'કોઈ રેકોર્ડ મળ્યો નથી',
+  'common.emptyMessage': 'કૃપા કરીને અન્ય રાજ્ય પસંદ કરો અથવા ફિલ્ટર્સ સાફ કરો.',
+  'common.clearFilters': 'બધા ફિલ્ટર્સ સાફ કરો',
+  'common.search': 'શોધો',
+  'common.filterByDate': 'તારીખ અનુસાર',
+  'common.back': 'પાછળ',
+  'common.backToResults': 'પરિણામો પર પાછા જાઓ',
+  'common.all': 'બધા',
+  'common.viewAll': 'બધું જુઓ',
+  'common.download': 'ગેઝેટ PDF ડાઉનલોડ કરો',
+  'common.independentNotice': 'સ્ત્રોત: સત્તાવાર લોટરી ગેઝેટ. આ સાઇટ માત્ર માહિતી માટે સ્વતંત્ર રીતે પ્રકાશિત કરે છે.',
+
+  // Legal & Informational Pages
+  'legal.aboutTitle': 'માય ઇન્ડિયા લોટરી વિશે',
+  'legal.aboutSub': 'એક સ્વતંત્ર માહિતી પોર્ટલ જે સત્તાવાર સરકારી ગેઝેટમાંથી ચકાસેલ લોટરી પરિણામો આપે છે.',
+  'legal.editorialTitle': 'સંપાદકીય નીતિ અને ચકાસણી પદ્ધતિ',
+  'legal.disclaimerTitle': 'કાયદાકીય અસ્વીકરણ (Disclaimer)',
+  'legal.privacyTitle': 'ગોપનીયતા નીતિ (Privacy Policy)',
+  'legal.termsTitle': 'નિયમો અને શરતો (Terms)',
+  'legal.contactTitle': 'સંપર્ક કરો',
+  'legal.contactSub': 'કોઈ સુધારો કે પ્રશ્ન છે? અમારા સંપાદકીય ડેસ્કને સંદેશ મોકલો.',
+  'legal.nonAffiliation': 'માય ઇન્ડિયા લોટરી એક સ્વતંત્ર વેબસાઇટ છે. તે કોઈ સરકાર કે લોટરી વિભાગ સાથે જોડાયેલ નથી.',
+  'legal.eighteenPlus': 'ભાગીદારી ફક્ત ૧૮ વર્ષ કે તેથી વધુ વયની વ્યક્તિઓ માટે કાયદેસર મંજૂર રાજ્યોમાં છે.',
+
+  // Footer
+  'footer.independentSummary': 'ભારતીય રાજ્ય લોટરી પરિણામો માટે સ્વતંત્ર માહિતી પોર્ટલ. સરકારી ગેઝેટ સાથે ચકાસાયેલ.',
+  'footer.quickLinks': 'ઝડપી નેવિગેશન',
+  'footer.legalTitle': 'કાનૂની અને નિયમો',
+  'footer.statesTitle': 'રાજ્ય લોટરી',
+  'footer.cookieSettings': 'કૂકી સેટિંગ્સ',
+  'footer.copyright': '© {year} My India Lottery. સર્વાધિકાર સુરક્ષિત. માત્ર માહિતી હેતુ માટે.',
+
+  // Cookie Consent
+  'cookie.bannerTitle': 'કૂકી અને ગોપનીયતા પારદર્શિતા',
+  'cookie.bannerText': 'વેબસાઇટની કામગીરી સુધારવા માટે અમે કૂકીઝનો ઉપયોગ કરીએ છીએ. તમે ગમે ત્યારે પસંદગીઓ બદલી શકો છો.',
+  'cookie.acceptAll': 'બધું સ્વીકારો',
+  'cookie.essentialOnly': 'માત્ર જરૂરી',
+  'cookie.customize': 'પસંદગીઓ બદલો',
+  'cookie.modalTitle': 'કૂકી પસંદગીઓ',
+  'cookie.essentialLabel': 'ખૂબ જ જરૂરી (હંમેશા સક્રિય)',
+  'cookie.essentialDesc': 'સુરક્ષા અને ભાષા પસંદગી માટે અનિવાર્ય.',
+  'cookie.analyticsLabel': 'એનાલિટિક્સ',
+  'cookie.analyticsDesc': 'વેબસાઇટ અનુભવ સુધારવામાં મદદ કરે છે.',
+  'cookie.advertisingLabel': 'જાહેરાતો',
+  'cookie.advertisingDesc': 'મફત સેવા ચાલુ રાખવામાં સહાયક.',
+  'cookie.savePreferences': 'પસંદગીઓ સાચવો',
+
+  // Language Selector UI
+  'lang.title': 'વેબસાઇટની ભાષા પસંદ કરો',
+  'lang.subtitle': 'મેનુ અને પરિણામો માટે તમારી પસંદગીની ભાષા પસંદ કરો.',
+  'lang.searchPlaceholder': 'ભાષા શોધો...',
+  'lang.note': 'તમારી પસંદગી આગલી મુલાકાત માટે સાચવવામાં આવશે. લોટરી નંબરો મૂળ ફોર્મેટમાં રહેશે.',
+  'lang.current': 'વર્તમાન',
+  'lang.fallbackNotice': 'તૈયાર ભાષા: સ્થાનિક લિપિમાં મુખ્ય માહિતી ઉપલબ્ધ છે.'
+};

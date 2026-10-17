@@ -20,15 +20,25 @@ export const STATE_SEO_MAP: Record<string, StateSeoConfig> = {
     code: 'KL',
     slug: 'kerala-lottery-result',
     name: 'Kerala',
-    seoTitle: 'Kerala Lottery Result Today | Win-Win, Fifty-Fifty, Karunya & Bumper Results',
-    metaDescription: 'Check Kerala lottery result today live at 3:00 PM. Winning numbers for Fifty-Fifty, Win-Win, Sthree Sakthi, Nirmal, Karunya & Bumper draws with gazette references.',
+    seoTitle: 'Kerala Lottery Result Today (3 PM Draw) | Win-Win, Fifty-Fifty & Karunya Results',
+    metaDescription: 'Check Kerala lottery result today live at 3:00 PM. Winning numbers for Fifty-Fifty, Win-Win, Sthree Sakthi, Nirmal, Karunya & Bumper draws. Note: Kerala draws occur at 3 PM (not 1 PM).',
     h1: 'Kerala Lottery Result Today (3:00 PM Draw)',
     h2: 'Kerala State Lotteries Draw Results & Gazette Archive',
-    primaryKeywords: ['kerala lottery result today', 'kerala lottery today', 'kerala lottery winning numbers', 'kerala state lottery gazette', 'fifty fifty lottery result', 'win win lottery result'],
+    primaryKeywords: [
+      'kerala lottery result today',
+      'kerala lottery result 3 pm',
+      'kerala lottery 1:00 p.m.',
+      'kerala lottery result 1 pm',
+      'kerala lottery result 4 pm',
+      'kerala lottery previous results',
+      'kerala lottery result archive',
+      'fifty fifty lottery result today',
+      'win win lottery result today'
+    ],
     directorate: 'Directorate of Kerala State Lotteries, Vikas Bhavan, Thiruvananthapuram',
     drawTimings: ['03:00 PM'],
-    schemesSummary: 'Win-Win (Mon), Sthree Sakthi (Tue), Fifty-Fifty (Sun), Karunya Plus (Thu), Nirmal (Fri), Karunya (Sat), Akshaya (Wed)',
-    gazetteNotice: 'Lottery conducted by Taxes Department, Government of Kerala. 1st Prize ₹70 Lakhs to ₹1 Crore, Bumper up to ₹25 Crores.'
+    schemesSummary: 'Win-Win (Mon), Sthree Sakthi (Tue), Fifty-Fifty (Wed), Karunya Plus (Thu), Nirmal (Fri), Karunya (Sat), Samrudhi / Bumper (Sun)',
+    gazetteNotice: 'Lottery conducted by Taxes Department, Government of Kerala. Draw starts at 3:00 PM at Gorky Bhavan, Thiruvananthapuram. 1st Prize ₹70 Lakhs to ₹1 Crore, Bumper up to ₹25 Crores.'
   },
   NL: {
     code: 'NL',

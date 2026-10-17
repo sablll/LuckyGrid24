@@ -1,0 +1,156 @@
+import { TranslationDictionary } from '../types';
+
+export const en: TranslationDictionary = {
+  // Brand & Top Header
+  'brand.name': 'MY INDIA LOTTERY',
+  'brand.tagline': 'Latest Lottery Results & Archives',
+  'topbar.independent': 'Independent Lottery Results Portal • Daily Draw Updates',
+  'topbar.crossChecked': 'Results Cross-Checked With Official Sources',
+  'topbar.act': 'The Lotteries (Regulation) Act, 1998',
+
+  // Navigation
+  'nav.home': 'Home',
+  'nav.lotterySambad': 'Lottery Sambad',
+  'nav.dearLottery': 'Dear Lottery',
+  'nav.allResults': 'All Results',
+  'nav.states': 'States',
+  'nav.oldResults': 'Old Results',
+  'nav.timingsGuide': 'Timings Guide',
+  'nav.search': 'Search',
+  'nav.verifyTicket': 'Verify Ticket',
+  'nav.checkWinningNumber': 'Check Winning Ticket Number',
+  'nav.chooseLanguage': 'Language',
+
+  // Hero & Search
+  'hero.badge': 'Independent Informational Portal • Daily Live Draws',
+  'hero.title': 'All India Lottery Result Today',
+  'hero.subtitle': 'My India Lottery • State-Wise Draw Results, Timings & Archives',
+  'hero.description': 'Live winning numbers for Kerala (3 PM), Nagaland Dear (1 PM, 6 PM, 8 PM), Sikkim, and Punjab. Cross-checked with official State Government Gazettes across authorized legal states.',
+  'hero.searchPlaceholder': 'Search Lottery / Ticket Number',
+  'hero.searchButton': 'Search Results',
+  'hero.verifyButton': 'Verify Ticket',
+  'hero.quickStateTitle': 'Explore Legal State Lotteries in India:',
+
+  // Results Section
+  'results.latestTitle': 'Latest Lottery Results',
+  'results.latestSubtitle': 'Winning numbers updated live as cross-checked with gazette publications.',
+  'results.syncButton': 'Sync Official Results',
+  'results.syncing': 'Connecting...',
+  'results.allLatestButton': 'All Today Results',
+  'results.drawNumber': 'Draw #{number}',
+  'results.gazetteImage': 'Gazette Image',
+  'results.officialBadge': 'Official',
+  'results.ticketPrice': 'Ticket: {price}',
+  'results.seriesLabel': 'Series:',
+  'results.firstPrizeJackpot': '1st Prize (Jackpot)',
+  'results.consolationPrize': 'Consolation: {amount}',
+  'results.consolationNote': '(Same 5/6 digits)',
+  'results.otherPrizes': 'Other Winning Prizes:',
+  'results.verifyTicketAction': 'Verify Ticket',
+  'results.fullResult': 'Full Result',
+  'results.viewGazette': 'Official Gazette Scan',
+  'results.sourceLabel': 'Official Source',
+  'results.disclaimerNote': 'This website independently publishes this information for reference. Verify important results with the relevant official source.',
+  'results.noResultsToday': 'No lottery results have been recorded for today yet. Results appear immediately after official draw publication.',
+
+  // Verification Statuses
+  'status.verifiedOfficial': 'Verified Official',
+  'status.provisional': 'Provisional (Under Cross-Check)',
+  'status.unverified': 'Unverified',
+
+  // Upcoming Draws Section
+  'draws.upcomingTitle': 'Upcoming Draws',
+  'draws.upcomingSubtitle': 'Scheduled lottery draws and official gazette timings across India.',
+  'draws.officialScheduleBadge': 'Official Daily Schedule',
+  'draws.frequencyDaily': 'Daily Draw',
+  'draws.frequencyWeekly': 'Weekly Draw',
+  'draws.frequencyBumper': 'Bumper / Festival Draw',
+  'draws.viewDraws': 'View State Schedule',
+
+  // States Section
+  'states.sectionTitle': 'State Lottery Information',
+  'states.sectionSubtitle': 'Directory of legal, government-run state lotteries operating under Central Act 39 of 1998.',
+  'states.viewAllButton': 'View All State Guides',
+  'states.established': 'Est. {year}',
+  'states.schemesCount': '{count} Daily Schemes',
+  'states.drawTimes': 'Draw Timings: {times}',
+  'states.legalNotice': 'Authorized under Section 4 of Central Lotteries Act, 1998.',
+
+  // Ticket Checker Modal
+  'checker.modalTitle': 'Official Ticket Verification Tool',
+  'checker.modalSubtitle': 'Cross-reference your physical ticket number against verified gazette winning lists.',
+  'checker.ticketLabel': 'Enter Ticket Number',
+  'checker.ticketPlaceholder': 'e.g. 74A 12345 or 12345',
+  'checker.stateLabel': 'Select State (Optional)',
+  'checker.allStates': 'All States',
+  'checker.targetDrawOnly': 'Check selected draw only',
+  'checker.verifyButton': 'Verify Number',
+  'checker.verifying': 'Verifying against gazettes...',
+  'checker.resultFound': 'Congratulations! Winning Match Found',
+  'checker.resultNotFound': 'No Winning Match Found in Tested Draw',
+  'checker.congratsMessage': 'Your ticket matches an official winning tier!',
+  'checker.notFoundMessage': 'This number does not appear in the winning tiers for the selected draw.',
+  'checker.claimReminder': 'Physical verification: Always surrender winning tickets only to the official Directorate or authorized nationalised bank as stipulated by state lottery rules.',
+  'checker.close': 'Close',
+
+  // Common UI States
+  'common.loading': 'Loading official lottery data...',
+  'common.loadingSub': 'Connecting to official state directorate gazettes...',
+  'common.errorTitle': 'Failed to load lottery records',
+  'common.errorMessage': 'An error occurred while communicating with the official state results server.',
+  'common.retry': 'Retry Connection',
+  'common.emptyTitle': 'No lottery records found',
+  'common.emptyMessage': 'Try modifying your search criteria, selecting another state, or clearing filters.',
+  'common.clearFilters': 'Clear All Filters',
+  'common.search': 'Search',
+  'common.filterByDate': 'Filter by Date',
+  'common.back': 'Back',
+  'common.backToResults': 'Back to Results',
+  'common.all': 'All',
+  'common.viewAll': 'View All',
+  'common.download': 'Download Gazette PDF / Scan',
+  'common.independentNotice': 'Source/reference: Official lottery source. This website independently publishes this information for reference. Verify important results with the relevant official source.',
+
+  // Legal & Informational Pages
+  'legal.aboutTitle': 'About My India Lottery',
+  'legal.aboutSub': 'An independent informational website providing lottery results, draw schedules, winning numbers, and historical archives cross-checked against publicly available official sources.',
+  'legal.editorialTitle': 'Editorial Policy & Verification Methodology',
+  'legal.disclaimerTitle': 'Statutory Legal Disclaimer',
+  'legal.privacyTitle': 'Privacy Policy',
+  'legal.termsTitle': 'Terms and Conditions',
+  'legal.contactTitle': 'Contact Us & Directorate Inquiries',
+  'legal.contactSub': 'Have a correction, gazette verification request, or general inquiry? Submit your message to our editorial desk.',
+  'legal.nonAffiliation': 'My India Lottery is an independent informational website. It is not owned, operated, sponsored, endorsed, or officially affiliated with any Indian state government, government lottery department, or lottery operator. We do not sell lottery tickets, process lottery payments, or guarantee lottery winnings.',
+  'legal.eighteenPlus': 'Participation restricted to individuals 18 years of age or older in jurisdictions where state lotteries are legally permitted.',
+
+  // Footer
+  'footer.independentSummary': 'Independent Informational Portal & Archival Resource for Indian State Lottery Results. Results cross-checked with State Government Gazettes.',
+  'footer.quickLinks': 'Quick Navigation',
+  'footer.legalTitle': 'Legal & Compliance',
+  'footer.statesTitle': 'State Lotteries',
+  'footer.cookieSettings': 'Cookie Settings',
+  'footer.copyright': '© {year} My India Lottery. All rights reserved. For informational and reference purposes only.',
+
+  // Cookie Consent
+  'cookie.bannerTitle': 'Cookie & Privacy Transparency',
+  'cookie.bannerText': 'We use cookies to maintain basic site functionality and respect your privacy choices under applicable regulations. You can adjust your preferences at any time.',
+  'cookie.acceptAll': 'Accept All',
+  'cookie.essentialOnly': 'Essential Only',
+  'cookie.customize': 'Customize Preferences',
+  'cookie.modalTitle': 'Cookie Preferences',
+  'cookie.essentialLabel': 'Strictly Necessary (Always Active)',
+  'cookie.essentialDesc': 'Required for security, session integrity, and language selection. Cannot be disabled.',
+  'cookie.analyticsLabel': 'Analytics & Performance',
+  'cookie.analyticsDesc': 'Helps us understand aggregated page traffic to improve verification speeds.',
+  'cookie.advertisingLabel': 'Advertising & Personalization',
+  'cookie.advertisingDesc': 'Supports maintenance of this free informational portal through non-intrusive ads.',
+  'cookie.savePreferences': 'Save Preferences',
+
+  // Language Selector UI
+  'lang.title': 'Select Website Language',
+  'lang.subtitle': 'Choose your preferred language for menus, result tables, and verification guides.',
+  'lang.searchPlaceholder': 'Search language by name or script...',
+  'lang.note': 'Your language choice is saved for future visits. Official lottery numbers and draw IDs remain unchanged in their original verified format.',
+  'lang.current': 'Current',
+  'lang.fallbackNotice': 'Fallback prepared: Displaying verified core navigation and dates in local script with English fallback for long legal gazette text.'
+};

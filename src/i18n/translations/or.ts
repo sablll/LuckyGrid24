@@ -1,0 +1,156 @@
+import { TranslationDictionary } from '../types';
+
+export const or: TranslationDictionary = {
+  // Brand & Top Header
+  'brand.name': 'MY INDIA LOTTERY',
+  'brand.tagline': 'ସର୍ବଶେଷ ଲଟାରୀ ଫଳାଫଳ ଏବଂ ପୁରୁଣା ରେକର୍ଡ',
+  'topbar.independent': 'ସ୍ୱାଧୀନ ଲଟାରୀ ଫଳାଫଳ ପୋର୍ଟାଲ • ଦୈନିକ ଡ୍ର ଅପଡେଟ୍',
+  'topbar.crossChecked': 'ସରକାରୀ ଗେଜେଟ୍ ଦ୍ୱାରା ଯାଞ୍ଚ ହୋଇଥିବା ଫଳାଫଳ',
+  'topbar.act': 'ଲଟେରିଜ୍ (ନିୟାମକ) ଆଇନ, ୧୯୯୮',
+
+  // Navigation
+  'nav.home': 'ମୂଳପୃଷ୍ଠା',
+  'nav.lotterySambad': 'ଲଟାରୀ ସମ୍ବାଦ',
+  'nav.dearLottery': 'ଡିଅର୍ ଲଟାରୀ',
+  'nav.allResults': 'ସମସ୍ତ ଫଳାଫଳ',
+  'nav.states': 'ରାଜ୍ୟଗୁଡ଼ିକ',
+  'nav.oldResults': 'ପୁରୁଣା ଫଳାଫଳ',
+  'nav.timingsGuide': 'ସମୟସୂଚୀ ଗାଇଡ୍',
+  'nav.search': 'ଖୋଜନ୍ତୁ',
+  'nav.verifyTicket': 'ଟିକେଟ୍ ଯାଞ୍ଚ କରନ୍ତୁ',
+  'nav.checkWinningNumber': 'ବିଜୟୀ ଟିକେଟ୍ ନମ୍ବର ଯାଞ୍ଚ',
+  'nav.chooseLanguage': 'ଭାଷା ବାଛନ୍ତୁ',
+
+  // Hero & Search
+  'hero.badge': 'ସ୍ୱାଧୀନ ସୂଚନା ପୋର୍ଟାଲ • ଦୈନିକ ଲାଇଭ୍ ଡ୍ର',
+  'hero.title': 'ଆଜିର ସର୍ବଭାରତୀୟ ଲଟାରୀ ଫଳାଫଳ',
+  'hero.subtitle': 'ମାଇ ଇଣ୍ଡିଆ ଲଟାରୀ • ରାଜ୍ୟୱାରୀ ଡ୍ର ଫଳାଫଳ ଏବଂ ସମୟସୂଚୀ',
+  'hero.description': 'କେରଳ (ଅପରାହ୍ନ ୩ଟା), ନାଗାଲାଣ୍ଡ ଡିଅର୍ (ଦିନ ୧ଟା, ସନ୍ଧ୍ୟା ୬ଟା, ରାତି ୮ଟା), ସିକିମ୍ ଏବଂ ପଞ୍ଜାବର ଲାଇଭ୍ ବିଜୟୀ ନମ୍ବର। ସରକାରୀ ଗେଜେଟ୍ ସହିତ ସତ୍ୟାପିତ।',
+  'hero.searchPlaceholder': 'ଲଟାରୀ ନାମ କିମ୍ବା ଟିକେଟ୍ ନମ୍ବର ଲେଖନ୍ତୁ',
+  'hero.searchButton': 'ଫଳାଫଳ ଖୋଜନ୍ତୁ',
+  'hero.verifyButton': 'ଟିକେଟ୍ ଯାଞ୍ଚ',
+  'hero.quickStateTitle': 'ଭାରତର ଆଇନଗତ ରାଜ୍ୟ ଲଟାରୀ ସମୂହ:',
+
+  // Results Section
+  'results.latestTitle': 'ସର୍ବଶେଷ ଲଟାରୀ ଫଳାଫଳ',
+  'results.latestSubtitle': 'ସରକାରୀ ଗେଜେଟ୍ ପ୍ରକାଶନ ଅନୁଯାୟୀ ଲାଇଭ୍ ଅପଡେଟ୍ ହୋଇଥିବା ବିଜୟୀ ନମ୍ବର।',
+  'results.syncButton': 'ଅଫିସିଆଲ୍ ଫଳାଫଳ ସିଙ୍କ୍ କରନ୍ତୁ',
+  'results.syncing': 'ସଂଯୋଗ ହେଉଛି...',
+  'results.allLatestButton': 'ଆଜିର ସମସ୍ତ ଫଳାଫଳ',
+  'results.drawNumber': 'ଡ୍ର #{number}',
+  'results.gazetteImage': 'ଗେଜେଟ୍ ଛବି',
+  'results.officialBadge': 'ଅଫିସିଆଲ୍',
+  'results.ticketPrice': 'ଟିକେଟ୍ ମୂଲ୍ୟ: {price}',
+  'results.seriesLabel': 'ସିରିଜ୍:',
+  'results.firstPrizeJackpot': 'ପ୍ରଥମ ପୁରସ୍କାର (ଜ୍ୟାକପଟ୍)',
+  'results.consolationPrize': 'ସାନ୍ତ୍ୱନା ପୁରସ୍କାର: {amount}',
+  'results.consolationNote': '(ସମାନ ୫/୬ ଅଙ୍କ)',
+  'results.otherPrizes': 'ଅନ୍ୟାନ୍ୟ ପୁରସ୍କାର:',
+  'results.verifyTicketAction': 'ଟିକେଟ୍ ଯାଞ୍ଚ',
+  'results.fullResult': 'ପୂର୍ଣ୍ଣ ଫଳାଫଳ',
+  'results.viewGazette': 'ସରକାରୀ ଗେଜେଟ୍ ନକଲ',
+  'results.sourceLabel': 'ଅଫିସିଆଲ୍ ଉତ୍ସ',
+  'results.disclaimerNote': 'ଏହି ୱେବସାଇଟ୍ କେବଳ ସୂଚନା ଉଦ୍ଦେଶ୍ୟରେ ଏହା ପ୍ରକାଶ କରେ। ସରକାରୀ ଗେଜେଟ୍ ସହିତ ନିଶ୍ଚିତ କରନ୍ତୁ।',
+  'results.noResultsToday': 'ଆଜି ପାଇଁ ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ଫଳାଫଳ ରେକର୍ଡ ହୋଇନାହିଁ। ଅଫିସିଆଲ୍ ଡ୍ର ପରେ ଏଠାରେ ଉପଲବ୍ଧ ହେବ।',
+
+  // Verification Statuses
+  'status.verifiedOfficial': 'ସତ୍ୟାପିତ ଅଫିସିଆଲ୍ ଫଳାଫଳ',
+  'status.provisional': 'ଅସ୍ଥାୟୀ (ଯାଞ୍ଚ ଚାଲିଛି)',
+  'status.unverified': 'ଅସତ୍ୟାପିତ',
+
+  // Upcoming Draws Section
+  'draws.upcomingTitle': 'ଆଗାମୀ ଡ୍ର ସମୂହ',
+  'draws.upcomingSubtitle': 'ଭାରତର ବିଭିନ୍ନ ଲଟାରୀ ଡ୍ର ଏବଂ ଗେଜେଟ୍ ପ୍ରକାଶନର ସମୟସୂଚୀ।',
+  'draws.officialScheduleBadge': 'ଅଫିସିଆଲ୍ ଦୈନିକ ସମୟସୂଚୀ',
+  'draws.frequencyDaily': 'ଦୈନିକ ଡ୍ର',
+  'draws.frequencyWeekly': 'ସାପ୍ତାହିକ ଡ୍ର',
+  'draws.frequencyBumper': 'ବମ୍ପର / ପର୍ବ ଡ୍ର',
+  'draws.viewDraws': 'ସମୟସୂଚୀ ଦେଖନ୍ତୁ',
+
+  // States Section
+  'states.sectionTitle': 'ରାଜ୍ୟ ଲଟାରୀ ସୂଚନା',
+  'states.sectionSubtitle': '୧୯୯୮ କେନ୍ଦ୍ରୀୟ ଆଇନ ଅଧୀନରେ ପରିଚାଳିତ ଆଇନଗତ ସରକାରୀ ଲଟାରୀ।',
+  'states.viewAllButton': 'ସମସ୍ତ ଗାଇଡ୍ ଦେଖନ୍ତୁ',
+  'states.established': 'ପ୍ରତିଷ୍ଠା: {year}',
+  'states.schemesCount': '{count} ଟି ଦୈନିକ ଯୋଜନା',
+  'states.drawTimes': 'ଡ୍ର ସମୟ: {times}',
+  'states.legalNotice': 'କେନ୍ଦ୍ରୀୟ ଲଟାରୀ ଆଇନ ୧୯୯୮ ର ଧାରା ୪ ଅନୁଯାୟୀ ଅଧିକୃତ।',
+
+  // Ticket Checker Modal
+  'checker.modalTitle': 'ଅଫିସିଆଲ୍ ଟିକେଟ୍ ଯାଞ୍ଚ ଟୁଲ୍',
+  'checker.modalSubtitle': 'ଗେଜେଟ୍ ବିଜେତା ତାଲିକା ସହିତ ଆପଣଙ୍କ ଟିକେଟ୍ ନମ୍ବର ମିଳାନ୍ତୁ।',
+  'checker.ticketLabel': 'ଟିକେଟ୍ ନମ୍ବର ଲେଖନ୍ତୁ',
+  'checker.ticketPlaceholder': 'ଯଥା: 74A 12345 କିମ୍ବା 12345',
+  'checker.stateLabel': 'ରାଜ୍ୟ ବାଛନ୍ତୁ',
+  'checker.allStates': 'ସମସ୍ତ ରାଜ୍ୟ',
+  'checker.targetDrawOnly': 'କେବଳ ଚୟନିତ ଡ୍ର ଯାଞ୍ଚ କରନ୍ତୁ',
+  'checker.verifyButton': 'ନମ୍ବର ଯାଞ୍ଚ କରନ୍ତୁ',
+  'checker.verifying': 'ଗେଜେଟ୍ ସହ ମିଳାଯାଉଛି...',
+  'checker.resultFound': 'ଅଭିନନ୍ଦନ! ବିଜୟୀ ନମ୍ବର ମିଳିଗଲା',
+  'checker.resultNotFound': 'ଏହି ଡ୍ର-ରେ କୌଣସି ପୁରସ୍କାର ମିଳିଲା ନାହିଁ',
+  'checker.congratsMessage': 'ଆପଣଙ୍କ ଟିକେଟ୍ ଏକ ଅଫିସିଆଲ୍ ପୁରସ୍କାର ବର୍ଗ ସହ ମିଳିଯାଇଛି!',
+  'checker.notFoundMessage': 'ଏହି ନମ୍ବରଟି ଚୟନିତ ଡ୍ର-ର ବିଜେତା ତାଲିକାରେ ନାହିଁ।',
+  'checker.claimReminder': 'ସତ୍ୟାପନ: ପୁରସ୍କାର ବିଜେତା ଟିକେଟ୍ କେବଳ ସରକାରୀ ନିର୍ଦ୍ଦେଶାଳୟ କିମ୍ବା ବ୍ୟାଙ୍କରେ ଦାଖଲ କରନ୍ତୁ।',
+  'checker.close': 'ବନ୍ଦ କରନ୍ତୁ',
+
+  // Common UI States
+  'common.loading': 'ଅଫିସିଆଲ୍ ଲଟାରୀ ତଥ୍ୟ ଲୋଡ୍ ହେଉଛି...',
+  'common.loadingSub': 'ସରକାରୀ ଗେଜେଟ୍ ସର୍ଭର ସହ ସଂଯୋଗ ଚାଲିଛି...',
+  'common.errorTitle': 'ତଥ୍ୟ ଲୋଡ୍ କରିବାରେ ବିଫଳ',
+  'common.errorMessage': 'ସର୍ଭର ସହ ସଂଯୋଗ ସ୍ଥାପନରେ ତ୍ରୁଟି ଘଟିଛି।',
+  'common.retry': 'ପୁନର୍ବାର ଚେଷ୍ଟା କରନ୍ତୁ',
+  'common.emptyTitle': 'କୌଣସି ତଥ୍ୟ ମିଳିଲା ନାହିଁ',
+  'common.emptyMessage': 'ଦୟାକରି ଅନ୍ୟ ରାଜ୍ୟ ଚୟନ କରନ୍ତୁ କିମ୍ବା ଫିଲ୍ଟର୍ ହଟାନ୍ତୁ।',
+  'common.clearFilters': 'ସମସ୍ତ ଫିଲ୍ଟର୍ ହଟାନ୍ତୁ',
+  'common.search': 'ଖୋଜନ୍ତୁ',
+  'common.filterByDate': 'ତାରିଖ ଅନୁସାରେ',
+  'common.back': 'ପଛକୁ',
+  'common.backToResults': 'ଫଳାଫଳକୁ ଫେରନ୍ତୁ',
+  'common.all': 'ସମସ୍ତ',
+  'common.viewAll': 'ସବୁ ଦେଖନ୍ତୁ',
+  'common.download': 'ଗେଜେଟ୍ PDF ଡାଉନଲୋଡ୍',
+  'common.independentNotice': 'ଉତ୍ସ: ଅଫିସିଆଲ୍ ଲଟାରୀ ଗେଜେଟ୍। ଏହି ସାଇଟ୍ କେବଳ ସୂଚନା ପାଇଁ ସ୍ୱାଧୀନ ଭାବେ ପ୍ରକାଶ କରେ।',
+
+  // Legal & Informational Pages
+  'legal.aboutTitle': 'ମାଇ ଇଣ୍ଡିଆ ଲଟାରୀ ବିଷୟରେ',
+  'legal.aboutSub': 'ସରକାରୀ ଗେଜେଟ୍ ରୁ ସତ୍ୟାପିତ ଫଳାଫଳ ପ୍ରଦାନ କରୁଥିବା ଏକ ସ୍ୱାଧୀନ ସୂଚନା ପୋର୍ଟାଲ୍।',
+  'legal.editorialTitle': 'ସମ୍ପାଦକୀୟ ନୀତି ଏବଂ ଯାଞ୍ଚ ପଦ୍ଧତି',
+  'legal.disclaimerTitle': 'ଆଇନଗତ ଅସ୍ୱୀକାରୋକ୍ତି (Disclaimer)',
+  'legal.privacyTitle': 'ଗୋପନୀୟତା ନୀତି (Privacy Policy)',
+  'legal.termsTitle': 'ନିୟମ ଏବଂ ସର୍ତ୍ତାବଳୀ (Terms)',
+  'legal.contactTitle': 'ଯୋଗାଯୋଗ କରନ୍ତୁ',
+  'legal.contactSub': 'କୌଣସି ସଂଶୋଧନ କିମ୍ବା ପ୍ରଶ୍ନ ଥିଲେ ଆମ ସମ୍ପାଦକୀୟ ବିଭାଗକୁ ପଠାନ୍ତୁ।',
+  'legal.nonAffiliation': 'ମାଇ ଇଣ୍ଡିଆ ଲଟାରୀ ଏକ ସ୍ୱାଧୀନ ୱେବସାଇଟ୍। ସରକାର କିମ୍ବା ଲଟାରୀ ବିଭାଗ ସହ ଏହାର କୌଣସି ସମ୍ପର୍କ ନାହିଁ।',
+  'legal.eighteenPlus': 'ଭାଗୀଦାରୀ କେବଳ ୧୮ ବର୍ଷ କିମ୍ବା ତଦୁର୍ଦ୍ଧ୍ୱ ବ୍ୟକ୍ତିଙ୍କ ପାଇଁ ଆଇନଗତ ଭାବେ ଅନୁମୋଦିତ।',
+
+  // Footer
+  'footer.independentSummary': 'ଭାରତୀୟ ରାଜ୍ୟ ଲଟାରୀ ଫଳାଫଳ ପାଇଁ ସ୍ୱାଧୀନ ସୂଚନା ପୋର୍ଟାଲ୍। ସରକାରୀ ଗେଜେଟ୍ ସହ ଯାଞ୍ଚ କରାଯାଇଛି।',
+  'footer.quickLinks': 'ତୁରନ୍ତ ନାଭିଗେସନ୍',
+  'footer.legalTitle': 'ଆଇନ ଏବଂ ନିୟମାବଳୀ',
+  'footer.statesTitle': 'ରାଜ୍ୟ ଲଟାରୀ',
+  'footer.cookieSettings': 'କୁକି ସେଟିଙ୍ଗ୍ସ',
+  'footer.copyright': '© {year} My India Lottery. ସର୍ବସ୍ୱତ୍ୱ ସଂରକ୍ଷିତ। କେବଳ ସୂଚନା ଉଦ୍ଦେଶ୍ୟରେ।',
+
+  // Cookie Consent
+  'cookie.bannerTitle': 'କୁକି ଏବଂ ଗୋପନୀୟତା ସ୍ୱଚ୍ଛତା',
+  'cookie.bannerText': 'ୱେବସାଇଟ୍ ର ଉତ୍ତମ କାର୍ଯ୍ୟଦକ୍ଷତା ପାଇଁ ଆମେ କୁକିଜ୍ ବ୍ୟବହାର କରୁଛୁ। ଆପଣ ଯେକୌଣସି ସମୟରେ ପରିବର୍ତ୍ତନ କରିପାରିବେ।',
+  'cookie.acceptAll': 'ସବୁ ଗ୍ରହଣ କରନ୍ତୁ',
+  'cookie.essentialOnly': 'କେବଳ ଆବଶ୍ୟକୀୟ',
+  'cookie.customize': 'ପସନ୍ଦ ବଦଳାନ୍ତୁ',
+  'cookie.modalTitle': 'କୁକି ପସନ୍ଦ',
+  'cookie.essentialLabel': 'ଅତ୍ୟାବଶ୍ୟକ (ସର୍ବଦା ସକ୍ରିୟ)',
+  'cookie.essentialDesc': 'ସୁରକ୍ଷା ଏବଂ ଭାଷା ଚୟନ ପାଇଁ ଅପରିହାର୍ଯ୍ୟ।',
+  'cookie.analyticsLabel': 'ଆନାଲିଟିକ୍ସ',
+  'cookie.analyticsDesc': 'ୱେବସାଇଟ୍ ଗତି ବୃଦ୍ଧିରେ ସାହାଯ୍ୟ କରେ।',
+  'cookie.advertisingLabel': 'ବିଜ୍ଞାପନ',
+  'cookie.advertisingDesc': 'ମାଗଣା ସେବା ଜାରି ରଖିବାରେ ସହାୟକ।',
+  'cookie.savePreferences': 'ପସନ୍ଦ ସାଇତି ରଖନ୍ତୁ',
+
+  // Language Selector UI
+  'lang.title': 'ୱେବସାଇଟ୍ ଭାଷା ଚୟନ କରନ୍ତୁ',
+  'lang.subtitle': 'ମେନୁ ଏବଂ ଫଳାଫଳ ପାଇଁ ଆପଣଙ୍କ ପସନ୍ଦର ଭାଷା ବାଛନ୍ତୁ।',
+  'lang.searchPlaceholder': 'ଭାଷା ଖୋଜନ୍ତୁ...',
+  'lang.note': 'ଆପଣଙ୍କ ଚୟନ ଭବିଷ୍ୟତ ପାଇଁ ସାଇତା ରହିବ। ଲଟାରୀ ନମ୍ବରଗୁଡ଼ିକ ଅପରିବର୍ତ୍ତିତ ରହିବ।',
+  'lang.current': 'ବର୍ତ୍ତମାନର',
+  'lang.fallbackNotice': 'ପ୍ରସ୍ତୁତ ଭାଷା: ସ୍ଥାନୀୟ ଲିପିରେ ମୁଖ୍ୟ ସୂଚନା ଉପଲବ୍ଧ।'
+};

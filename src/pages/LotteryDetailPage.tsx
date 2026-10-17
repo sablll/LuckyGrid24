@@ -6,6 +6,9 @@ import { ErrorState } from '../components/common/ErrorState';
 import { SEOHead } from '../components/common/SEOHead';
 import { WinningNumberPill } from '../components/lottery/WinningNumberPill';
 import { OfficialResultImageViewer } from '../components/lottery/OfficialResultImageViewer';
+import { IndependentResultNotice } from '../components/common/IndependentResultNotice';
+import { Breadcrumbs } from '../components/common/Breadcrumbs';
+import { useTranslation } from '../i18n/LanguageContext';
 import { getStateCanonicalPath, getStateCanonicalUrl, buildBreadcrumbSchema } from '../utils/seoHelpers';
 import {
   Calendar,
@@ -38,6 +41,7 @@ export const LotteryDetailPage: React.FC<LotteryDetailPageProps> = ({
   onOpenChecker,
   onNavigate
 }) => {
+  const { t } = useTranslation();
   const [result, setResult] = useState<LotteryResult | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -98,9 +102,18 @@ export const LotteryDetailPage: React.FC<LotteryDetailPageProps> = ({
     <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-6">
       <SEOHead
         title={`${result.lotteryName} Result Today (${result.drawDate}) | Draw #${result.drawNumber} Winning Numbers`}
-        description={`Complete official winning numbers for ${result.lotteryName} on ${result.drawDate} at ${result.drawTime}. 1st prize ${result.firstPrize.amountFormatted} (${result.firstPrize.winningTicket}), 2nd, 3rd, and verified gazette.`}
+        description={`Winning numbers for ${result.lotteryName} on ${result.drawDate} at ${result.drawTime}. 1st prize ${result.firstPrize.amountFormatted} (${result.firstPrize.winningTicket}), 2nd, 3rd, and state gazette reference.`}
         jsonLd={jsonLdData}
         url={`https://myindialottery.online/results/${result.id}`}
+      />
+
+      <Breadcrumbs
+        items={[
+          { name: t('nav.home', 'Home'), url: '/' },
+          { name: `${result.stateName} Lottery`, url: canonicalStatePath },
+          { name: `${result.lotteryName} (${result.drawDate})` }
+        ]}
+        onNavigate={onNavigate}
       />
 
       {/* Top Bar Navigation & Actions */}
@@ -110,7 +123,7 @@ export const LotteryDetailPage: React.FC<LotteryDetailPageProps> = ({
           className="inline-flex items-center gap-2 text-sm font-extrabold text-blue-700 hover:text-blue-900 transition-colors cursor-pointer"
         >
           <ArrowLeft className="w-4 h-4" />
-          <span>Back to Results</span>
+          <span>{t('common.backToResults', 'Back to Results')}</span>
         </button>
 
         <div className="flex items-center gap-2">
@@ -119,7 +132,7 @@ export const LotteryDetailPage: React.FC<LotteryDetailPageProps> = ({
             className="flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-bold text-slate-700 bg-white hover:bg-slate-50 border border-slate-300 transition-colors shadow-2xs cursor-pointer"
           >
             <Printer className="w-4 h-4 text-blue-600" />
-            <span>Print Result</span>
+            <span>{t('results.viewGazette', 'Print Result')}</span>
           </button>
 
           <button
@@ -134,7 +147,7 @@ export const LotteryDetailPage: React.FC<LotteryDetailPageProps> = ({
             onClick={onOpenChecker}
             className="flex items-center gap-1.5 px-4 py-2 rounded-lg text-xs font-extrabold text-white bg-blue-600 hover:bg-blue-700 transition-colors shadow-xs uppercase tracking-wider cursor-pointer"
           >
-            <span>Verify Ticket</span>
+            <span>{t('results.verifyTicketAction', 'Verify Ticket')}</span>
           </button>
         </div>
       </div>
@@ -181,7 +194,7 @@ export const LotteryDetailPage: React.FC<LotteryDetailPageProps> = ({
         {/* Schedule & Specs grid */}
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2 text-xs">
           <div className="bg-slate-50 p-3 rounded-lg border border-slate-200">
-            <div className="text-slate-500 font-bold text-[11px] mb-0.5">Draw Date</div>
+            <div className="text-slate-500 font-bold text-[11px] mb-0.5">{t('results.drawDate', 'Draw Date')}</div>
             <div className="font-bold text-slate-900 font-mono-code flex items-center gap-1 text-sm">
               <Calendar className="w-3.5 h-3.5 text-blue-600" />
               {result.drawDate}
@@ -189,7 +202,7 @@ export const LotteryDetailPage: React.FC<LotteryDetailPageProps> = ({
           </div>
 
           <div className="bg-slate-50 p-3 rounded-lg border border-slate-200">
-            <div className="text-slate-500 font-bold text-[11px] mb-0.5">Draw Time</div>
+            <div className="text-slate-500 font-bold text-[11px] mb-0.5">{t('results.drawTime', 'Draw Time')}</div>
             <div className="font-bold text-slate-900 font-mono-code flex items-center gap-1 text-sm">
               <Clock className="w-3.5 h-3.5 text-blue-600" />
               {result.drawTime}
@@ -197,12 +210,12 @@ export const LotteryDetailPage: React.FC<LotteryDetailPageProps> = ({
           </div>
 
           <div className="bg-slate-50 p-3 rounded-lg border border-slate-200">
-            <div className="text-slate-500 font-bold text-[11px] mb-0.5">Ticket Price</div>
+            <div className="text-slate-500 font-bold text-[11px] mb-0.5">{t('results.ticketPrice', 'Ticket Price')}</div>
             <div className="font-bold text-blue-900 font-mono-code text-sm">{result.ticketPriceFormatted}</div>
           </div>
 
           <div className="bg-slate-50 p-3 rounded-lg border border-slate-200">
-            <div className="text-slate-500 font-bold text-[11px] mb-0.5">Last Updated</div>
+            <div className="text-slate-500 font-bold text-[11px] mb-0.5">{t('results.lastUpdated', 'Last Updated')}</div>
             <div className="font-mono-code text-slate-800 font-bold truncate text-[11px] mt-0.5">
               {result.lastUpdatedTime ? new Date(result.lastUpdatedTime).toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit' }) : 'Live'}
             </div>
@@ -216,7 +229,7 @@ export const LotteryDetailPage: React.FC<LotteryDetailPageProps> = ({
           <div className="flex items-center gap-2 text-white">
             <Trophy className="w-7 h-7 text-yellow-300" />
             <h2 className="text-lg sm:text-xl font-black uppercase tracking-wider">
-              1st Prize (Jackpot) Winner
+              {t('results.firstPrizeWinner', '1st Prize (Jackpot) Winner')}
             </h2>
           </div>
           <div className="text-3xl sm:text-4xl font-black text-yellow-300 font-mono-code">
@@ -231,7 +244,7 @@ export const LotteryDetailPage: React.FC<LotteryDetailPageProps> = ({
             </span>
           </div>
           <div className="text-xs text-blue-100 max-w-sm leading-relaxed font-medium">
-            Drawn at the official state lottery draw hall under supervision of authorized government judges.
+            {t('results.drawnSupervision', 'Drawn at the state lottery draw hall under supervision of designated judges.')}
           </div>
         </div>
 
@@ -261,10 +274,10 @@ export const LotteryDetailPage: React.FC<LotteryDetailPageProps> = ({
         <div>
           <h2 className="text-xl sm:text-2xl font-black text-blue-900 tracking-tight flex items-center gap-2">
             <Layers className="w-6 h-6 text-blue-600" />
-            Complete Tiered Prize Breakdown
+            {t('results.breakdownTitle', 'Complete Tiered Prize Breakdown')}
           </h2>
           <p className="text-xs sm:text-sm text-slate-600 mt-1 font-medium">
-            Full list of 2nd, 3rd, 4th, 5th, 6th, 7th &amp; 8th prize tier winning numbers.
+            {t('results.breakdownSubtitle', 'Full list of 2nd, 3rd, 4th, 5th, 6th, 7th & 8th prize tier winning numbers.')}
           </p>
         </div>
 
@@ -319,14 +332,7 @@ export const LotteryDetailPage: React.FC<LotteryDetailPageProps> = ({
         </div>
 
         {/* Mandatory Independent Result Notice */}
-        <div className="bg-slate-50 border border-slate-300 rounded-md p-3 text-xs text-slate-700 leading-relaxed font-medium space-y-1">
-          <p className="font-bold text-slate-900">
-            Source/reference: Official lottery source ({result.officialSource.sourceName} / {result.officialSource.directorateName})
-          </p>
-          <p>
-            This website independently publishes this information for reference. Verify important results with the relevant official source.
-          </p>
-        </div>
+        <IndependentResultNotice sourceDetail={`${result.officialSource.sourceName} / ${result.officialSource.directorateName}`} />
 
         <div className="grid sm:grid-cols-2 gap-4 text-xs text-slate-700 bg-slate-50 p-4 rounded-lg border border-slate-200 font-semibold">
           <div>

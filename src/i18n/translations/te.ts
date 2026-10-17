@@ -1,0 +1,156 @@
+import { TranslationDictionary } from '../types';
+
+export const te: TranslationDictionary = {
+  // Brand & Top Header
+  'brand.name': 'MY INDIA LOTTERY',
+  'brand.tagline': 'తాజా లాటరీ ఫలితాలు మరియు ఆర్కైవ్‌లు',
+  'topbar.independent': 'స్వతంత్ర లాటరీ ఫలితాల పోర్టల్ • రోజువారీ డ్రా వివరాలు',
+  'topbar.crossChecked': 'అధికారిక గెజిట్ ద్వారా ధృవీకరించబడిన ఫలితాలు',
+  'topbar.act': 'లాటరీల (నియంత్రణ) చట్టం, 1998',
+
+  // Navigation
+  'nav.home': 'హోమ్',
+  'nav.lotterySambad': 'లాటరీ సంబాద్',
+  'nav.dearLottery': 'డియర్ లాటరీ',
+  'nav.allResults': 'అన్ని ఫలితాలు',
+  'nav.states': 'రాష్ట్రాలు',
+  'nav.oldResults': 'పాత ఫలితాలు',
+  'nav.timingsGuide': 'సమయాల గైడ్',
+  'nav.search': 'శోధించండి',
+  'nav.verifyTicket': 'టికెట్ తనిఖీ చేయండి',
+  'nav.checkWinningNumber': 'గెలుపొందిన టికెట్ నంబర్ తనిఖీ',
+  'nav.chooseLanguage': 'భాషను ఎంచుకోండి',
+
+  // Hero & Search
+  'hero.badge': 'స్వతంత్ర సమాచార పోర్టల్ • రోజువారీ లైవ్ డ్రాలు',
+  'hero.title': 'నేటి ఆల్ ఇండియా లాటరీ ఫలితాలు',
+  'hero.subtitle': 'మై ఇండియా లాటరీ • రాష్ట్రాల వారీగా డ్రా ఫలితాలు, సమయాలు',
+  'hero.description': 'కేరళ (మధ్యాహ్నం 3 గంటలకు), నాగాలాండ్ డియర్ (మధ్యాహ్నం 1, సాయంత్రం 6, రాత్రి 8), సిక్కిం మరియు పంజాబ్ లాటరీ ఫలితాలు. అధికారిక ప్రభుత్వ గెజిట్‌తో సరిచూడబడింది.',
+  'hero.searchPlaceholder': 'లాటరీ పేరు లేదా టికెట్ నంబర్ నమోదు చేయండి',
+  'hero.searchButton': 'ఫలితాలను శోధించండి',
+  'hero.verifyButton': 'టికెట్ తనిఖీ',
+  'hero.quickStateTitle': 'భారతదేశంలోని చట్టబద్ధమైన రాష్ట్ర లాటరీలు:',
+
+  // Results Section
+  'results.latestTitle': 'తాజా లాటరీ ఫలితాలు',
+  'results.latestSubtitle': 'ప్రభుత్వ గెజిట్ ఆధారంగా లైవ్ అప్‌డేట్ చేయబడిన విజేత నంబర్లు.',
+  'results.syncButton': 'అధికారిక ఫలితాలను సింక్ చేయండి',
+  'results.syncing': 'కనెక్ట్ అవుతోంది...',
+  'results.allLatestButton': 'నేటి అన్ని ఫలితాలు',
+  'results.drawNumber': 'డ్రా #{number}',
+  'results.gazetteImage': 'గెజిట్ చిత్రం',
+  'results.officialBadge': 'అధికారికం',
+  'results.ticketPrice': 'టికెట్ ధర: {price}',
+  'results.seriesLabel': 'సిరీస్:',
+  'results.firstPrizeJackpot': 'మొదటి బహుమతి (జాక్‌పాట్)',
+  'results.consolationPrize': 'ఓదార్పు బహుమతి: {amount}',
+  'results.consolationNote': '(అదే 5/6 అంకెలు)',
+  'results.otherPrizes': 'ఇతర బహుమతులు:',
+  'results.verifyTicketAction': 'టికెట్ తనిఖీ',
+  'results.fullResult': 'పూర్తి ఫలితం',
+  'results.viewGazette': 'అధికారిక గెజిట్ కాపీ',
+  'results.sourceLabel': 'అధికారిక మూలం',
+  'results.disclaimerNote': 'ఈ వెబ్‌సైట్ సమాచారం కోసం మాత్రమే స్వతంత్రంగా ప్రచురిస్తుంది. అధికారిక గెజిట్‌తో సరిచూసుకోండి.',
+  'results.noResultsToday': 'నేటికి ఇంకా ఫలితాలు నమోదు కాలేదు. అధికారిక డ్రా తర్వాత ఇక్కడ అందుబాటులో ఉంటాయి.',
+
+  // Verification Statuses
+  'status.verifiedOfficial': 'ధృవీకరించబడిన అధికారిక ఫలితం',
+  'status.provisional': 'తాత్కాలికం (పరిశీలనలో ఉంది)',
+  'status.unverified': 'ధృవీకరించబడనిది',
+
+  // Upcoming Draws Section
+  'draws.upcomingTitle': 'రాబోయే డ్రాలు',
+  'draws.upcomingSubtitle': 'భారతదేశంలోని వివిధ రాష్ట్ర లాటరీల అధికారిక సమయాలు.',
+  'draws.officialScheduleBadge': 'అధికారిక రోజువారీ షెడ్యూల్',
+  'draws.frequencyDaily': 'రోజువారీ డ్రా',
+  'draws.frequencyWeekly': 'వారపు డ్రా',
+  'draws.frequencyBumper': 'బంపర్ / పండుగ డ్రా',
+  'draws.viewDraws': 'షెడ్యూల్ చూడండి',
+
+  // States Section
+  'states.sectionTitle': 'రాష్ట్ర లాటరీ సమాచారం',
+  'states.sectionSubtitle': '1998 కేంద్ర చట్టం ప్రకారం నిర్వహించబడుతున్న చట్టబద్ధమైన ప్రభుత్వ లాటరీలు.',
+  'states.viewAllButton': 'అన్ని రాష్ట్రాల గైడ్‌లను చూడండి',
+  'states.established': 'ప్రారంభం: {year}',
+  'states.schemesCount': '{count} రోజువారీ పథకాలు',
+  'states.drawTimes': 'డ్రా సమయాలు: {times}',
+  'states.legalNotice': 'కేంద్ర లాటరీల చట్టం 1998 సెక్షన్ 4 కింద అనుమతించబడింది.',
+
+  // Ticket Checker Modal
+  'checker.modalTitle': 'అధికారిక టికెట్ తనిఖీ సాధనం',
+  'checker.modalSubtitle': 'గెజిట్ విజేతల జాబితాతో మీ టికెట్ నంబర్‌ను సరిపోల్చండి.',
+  'checker.ticketLabel': 'టికెట్ నంబర్ నమోదు చేయండి',
+  'checker.ticketPlaceholder': 'ఉదా. 74A 12345 లేదా 12345',
+  'checker.stateLabel': 'రాష్ట్రాన్ని ఎంచుకోండి (ఐచ్ఛికం)',
+  'checker.allStates': 'అన్ని రాష్ట్రాలు',
+  'checker.targetDrawOnly': 'ఎంచుకున్న డ్రాను మాత్రమే తనిఖీ చేయండి',
+  'checker.verifyButton': 'నంబర్‌ను తనిఖీ చేయండి',
+  'checker.verifying': 'గెజిట్‌తో సరిపోలుస్తోంది...',
+  'checker.resultFound': 'అభినందనలు! విజేత నంబర్ లభించింది',
+  'checker.resultNotFound': 'ఎంచుకున్న డ్రాలో బహుమతి లభించలేదు',
+  'checker.congratsMessage': 'మీ టికెట్ అధికారిక బహుమతి జాబితాతో సరిపోలింది!',
+  'checker.notFoundMessage': 'ఈ నంబర్ ఎంచుకున్న డ్రా విజేతల జాబితాలో లేదు.',
+  'checker.claimReminder': 'గమనిక: గెలుపొందిన టికెట్లను ప్రభుత్వ డైరెక్టరేట్ లేదా బ్యాంకులో మాత్రమే సమర్పించండి.',
+  'checker.close': 'మూసివేయి',
+
+  // Common UI States
+  'common.loading': 'అధికారిక లాటరీ డేటా లోడ్ అవుతోంది...',
+  'common.loadingSub': 'ప్రభుత్వ గెజిట్‌తో అనుసంధానించబడుతోంది...',
+  'common.errorTitle': 'సమాచారాన్ని లోడ్ చేయడంలో విఫలమైంది',
+  'common.errorMessage': 'సర్వర్‌తో కనెక్ట్ కావడంలో లోపం ఏర్పడింది.',
+  'common.retry': 'మళ్ళీ ప్రయత్నించండి',
+  'common.emptyTitle': 'ఎలాంటి సమాచారం లభించలేదు',
+  'common.emptyMessage': 'దయచేసి వేరే రాష్ట్రాన్ని ఎంచుకోండి లేదా ఫిల్టర్లను తొలగించండి.',
+  'common.clearFilters': 'అన్ని ఫిల్టర్లను తీసివేయండి',
+  'common.search': 'శోధించండి',
+  'common.filterByDate': 'తేదీ ప్రకారం',
+  'common.back': 'వెనుకకు',
+  'common.backToResults': 'ఫలితాలకు తిరిగి వెళ్లండి',
+  'common.all': 'అన్నీ',
+  'common.viewAll': 'అన్నీ చూడండి',
+  'common.download': 'గెజిట్ PDF డౌన్‌లోడ్',
+  'common.independentNotice': 'మూలం: అధికారిక గెజిట్. ఈ వెబ్‌సైట్ కేవలం సమాచారం కోసం స్వతంత్రంగా ప్రచురిస్తుంది.',
+
+  // Legal & Informational Pages
+  'legal.aboutTitle': 'మై ఇండియా లాటరీ గురించి',
+  'legal.aboutSub': 'ప్రభుత్వ గెజిట్ల నుండి సమాచారాన్ని సేకరించి అందించే స్వతంత్ర సమాచార వేదిక.',
+  'legal.editorialTitle': 'ఎడిటోరియల్ విధానం & పరిశీలన పద్ధతి',
+  'legal.disclaimerTitle': 'చట్టపరమైన నిరాకరణ (Disclaimer)',
+  'legal.privacyTitle': 'గోప్యతా విధానం (Privacy Policy)',
+  'legal.termsTitle': 'నిబంధనలు మరియు షరతులు (Terms)',
+  'legal.contactTitle': 'మమ్మల్ని సంప్రదించండి',
+  'legal.contactSub': 'ఏవైనా సవరణలు లేదా ప్రశ్నలు ఉంటే మా ఎడిటోరియల్ డెస్క్‌ను సంప్రదించండి.',
+  'legal.nonAffiliation': 'మై ఇండియా లాటరీ ఒక స్వతంత్ర వెబ్‌సైట్. ప్రభుత్వంతో లేదా లాటరీ శాఖలతో ఎలాంటి భాగస్వామ్యం లేదు.',
+  'legal.eighteenPlus': '18 సంవత్సరాలు లేదా అంతకంటే ఎక్కువ వయస్సు ఉన్నవారికి మాత్రమే అనుమతించబడుతుంది.',
+
+  // Footer
+  'footer.independentSummary': 'భారతీయ రాష్ట్ర లాటరీ ఫలితాల కోసం స్వతంత్ర సమాచార పోర్టల్. ప్రభుత్వ గెజిట్లతో సరిచూడబడింది.',
+  'footer.quickLinks': 'త్వరిత నావిగేషన్',
+  'footer.legalTitle': 'చట్టం మరియు నిబంధనలు',
+  'footer.statesTitle': 'రాష్ట్ర లాటరీలు',
+  'footer.cookieSettings': 'కుకీ సెట్టింగ్‌లు',
+  'footer.copyright': '© {year} My India Lottery. సర్వహక్కులు ప్రత్యేకించబడ్డాయి. సమాచార ప్రయోజనాల కోసం మాత్రమే.',
+
+  // Cookie Consent
+  'cookie.bannerTitle': 'కుకీ & గోప్యతా పారదర్శకత',
+  'cookie.bannerText': 'వెబ్‌సైట్ పనితీరును మెరుగుపరచడానికి మేము కుకీలను ఉపయోగిస్తాము. మీరు ఎప్పుడైనా మార్చుకోవచ్చు.',
+  'cookie.acceptAll': 'అన్నీ అంగీకరించండి',
+  'cookie.essentialOnly': 'అవసరమైనవి మాత్రమే',
+  'cookie.customize': 'ప్రాధాన్యతలను మార్చండి',
+  'cookie.modalTitle': 'కుకీ ప్రాధాన్యతలు',
+  'cookie.essentialLabel': 'తప్పనిసరి (ఎల్లప్పుడూ సక్రియం)',
+  'cookie.essentialDesc': 'భద్రత మరియు భాషా ఎంపిక కోసం అత్యవసరం.',
+  'cookie.analyticsLabel': 'విశ్లేషణలు',
+  'cookie.analyticsDesc': 'వెబ్‌సైట్ వేగాన్ని మెరుగుపరచడంలో సహాయపడుతుంది.',
+  'cookie.advertisingLabel': 'ప్రకటనలు',
+  'cookie.advertisingDesc': 'ఉచిత సేవను అందించడంలో తోడ్పడుతుంది.',
+  'cookie.savePreferences': 'ప్రాధాన్యతలను సేవ్ చేయండి',
+
+  // Language Selector UI
+  'lang.title': 'వెబ్‌సైట్ భాషను ఎంచుకోండి',
+  'lang.subtitle': 'మెనూలు మరియు ఫలితాల కోసం మీకు నచ్చిన భాషను ఎంచుకోండి.',
+  'lang.searchPlaceholder': 'భాషను శోధించండి...',
+  'lang.note': 'మీ ఎంపిక భవిష్యత్తు సందర్శనల కోసం సేవ్ చేయబడుతుంది. లాటరీ నంబర్లు మారవు.',
+  'lang.current': 'ప్రస్తుత',
+  'lang.fallbackNotice': 'సిద్ధం చేసిన భాష: ప్రధాన సమాచారం స్థానిక లిపిలో అందుబాటులో ఉంది.'
+};

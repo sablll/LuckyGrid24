@@ -393,6 +393,54 @@ async function startServer() {
     });
   });
 
+  // 12b. Public Contact & Gazette Correction Inquiries Endpoint
+  const contactInquiries: Array<{
+    id: string;
+    timestamp: string;
+    name: string;
+    email: string;
+    subject: string;
+    message: string;
+  }> = [];
+
+  app.post('/api/contact', (req, res) => {
+    const { name, email, subject, message } = req.body || {};
+    if (!name || !email || !message) {
+      return res.status(400).json({
+        success: false,
+        error: 'Name, email, and message are required fields.'
+      });
+    }
+
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailRegex.test(email)) {
+      return res.status(400).json({
+        success: false,
+        error: 'Invalid email address format.'
+      });
+    }
+
+    const record = {
+      id: `inq_${Date.now()}_${Math.random().toString(36).substr(2, 6)}`,
+      timestamp: new Date().toISOString(),
+      name: String(name).trim(),
+      email: String(email).trim().toLowerCase(),
+      subject: String(subject || 'General Inquiry').trim(),
+      message: String(message).trim()
+    };
+
+    contactInquiries.unshift(record);
+    if (contactInquiries.length > 200) contactInquiries.pop();
+
+    console.log(`[Contact] New inquiry received from ${record.email} (${record.subject})`);
+
+    return res.status(200).json({
+      success: true,
+      message: 'Inquiry successfully received. Our archival and editorial team will review your message.',
+      inquiryId: record.id
+    });
+  });
+
   // 13. SEO Dynamic XML Sitemap Generator
   app.get(['/sitemap.xml', '/api/sitemap.xml'], (req, res) => {
     const { results } = store.getAllResults({ limit: 500 });
@@ -411,7 +459,11 @@ async function startServer() {
       { path: '/states', changefreq: 'daily', priority: '0.8' },
       { path: '/search', changefreq: 'daily', priority: '0.8' },
       { path: '/statistics', changefreq: 'daily', priority: '0.7' },
+      { path: '/lottery-timings-guide', changefreq: 'weekly', priority: '0.8' },
       { path: '/about', changefreq: 'monthly', priority: '0.5' },
+      { path: '/editorial-policy', changefreq: 'monthly', priority: '0.5' },
+      { path: '/privacy', changefreq: 'monthly', priority: '0.5' },
+      { path: '/terms', changefreq: 'monthly', priority: '0.5' },
       { path: '/disclaimer', changefreq: 'monthly', priority: '0.5' },
       { path: '/contact', changefreq: 'monthly', priority: '0.5' }
     ];

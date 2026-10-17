@@ -4,6 +4,7 @@ import { StatisticsOverview } from '../types/lottery';
 import { LoadingState } from '../components/common/LoadingState';
 import { ErrorState } from '../components/common/ErrorState';
 import { SEOHead } from '../components/common/SEOHead';
+import { Breadcrumbs } from '../components/common/Breadcrumbs';
 import {
   BarChart3,
   Clock,
@@ -31,8 +32,16 @@ export const StatisticsPage: React.FC = () => {
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
       <SEOHead
-        title="Lottery Draw Statistics & Timings Distribution | My India Lottery"
-        description="Comprehensive draw frequency breakdown, state prize pool distribution, and timing analysis for Indian state lotteries."
+        title="Indian Lottery Draw Statistics & Frequency Analytics | My India Lottery"
+        description="Comprehensive draw frequency breakdown, state prize pool distribution, and timing analysis for legal Indian state lotteries."
+        url="https://myindialottery.online/statistics"
+      />
+
+      <Breadcrumbs
+        items={[
+          { name: 'Home', url: '/' },
+          { name: 'Lottery Draw Statistics' }
+        ]}
       />
 
       {/* Page Header */}
@@ -40,7 +49,7 @@ export const StatisticsPage: React.FC = () => {
         <div className="flex items-center gap-2">
           <BarChart3 className="w-6 h-6 text-blue-600" />
           <h1 className="text-2xl sm:text-4xl font-black text-blue-900 tracking-tight uppercase">
-            Lottery Statistics &amp; Draw Analysis
+            Indian State Lottery Draw Statistics &amp; Analytics
           </h1>
         </div>
         <p className="text-xs sm:text-sm text-slate-600 font-semibold mt-1 max-w-2xl leading-relaxed">

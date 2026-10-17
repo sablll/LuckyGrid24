@@ -5,6 +5,9 @@ import { LotteryCard } from '../components/lottery/LotteryCard';
 import { LoadingState } from '../components/common/LoadingState';
 import { ErrorState } from '../components/common/ErrorState';
 import { SEOHead } from '../components/common/SEOHead';
+import { IndependentResultNotice } from '../components/common/IndependentResultNotice';
+import { Breadcrumbs } from '../components/common/Breadcrumbs';
+import { useTranslation } from '../i18n/LanguageContext';
 import {
   Trophy,
   Calendar,
@@ -31,6 +34,7 @@ export const DearLotteryResultTodayPage: React.FC<DearLotteryResultTodayPageProp
   onOpenChecker,
   onNavigate
 }) => {
+  const { t } = useTranslation();
   const [results, setResults] = useState<LotteryResult[]>([]);
   const [upcoming, setUpcoming] = useState<UpcomingDraw[]>([]);
   const [loading, setLoading] = useState(true);
@@ -94,12 +98,20 @@ export const DearLotteryResultTodayPage: React.FC<DearLotteryResultTodayPageProp
         url="https://myindialottery.online/dear-lottery-result-today"
       />
 
+      <Breadcrumbs
+        items={[
+          { name: t('nav.home', 'Home'), url: '/' },
+          { name: t('nav.dearLottery', 'Dear Lottery Result Today') }
+        ]}
+        onNavigate={onNavigate}
+      />
+
       {/* Header Banner */}
       <div className="bg-white border-2 border-blue-600 rounded-lg p-6 sm:p-8 space-y-4 shadow-xs">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-2">
             <span className="text-xs font-black uppercase bg-blue-600 text-white px-3 py-1 rounded">
-              Dear Government Lotteries
+              Dear State Lotteries
             </span>
             <span className="text-xs font-bold text-slate-700 bg-slate-100 px-3 py-1 rounded border border-slate-300 font-mono-code">
               {formattedToday}
@@ -129,7 +141,7 @@ export const DearLotteryResultTodayPage: React.FC<DearLotteryResultTodayPageProp
             Dear Lottery Result Today
           </h1>
           <p className="text-sm sm:text-base text-slate-600 font-medium mt-1 max-w-3xl leading-relaxed">
-            Official draw results for <strong>Dear Morning (1:00 PM)</strong>, <strong>Dear Day (6:00 PM)</strong>, and <strong>Dear Evening (8:00 PM)</strong> organized by the Directorate of Nagaland &amp; Sikkim State Lotteries with guaranteed <strong>₹1 Crore top jackpot prize</strong>.
+            Draw results for <strong>Dear Morning (1:00 PM)</strong>, <strong>Dear Day (6:00 PM)</strong>, and <strong>Dear Evening (8:00 PM)</strong> organized by the Directorate of Nagaland &amp; Sikkim State Lotteries with guaranteed <strong>₹1 Crore top jackpot prize</strong>.
           </p>
         </div>
 
@@ -183,6 +195,9 @@ export const DearLotteryResultTodayPage: React.FC<DearLotteryResultTodayPageProp
           Showing <strong>{filteredResults.length}</strong> Dear draw records
         </div>
       </div>
+
+      {/* Independent Result Notice */}
+      <IndependentResultNotice sourceDetail="Directorate of Nagaland & Sikkim State Lotteries" />
 
       {/* Draw Cards Grid */}
       {loading ? (

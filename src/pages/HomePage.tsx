@@ -9,6 +9,7 @@ import { SEOHead } from '../components/common/SEOHead';
 import { LotteryResult, LotteryState, UpcomingDraw } from '../types/lottery';
 import { fetchTodayResults, fetchStates, fetchUpcomingDraws } from '../services/api';
 import { STATE_SEO_MAP } from '../utils/seoHelpers';
+import { useTranslation } from '../i18n/LanguageContext';
 import {
   ShieldCheck,
   FileCheck2,
@@ -31,6 +32,7 @@ interface HomePageProps {
 }
 
 export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenChecker, onSelectDraw }) => {
+  const { t } = useTranslation();
   const [todayResults, setTodayResults] = useState<LotteryResult[]>([]);
   const [states, setStates] = useState<LotteryState[]>([]);
   const [upcomingDraws, setUpcomingDraws] = useState<UpcomingDraw[]>([]);
@@ -82,10 +84,10 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenChecker, o
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8">
       <SEOHead
-        title="Lottery Result Today | Lottery Sambad | Indian State Lottery Results"
-        description="Check official lottery result today & Lottery Sambad live winning numbers for 1:00 PM, 6:00 PM, 8:00 PM Dear draws, Kerala 3:00 PM, Nagaland, Sikkim, Goa & Punjab lotteries."
+        title="All India Lottery Result Today | Indian State Lottery Results & Draw Schedule"
+        description="Check all India lottery results today with live winning numbers for Kerala 3 PM, Nagaland Sambad 1 PM, 6 PM, 8 PM, Sikkim, and Punjab. Cross-checked with official state gazettes."
         jsonLd={jsonLdHome}
-        url="https://myindialottery.online"
+        url="https://myindialottery.online/"
       />
 
       {/* Hero Quick Search Bar */}
@@ -103,20 +105,20 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenChecker, o
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="flex items-center gap-1.5 text-xs font-black text-blue-900 uppercase">
             <Sparkles className="w-4 h-4 text-blue-600" />
-            <span>Trending Searches Today:</span>
+            <span>{t('home.trending', 'Trending Searches Today:')}</span>
           </div>
           <div className="flex flex-wrap gap-2 text-xs">
             <button
               onClick={() => onNavigate('/lottery-sambad-today')}
               className="px-3 py-1 bg-white hover:bg-blue-600 hover:text-white text-blue-900 font-bold rounded-md border border-blue-200 transition-colors shadow-2xs cursor-pointer"
             >
-              Lottery Sambad Today
+              {t('nav.lotterySambad', 'Lottery Sambad Today')}
             </button>
             <button
               onClick={() => onNavigate('/dear-lottery-result-today')}
               className="px-3 py-1 bg-white hover:bg-blue-600 hover:text-white text-blue-900 font-bold rounded-md border border-blue-200 transition-colors shadow-2xs cursor-pointer"
             >
-              Dear Lottery Result Today
+              {t('nav.dearLottery', 'Dear Lottery Result Today')}
             </button>
             <button
               onClick={() => onNavigate('/states/nagaland-lottery-result')}
@@ -146,14 +148,14 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenChecker, o
               onClick={() => onNavigate('/lottery-sambad-old-result')}
               className="px-3 py-1 bg-white hover:bg-blue-600 hover:text-white text-slate-800 font-bold rounded-md border border-slate-300 transition-colors shadow-2xs cursor-pointer"
             >
-              Old Sambad Result
+              {t('nav.oldResults', 'Old Sambad Result')}
             </button>
           </div>
         </div>
       </section>
 
       {loading ? (
-        <LoadingState message="Fetching today's verified draw results..." />
+        <LoadingState message={t('home.fetchingResults', "Fetching today's verified draw results...")} />
       ) : error ? (
         <ErrorState message={error} onRetry={loadHomeData} />
       ) : (
@@ -190,10 +192,13 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenChecker, o
           <section className="bg-white border-2 border-slate-200 rounded-lg p-6 sm:p-8 space-y-6 shadow-xs">
             <div>
               <h2 className="text-xl sm:text-2xl font-black text-blue-900 tracking-tight">
-                Indian State Lottery Results &amp; Daily Draw Schedule
+                {t('home.infoTitle', 'Indian State Lottery Results & Daily Draw Schedule')}
               </h2>
               <p className="text-xs sm:text-sm text-slate-600 mt-1 font-medium leading-relaxed">
-                Welcome to <strong>My India Lottery</strong>, the independent information portal for legal Indian state lottery results. We provide authentic, gazette-cross-checked winning numbers in compliance with <strong>The Lotteries (Regulation) Act, 1998</strong>.
+                {t(
+                  'home.welcomeIntro',
+                  'Welcome to My India Lottery, an independent informational website providing lottery results, draw information, archives, and result references collected and cross-checked from publicly available official sources.'
+                )}
               </p>
             </div>
 
@@ -204,13 +209,16 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenChecker, o
                   Lottery Sambad (1 PM, 6 PM, 8 PM)
                 </div>
                 <p className="text-slate-600 leading-relaxed">
-                  Daily Nagaland &amp; Sikkim Dear lottery draws conducted at 1:00 PM (Dear Morning), 6:00 PM (Dear Day), and 8:00 PM (Dear Evening) offering a 1st prize of ₹1 Crore.
+                  {t(
+                    'home.sambadCardDesc',
+                    'Daily Nagaland & Sikkim Dear lottery draws conducted at 1:00 PM (Dear Morning), 6:00 PM (Dear Day), and 8:00 PM (Dear Evening) offering a 1st prize of ₹1 Crore.'
+                  )}
                 </p>
                 <button
                   onClick={() => onNavigate('/lottery-sambad-today')}
                   className="text-blue-700 font-extrabold flex items-center gap-1 hover:underline pt-1 cursor-pointer"
                 >
-                  View Lottery Sambad Results &rarr;
+                  {t('home.viewSambadResults', 'View Lottery Sambad Results')} &rarr;
                 </button>
               </div>
 
@@ -220,13 +228,16 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenChecker, o
                   Kerala State Lotteries (3 PM)
                 </div>
                 <p className="text-slate-600 leading-relaxed">
-                  Conducted daily at Gorky Bhavan, Thiruvananthapuram at 3:00 PM including Win-Win, Fifty-Fifty, Sthree Sakthi, Nirmal, Karunya &amp; Thiruvonam Bumper.
+                  {t(
+                    'home.keralaCardDesc',
+                    'Conducted daily at Gorky Bhavan, Thiruvananthapuram at 3:00 PM including Win-Win, Fifty-Fifty, Sthree Sakthi, Nirmal, Karunya & Thiruvonam Bumper.'
+                  )}
                 </p>
                 <button
                   onClick={() => onNavigate('/states/kerala-lottery-result')}
                   className="text-blue-700 font-extrabold flex items-center gap-1 hover:underline pt-1 cursor-pointer"
                 >
-                  View Kerala Lottery Gazette &rarr;
+                  {t('home.viewKeralaGazette', 'View Kerala Lottery Gazette')} &rarr;
                 </button>
               </div>
 
@@ -236,21 +247,64 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenChecker, o
                   Punjab, Goa &amp; Eastern States
                 </div>
                 <p className="text-slate-600 leading-relaxed">
-                  Access official results for Punjab Dear 100 Monthly, Goa Rajshree 50/200, Mizoram Golden King, Maharashtra Gajlaxmi, and Arunachal Singam Peak draws.
+                  {t(
+                    'home.otherStatesDesc',
+                    'Access draw results for Punjab Dear 100 Monthly, Goa Rajshree 50/200, Mizoram Golden King, Maharashtra Gajlaxmi, and Arunachal Singam Peak draws.'
+                  )}
                 </p>
                 <button
                   onClick={() => onNavigate('/states')}
                   className="text-blue-700 font-extrabold flex items-center gap-1 hover:underline pt-1 cursor-pointer"
                 >
-                  Browse All 10 States &rarr;
+                  {t('home.browseAll10States', 'Browse All 10 States')} &rarr;
                 </button>
+              </div>
+            </div>
+
+            {/* Daily Draw Timings & Search Clarifications Callout */}
+            <div className="pt-4 border-t border-slate-200">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+                <div className="text-xs font-black uppercase text-blue-900 tracking-wider flex items-center gap-1.5">
+                  <Clock className="w-4 h-4 text-blue-600" />
+                  <span>{t('timings.clarificationsTitle', 'Indian Lottery Result Timings & Search Clarifications')}</span>
+                </div>
+                <button
+                  onClick={() => onNavigate('/lottery-timings-guide')}
+                  className="text-xs font-extrabold text-blue-700 hover:text-blue-900 hover:underline flex items-center gap-1 self-start sm:self-auto cursor-pointer"
+                >
+                  <span>{t('timings.readCompleteGuide', 'Read Complete Timings & Verification Guide')}</span>
+                  <ChevronRight className="w-3.5 h-3.5" />
+                </button>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-4 gap-3 text-xs">
+                <div className="bg-slate-50 border border-slate-200 p-3 rounded-lg">
+                  <div className="font-black text-blue-900 font-mono-code">1:00 PM Draw</div>
+                  <div className="font-bold text-slate-800 text-[11px] mt-0.5">Nagaland Dear Morning</div>
+                  <div className="text-[11px] text-slate-600 mt-0.5">Dear Narmada, Ganga, Respect schemes.</div>
+                </div>
+                <div className="bg-slate-50 border border-slate-200 p-3 rounded-lg">
+                  <div className="font-black text-blue-900 font-mono-code">3:00 PM Draw</div>
+                  <div className="font-bold text-slate-800 text-[11px] mt-0.5">Kerala State Lotteries</div>
+                  <div className="text-[11px] text-slate-600 mt-0.5">Note: Kerala draws occur at 3 PM (not 1 PM).</div>
+                </div>
+                <div className="bg-slate-50 border border-slate-200 p-3 rounded-lg">
+                  <div className="font-black text-blue-900 font-mono-code">6:00 PM Draw</div>
+                  <div className="font-bold text-slate-800 text-[11px] mt-0.5">Dear Day &amp; Punjab</div>
+                  <div className="text-[11px] text-slate-600 mt-0.5">Dear Desert, Meghna, Punjab Dear 100/200.</div>
+                </div>
+                <div className="bg-slate-50 border border-slate-200 p-3 rounded-lg">
+                  <div className="font-black text-blue-900 font-mono-code">8:00 PM Draw</div>
+                  <div className="font-bold text-slate-800 text-[11px] mt-0.5">Dear Evening Sambad</div>
+                  <div className="text-[11px] text-slate-600 mt-0.5">Dear Falcon, Sandpiper, Seagull Evening.</div>
+                </div>
               </div>
             </div>
 
             {/* Quick State Grid */}
             <div className="pt-4 border-t border-slate-200">
               <div className="text-xs font-black uppercase text-blue-900 tracking-wider mb-3">
-                State Lottery Result Hubs
+                {t('home.stateHubsTitle', 'State Lottery Result Hubs')}
               </div>
               <div className="grid grid-cols-2 sm:grid-cols-5 gap-2 text-xs">
                 {Object.entries(STATE_SEO_MAP).map(([code, cfg]) => (
@@ -274,9 +328,11 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenChecker, o
                   <ShieldCheck className="w-5 h-5 text-blue-700" />
                 </div>
                 <div>
-                  <h3 className="text-sm font-bold text-slate-900 mb-1">State Gazette Authenticity</h3>
+                  <h3 className="text-sm font-bold text-slate-900 mb-1">
+                    {t('home.officialCrossCheckingTitle', 'Official Source Cross-Checking')}
+                  </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Every result is referenced against authorized state government directorates and official gazette notification records.
+                    {t('home.officialCrossCheckingDesc', 'Every result is cross-checked against publicly available official state government directorate publications and gazette records.')}
                   </p>
                 </div>
               </div>
@@ -286,9 +342,11 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenChecker, o
                   <Scale className="w-5 h-5 text-blue-700" />
                 </div>
                 <div>
-                  <h3 className="text-sm font-bold text-slate-900 mb-1">Central Act 39 of 1998</h3>
+                  <h3 className="text-sm font-bold text-slate-900 mb-1">
+                    {t('home.centralActTitle', 'Central Act 39 of 1998')}
+                  </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Lotteries in India are strictly regulated under The Lotteries (Regulation) Act, 1998, permitted only in designated authorized states.
+                    {t('home.centralActDesc', 'Lotteries in India are strictly regulated under The Lotteries (Regulation) Act, 1998, permitted only in designated authorized states.')}
                   </p>
                 </div>
               </div>
@@ -298,9 +356,11 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenChecker, o
                   <Info className="w-5 h-5 text-blue-700" />
                 </div>
                 <div>
-                  <h3 className="text-sm font-bold text-slate-900 mb-1">Strict Information-Only</h3>
+                  <h3 className="text-sm font-bold text-slate-900 mb-1">
+                    {t('home.strictInfoOnlyTitle', 'Strict Information-Only')}
+                  </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    This portal sells no tickets and facilitates no gambling. We provide open public archives and verification tools.
+                    {t('home.strictInfoOnlyDesc', 'This portal sells no tickets and facilitates no gambling. We provide open public archives and verification tools.')}
                   </p>
                 </div>
               </div>

@@ -6,7 +6,10 @@ import { LoadingState } from '../components/common/LoadingState';
 import { ErrorState } from '../components/common/ErrorState';
 import { EmptyState } from '../components/common/EmptyState';
 import { SEOHead } from '../components/common/SEOHead';
+import { IndependentResultNotice } from '../components/common/IndependentResultNotice';
+import { Breadcrumbs } from '../components/common/Breadcrumbs';
 import { Search, LayoutGrid, List, RefreshCw, Printer, ShieldCheck } from 'lucide-react';
+import { useTranslation } from '../i18n/LanguageContext';
 
 interface LatestResultsPageProps {
   onSelectDraw: (drawId: string) => void;
@@ -15,6 +18,7 @@ interface LatestResultsPageProps {
 }
 
 export const LatestResultsPage: React.FC<LatestResultsPageProps> = ({ onSelectDraw, onOpenChecker, onCheckTicket }) => {
+  const { t } = useTranslation();
   const [results, setResults] = useState<LotteryResult[]>([]);
   const [loading, setLoading] = useState(true);
   const [syncing, setSyncing] = useState(false);
@@ -91,9 +95,17 @@ export const LatestResultsPage: React.FC<LatestResultsPageProps> = ({ onSelectDr
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-6">
       <SEOHead
-        title="Latest Lottery Results | Kerala, Nagaland Dear, Sikkim, Punjab & Goa"
-        description="Check live today and latest winning draw numbers for all authorized Indian state lotteries with official gazette verification."
+        title="Latest Indian Lottery Results | Today Draw Winning Numbers - My India Lottery"
+        description="Live feed of today's and latest Indian lottery results. Check winning tickets for Nagaland 1 PM, Kerala 3 PM, Dear 6 PM & 8 PM, Sikkim, and Punjab draws."
         jsonLd={latestJsonLd}
+        url="https://myindialottery.online/latest"
+      />
+
+      <Breadcrumbs
+        items={[
+          { name: 'Home', url: '/' },
+          { name: 'Latest Indian Lottery Results' }
+        ]}
       />
 
       {/* Page Header */}
@@ -102,11 +114,11 @@ export const LatestResultsPage: React.FC<LatestResultsPageProps> = ({ onSelectDr
           <div className="flex items-center gap-2">
             <span className="flex h-3 w-3 rounded-full bg-blue-600 animate-ping" />
             <h1 className="text-2xl sm:text-4xl font-black text-blue-900 tracking-tight uppercase">
-              Latest Lottery Results
+              {t('results.latestTitle', 'Latest Lottery Results')}
             </h1>
           </div>
           <p className="text-xs sm:text-sm text-slate-600 font-semibold mt-1">
-            Real-time feed of today's and recent draw results published by state lottery directorates.
+            {t('results.latestSubtitle', "Real-time feed of today's and recent draw results published by state lottery directorates.")}
           </p>
         </div>
 
@@ -118,21 +130,21 @@ export const LatestResultsPage: React.FC<LatestResultsPageProps> = ({ onSelectDr
             title="Fetch latest verified draws from official source"
           >
             <RefreshCw className={`w-3.5 h-3.5 ${syncing ? 'animate-spin text-blue-600' : 'text-blue-600'}`} />
-            <span>{syncing ? 'Syncing...' : 'Sync Live'}</span>
+            <span>{syncing ? t('common.syncing', 'Syncing...') : t('common.syncLive', 'Sync Live')}</span>
           </button>
           <button
             onClick={() => window.print()}
             className="flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-bold text-slate-700 bg-white hover:bg-slate-50 border border-slate-300 transition-colors shadow-2xs no-print cursor-pointer"
           >
             <Printer className="w-3.5 h-3.5 text-blue-600" />
-            <span>Print Page</span>
+            <span>{t('common.printPage', 'Print Page')}</span>
           </button>
           <button
             onClick={onOpenChecker}
             className="flex items-center gap-1.5 px-4 py-2 rounded-lg text-xs font-black text-white bg-blue-600 hover:bg-blue-700 transition-colors shadow-2xs no-print uppercase tracking-wider cursor-pointer"
           >
             <Search className="w-3.5 h-3.5" />
-            <span>Verify Ticket</span>
+            <span>{t('nav.verifyTicket', 'Verify Ticket')}</span>
           </button>
         </div>
       </div>
@@ -151,7 +163,7 @@ export const LatestResultsPage: React.FC<LatestResultsPageProps> = ({ onSelectDr
                   : 'bg-white text-slate-800 hover:bg-blue-50 hover:text-blue-700 border-2 border-slate-200'
               }`}
             >
-              {st.label}
+              {st.code === 'ALL' ? t('results.allStates', 'All States') : st.label}
             </button>
           ))}
         </div>
@@ -162,7 +174,7 @@ export const LatestResultsPage: React.FC<LatestResultsPageProps> = ({ onSelectDr
             <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-3.5" />
             <input
               type="text"
-              placeholder="Search scheme name, draw number, or winning ticket..."
+              placeholder={t('results.searchPlaceholder', 'Search scheme name, draw number, or winning ticket...')}
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               className="w-full bg-white border-2 border-slate-300 rounded-lg pl-10 pr-24 py-2.5 text-xs sm:text-sm text-slate-900 font-semibold placeholder:text-slate-400 focus:outline-none focus:border-blue-600"
@@ -171,26 +183,26 @@ export const LatestResultsPage: React.FC<LatestResultsPageProps> = ({ onSelectDr
               type="submit"
               className="absolute right-1.5 top-1.5 bg-blue-600 hover:bg-blue-700 text-white text-xs px-3 py-1.5 rounded-md font-bold uppercase transition-colors"
             >
-              Search
+              {t('common.search', 'Search')}
             </button>
           </form>
 
           <div className="flex items-center gap-3 self-end sm:self-auto">
             <span className="text-xs text-slate-600 font-bold font-mono-code">
-              Showing: <strong className="text-blue-900">{results.length}</strong> draws
+              {t('results.showingDraws', `Showing: ${results.length} draws`, { count: results.length })}
             </span>
             <div className="flex items-center bg-white border border-slate-300 rounded-lg p-0.5">
               <button
                 onClick={() => setViewMode('grid')}
                 className={`p-1.5 rounded ${viewMode === 'grid' ? 'bg-blue-600 text-white font-bold' : 'text-slate-600 hover:text-blue-700'}`}
-                title="Grid View"
+                title={t('results.gridView', 'Grid View')}
               >
                 <LayoutGrid className="w-4 h-4" />
               </button>
               <button
                 onClick={() => setViewMode('table')}
                 className={`p-1.5 rounded ${viewMode === 'table' ? 'bg-blue-600 text-white font-bold' : 'text-slate-600 hover:text-blue-700'}`}
-                title="Table View"
+                title={t('results.tableView', 'Table View')}
               >
                 <List className="w-4 h-4" />
               </button>
@@ -198,6 +210,9 @@ export const LatestResultsPage: React.FC<LatestResultsPageProps> = ({ onSelectDr
           </div>
         </div>
       </div>
+
+      {/* Independent Result Notice */}
+      <IndependentResultNotice sourceDetail="Official state lottery directorates & gazettes" />
 
       {/* Main Results Content */}
       {loading ? (
@@ -232,12 +247,12 @@ export const LatestResultsPage: React.FC<LatestResultsPageProps> = ({ onSelectDr
           <table className="w-full text-left text-xs sm:text-sm text-slate-700">
             <thead className="bg-blue-50 text-blue-950 uppercase font-black text-xs border-b border-slate-200">
               <tr>
-                <th className="px-4 py-3">State &amp; Scheme</th>
-                <th className="px-4 py-3">Draw Details</th>
-                <th className="px-4 py-3">1st Prize Number</th>
-                <th className="px-4 py-3">1st Prize Amount</th>
-                <th className="px-4 py-3">Ticket Price</th>
-                <th className="px-4 py-3 text-right">Actions</th>
+                <th className="px-4 py-3">{t('results.tableStateScheme', 'State & Scheme')}</th>
+                <th className="px-4 py-3">{t('results.tableDrawDetails', 'Draw Details')}</th>
+                <th className="px-4 py-3">{t('results.tableFirstPrizeNumber', '1st Prize Number')}</th>
+                <th className="px-4 py-3">{t('results.tableFirstPrizeAmount', '1st Prize Amount')}</th>
+                <th className="px-4 py-3">{t('results.tableTicketPrice', 'Ticket Price')}</th>
+                <th className="px-4 py-3 text-right">{t('results.tableActions', 'Actions')}</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-slate-200">
@@ -250,7 +265,7 @@ export const LatestResultsPage: React.FC<LatestResultsPageProps> = ({ onSelectDr
                     {r.lotteryName}
                   </td>
                   <td className="px-4 py-3 font-mono-code text-slate-700 font-semibold">
-                    <div>Draw #{r.drawNumber}</div>
+                    <div>{t('results.drawNumber', `Draw #${r.drawNumber}`, { number: r.drawNumber })}</div>
                     <div className="text-xs text-slate-500">{r.drawDate} ({r.drawTime})</div>
                   </td>
                   <td className="px-4 py-3 font-mono-code font-black text-blue-900 text-base">
@@ -265,9 +280,9 @@ export const LatestResultsPage: React.FC<LatestResultsPageProps> = ({ onSelectDr
                   <td className="px-4 py-3 text-right">
                     <button
                       onClick={() => onSelectDraw(r.id)}
-                      className="px-3.5 py-1.5 bg-blue-600 hover:bg-blue-700 text-white font-extrabold rounded text-xs uppercase transition-colors shadow-2xs"
+                      className="px-3.5 py-1.5 bg-blue-600 hover:bg-blue-700 text-white font-extrabold rounded text-xs uppercase transition-colors shadow-2xs cursor-pointer"
                     >
-                      View Result
+                      {t('results.viewResult', 'View Result')}
                     </button>
                   </td>
                 </tr>

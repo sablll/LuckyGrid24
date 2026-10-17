@@ -1,5 +1,7 @@
 import React from 'react';
 import { SEOHead } from '../components/common/SEOHead';
+import { Breadcrumbs } from '../components/common/Breadcrumbs';
+import { useTranslation } from '../i18n/LanguageContext';
 import {
   ShieldCheck,
   Building2,
@@ -12,24 +14,34 @@ import {
 } from 'lucide-react';
 
 export const AboutPage: React.FC = () => {
+  const { t } = useTranslation();
+
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-8">
       <SEOHead
-        title="About Us & Independent Portal Notice | My India Lottery"
+        title="About Us & Official Source Verification | My India Lottery"
         description="Learn about My India Lottery, an independent informational website providing lottery results, draw archives, and gazette references."
+        url="https://myindialottery.online/about"
+      />
+
+      <Breadcrumbs
+        items={[
+          { name: t('nav.home', 'Home'), url: '/' },
+          { name: t('legal.aboutTitle', 'About My India Lottery') }
+        ]}
       />
 
       {/* Header */}
       <div className="text-center space-y-3 pb-8 border-b-2 border-blue-600">
         <div className="inline-flex items-center gap-2 bg-blue-50 border border-blue-200 px-4 py-1.5 rounded-full text-xs text-blue-900 font-bold">
           <ShieldCheck className="w-4 h-4 text-blue-600" />
-          Independent Information &amp; Archival Portal
+          {t('hero.badge', 'Independent Information & Archival Portal')}
         </div>
         <h1 className="text-3xl sm:text-4xl font-black text-blue-900 tracking-tight uppercase">
-          About My India Lottery
+          {t('legal.aboutTitle', 'About My India Lottery')}
         </h1>
         <p className="text-sm sm:text-base text-slate-600 max-w-2xl mx-auto leading-relaxed font-semibold">
-          An independent informational website providing lottery results, draw schedules, winning numbers, and historical archives cross-checked against publicly available official sources.
+          {t('legal.aboutSub', 'An independent informational website providing lottery results, draw schedules, winning numbers, and historical archives cross-checked against publicly available official sources.')}
         </p>
       </div>
 

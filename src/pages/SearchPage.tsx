@@ -4,6 +4,9 @@ import { TicketCheckResult, LotteryResult } from '../types/lottery';
 import { LotteryCard } from '../components/lottery/LotteryCard';
 import { LoadingState } from '../components/common/LoadingState';
 import { SEOHead } from '../components/common/SEOHead';
+import { IndependentResultNotice } from '../components/common/IndependentResultNotice';
+import { Breadcrumbs } from '../components/common/Breadcrumbs';
+import { useTranslation } from '../i18n/LanguageContext';
 import {
   Search,
   Trophy,
@@ -21,6 +24,7 @@ interface SearchPageProps {
 }
 
 export const SearchPage: React.FC<SearchPageProps> = ({ initialQuery = '', onSelectDraw }) => {
+  const { t } = useTranslation();
   const [activeTab, setActiveTab] = useState<'ticket' | 'keyword'>('ticket');
 
   // Ticket Checker State
@@ -90,11 +94,30 @@ export const SearchPage: React.FC<SearchPageProps> = ({ initialQuery = '', onSel
     executeKeywordSearch(keywordInput);
   };
 
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    'name': 'My India Lottery Ticket Checker',
+    'applicationCategory': 'UtilitiesApplication',
+    'operatingSystem': 'All',
+    'url': 'https://myindialottery.online/search',
+    'description': 'How to check lottery results online: Enter your ticket number to instantly verify against official winning tiers for Kerala, Nagaland Dear, Sikkim, and Punjab draws.'
+  };
+
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-6">
       <SEOHead
-        title="Lottery Ticket Checker & Search Engine | My India Lottery"
-        description="Verify your lottery ticket number against 1st to 8th prize tiers and search historical draw gazettes across Kerala, Nagaland, Sikkim, and Punjab."
+        title="Check Lottery Ticket Number Online | Verify Indian State Lottery Results"
+        description="How to check lottery results online: Enter your ticket number to instantly verify against official winning tiers for Kerala, Nagaland Dear, Sikkim, and Punjab draws."
+        jsonLd={jsonLd}
+        url="https://myindialottery.online/search"
+      />
+
+      <Breadcrumbs
+        items={[
+          { name: t('nav.home', 'Home'), url: '/' },
+          { name: t('nav.verifyTicket', 'Check & Verify Lottery Ticket Number') }
+        ]}
       />
 
       {/* Page Header */}
@@ -102,13 +125,15 @@ export const SearchPage: React.FC<SearchPageProps> = ({ initialQuery = '', onSel
         <div className="flex items-center gap-2">
           <Ticket className="w-6 h-6 text-blue-600" />
           <h1 className="text-2xl sm:text-4xl font-black text-blue-900 tracking-tight uppercase">
-            Lottery Verification &amp; Search Engine
+            {t('checker.modalTitle', 'Check & Verify Lottery Ticket Number Online')}
           </h1>
         </div>
         <p className="text-xs sm:text-sm text-slate-600 font-semibold mt-1">
-          Instant multi-tier ticket number verification &amp; keyword search across authorized state draw results.
+          {t('checker.modalSubtitle', 'Instant multi-tier ticket number verification & keyword search across authorized state draw results.')}
         </p>
       </div>
+
+      <IndependentResultNotice sourceDetail="Official State Lottery Directorates & Gazettes" />
 
       {/* Tabs Switcher */}
       <div className="flex items-center gap-3 border-b border-slate-200 pb-3">
@@ -121,7 +146,7 @@ export const SearchPage: React.FC<SearchPageProps> = ({ initialQuery = '', onSel
           }`}
         >
           <Ticket className="w-4 h-4" />
-          <span>Verify Ticket Number</span>
+          <span>{t('nav.verifyTicket', 'Verify Ticket Number')}</span>
         </button>
 
         <button
@@ -133,7 +158,7 @@ export const SearchPage: React.FC<SearchPageProps> = ({ initialQuery = '', onSel
           }`}
         >
           <Search className="w-4 h-4" />
-          <span>Search Draws / Dates</span>
+          <span>{t('common.search', 'Search Draws / Dates')}</span>
         </button>
       </div>
 
@@ -143,21 +168,21 @@ export const SearchPage: React.FC<SearchPageProps> = ({ initialQuery = '', onSel
           <form onSubmit={handleTicketCheck} className="bg-white border-2 border-slate-200 rounded-lg p-6 sm:p-8 space-y-4 shadow-xs">
             <div className="max-w-2xl space-y-1">
               <h2 className="text-base sm:text-xl font-black text-blue-900">
-                Enter Ticket Number for Multi-Tier Verification
+                {t('checker.enterTicketHeading', 'Enter Ticket Number for Multi-Tier Verification')}
               </h2>
               <p className="text-xs sm:text-sm text-slate-600 font-medium leading-relaxed">
-                Checks your ticket against 1st prize, consolation, 2nd, 3rd, 4th, 5th, 6th, and 7th prize winning numbers.
+                {t('checker.multiTierDesc', 'Checks your ticket against 1st prize, consolation, 2nd, 3rd, 4th, 5th, 6th, and 7th prize winning numbers.')}
               </p>
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
               <div className="sm:col-span-2">
                 <label className="text-xs font-bold text-slate-700 mb-1 block">
-                  Ticket Number (e.g. 892341 or AB 123456)
+                  {t('checker.ticketNumberLabel', 'Ticket Number (e.g. 892341 or AB 123456)')}
                 </label>
                 <input
                   type="text"
-                  placeholder="Enter 4, 5, or 6 digit ticket number..."
+                  placeholder={t('checker.ticketPlaceholder', 'Enter 4, 5, or 6 digit ticket number...')}
                   value={ticketInput}
                   onChange={(e) => setTicketInput(e.target.value)}
                   className="w-full bg-white border-2 border-slate-300 rounded-lg px-4 py-3 text-base font-mono-code font-black text-blue-900 placeholder:text-slate-400 focus:outline-none focus:border-blue-600 uppercase transition-all"
@@ -166,14 +191,14 @@ export const SearchPage: React.FC<SearchPageProps> = ({ initialQuery = '', onSel
 
               <div>
                 <label className="text-xs font-bold text-slate-700 mb-1 block">
-                  State Filter (Optional)
+                  {t('checker.stateFilterLabel', 'State Filter (Optional)')}
                 </label>
                 <select
                   value={ticketState}
                   onChange={(e) => setTicketState(e.target.value)}
                   className="w-full bg-white border-2 border-slate-300 rounded-lg px-3 py-3 text-xs sm:text-sm font-semibold text-slate-900 focus:outline-none focus:border-blue-600"
                 >
-                  <option value="">All States</option>
+                  <option value="">{t('results.allStates', 'All States')}</option>
                   <option value="KL">Kerala</option>
                   <option value="NL">Nagaland (Dear)</option>
                   <option value="SK">Sikkim</option>
@@ -193,12 +218,12 @@ export const SearchPage: React.FC<SearchPageProps> = ({ initialQuery = '', onSel
               {ticketChecking ? (
                 <>
                   <RefreshCw className="w-4 h-4 animate-spin" />
-                  Verifying Across Prize Tiers...
+                  {t('checker.verifyingTiers', 'Verifying Across Prize Tiers...')}
                 </>
               ) : (
                 <>
                   <Search className="w-4 h-4" />
-                  Verify Ticket Now
+                  {t('checker.verifyNow', 'Verify Ticket Now')}
                 </>
               )}
             </button>
@@ -217,10 +242,10 @@ export const SearchPage: React.FC<SearchPageProps> = ({ initialQuery = '', onSel
             <div className="space-y-4 pt-2">
               <div className="flex items-center justify-between pb-2 border-b border-slate-200 text-xs font-bold">
                 <span className="text-slate-700">
-                  Verification Summary for: <strong className="font-mono-code text-blue-900 text-sm">{checkResult.ticketNumber}</strong>
+                  {t('checker.summaryFor', 'Verification Summary for:')} <strong className="font-mono-code text-blue-900 text-sm">{checkResult.ticketNumber}</strong>
                 </span>
                 <span className="text-slate-600 font-mono-code">
-                  Matches Found: <strong className="text-blue-900">{checkResult.matchedDraws.length}</strong>
+                  {t('checker.matchesFound', 'Matches Found:')} <strong className="text-blue-900">{checkResult.matchedDraws.length}</strong>
                 </span>
               </div>
 
@@ -229,9 +254,13 @@ export const SearchPage: React.FC<SearchPageProps> = ({ initialQuery = '', onSel
                   <div className="w-12 h-12 rounded-full bg-blue-50 border border-blue-200 flex items-center justify-center mx-auto text-blue-600">
                     <Ticket className="w-6 h-6" />
                   </div>
-                  <h3 className="text-lg font-black text-slate-900">No Winning Match Found</h3>
+                  <h3 className="text-lg font-black text-slate-900">{t('checker.noWinningMatch', 'No Winning Match Found')}</h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-medium">
-                    The ticket number <span className="font-mono-code text-blue-900 font-black">{checkResult.ticketNumber}</span> did not match any winning tiers in the indexed draws. Please also inspect your official state government gazette paper.
+                    {t(
+                      'checker.noMatchDesc',
+                      `The ticket number ${checkResult.ticketNumber} did not match any winning tiers in our reference draws. Please cross-check directly with the official state lottery gazette.`,
+                      { ticket: checkResult.ticketNumber }
+                    )}
                   </p>
                 </div>
               ) : (
@@ -253,7 +282,7 @@ export const SearchPage: React.FC<SearchPageProps> = ({ initialQuery = '', onSel
                           onClick={() => onSelectDraw(match.lotteryResult.id)}
                           className="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white font-extrabold rounded-lg text-xs transition-colors shadow-2xs uppercase cursor-pointer"
                         >
-                          View Result
+                          {t('results.viewResult', 'View Result')}
                         </button>
                       </div>
 
@@ -290,10 +319,10 @@ export const SearchPage: React.FC<SearchPageProps> = ({ initialQuery = '', onSel
           <form onSubmit={handleKeywordSubmit} className="bg-white border-2 border-slate-200 rounded-lg p-6 sm:p-8 space-y-4 shadow-xs">
             <div className="max-w-2xl space-y-1">
               <h2 className="text-base sm:text-xl font-black text-blue-900">
-                Search Draws by Scheme Name, Date, or Number
+                {t('search.tabKeyword', 'Search Draws by Scheme Name, Date, or Number')}
               </h2>
               <p className="text-xs sm:text-sm text-slate-600 font-medium">
-                Search all state lotteries for specific draw codes (e.g. FF-128), scheme names (e.g. Fifty Fifty), or dates.
+                {t('search.keywordHelp', 'Search all state lotteries for specific draw codes (e.g. FF-128), scheme names (e.g. Fifty Fifty), or dates.')}
               </p>
             </div>
 
@@ -301,7 +330,7 @@ export const SearchPage: React.FC<SearchPageProps> = ({ initialQuery = '', onSel
               <div className="sm:col-span-2">
                 <input
                   type="text"
-                  placeholder="e.g. Fifty Fifty, Dear Morning, 2026-08-30, FF-128"
+                  placeholder={t('search.placeholderDetailed', 'e.g. Fifty Fifty, Dear Morning, 2026-08-30, FF-128')}
                   value={keywordInput}
                   onChange={(e) => setKeywordInput(e.target.value)}
                   className="w-full bg-white border-2 border-slate-300 rounded-lg px-4 py-3 text-sm text-slate-900 font-semibold placeholder:text-slate-400 focus:outline-none focus:border-blue-600 transition-all"
@@ -314,7 +343,7 @@ export const SearchPage: React.FC<SearchPageProps> = ({ initialQuery = '', onSel
                   onChange={(e) => setKeywordState(e.target.value)}
                   className="w-full bg-white border-2 border-slate-300 rounded-lg px-3 py-3 text-xs sm:text-sm font-semibold text-slate-900 focus:outline-none focus:border-blue-600"
                 >
-                  <option value="">All States</option>
+                  <option value="">{t('results.allStates', 'All States')}</option>
                   <option value="KL">Kerala</option>
                   <option value="NL">Nagaland (Dear)</option>
                   <option value="SK">Sikkim</option>
@@ -329,21 +358,21 @@ export const SearchPage: React.FC<SearchPageProps> = ({ initialQuery = '', onSel
               disabled={keywordLoading}
               className="px-8 py-3 bg-blue-600 hover:bg-blue-700 text-white text-xs sm:text-sm font-black uppercase tracking-wider rounded-lg transition-colors shadow-xs cursor-pointer"
             >
-              Search Draws
+              {t('common.search', 'Search Draws')}
             </button>
           </form>
 
           {/* Search Output */}
           {keywordLoading ? (
-            <LoadingState message="Searching archive..." />
+            <LoadingState message={t('search.searchingArchive', 'Searching archive...')} />
           ) : hasSearched && searchResults.length === 0 ? (
             <div className="p-8 bg-white border-2 border-slate-200 rounded-lg text-center text-slate-600 text-sm font-semibold shadow-xs">
-              No draws found matching "{keywordInput}". Try checking your spelling or selecting All States.
+              {t('search.noDrawsFound', `No draws found matching "${keywordInput}". Try checking your spelling or selecting All States.`, { query: keywordInput })}
             </div>
           ) : searchResults.length > 0 ? (
             <div className="space-y-4">
               <div className="text-xs text-slate-600 font-bold font-mono-code">
-                Found <strong className="text-blue-900">{searchResults.length}</strong> matching draw(s):
+                {t('search.foundDraws', `Found ${searchResults.length} matching draw(s):`, { count: searchResults.length })}
               </div>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {searchResults.map(res => (

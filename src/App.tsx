@@ -16,15 +16,21 @@ import { AdminIngestionPage } from './pages/AdminIngestionPage';
 import { AboutPage } from './pages/AboutPage';
 import { DisclaimerPage } from './pages/DisclaimerPage';
 import { ContactPage } from './pages/ContactPage';
+import { PrivacyPolicyPage } from './pages/PrivacyPolicyPage';
+import { TermsPage } from './pages/TermsPage';
+import { EditorialPolicyPage } from './pages/EditorialPolicyPage';
 
 // Dedicated SEO Landing Pages
 import { LotterySambadTodayPage } from './pages/LotterySambadTodayPage';
 import { DearLotteryResultTodayPage } from './pages/DearLotteryResultTodayPage';
 import { LotteryResultTodayPage } from './pages/LotteryResultTodayPage';
 import { LotterySambadOldResultPage } from './pages/LotterySambadOldResultPage';
+import { LotteryTimingsGuidePage } from './pages/LotteryTimingsGuidePage';
+import { CookieConsent } from './components/common/CookieConsent';
 import { getStateCanonicalPath } from './utils/seoHelpers';
+import { LanguageProvider } from './i18n/LanguageContext';
 
-export default function App() {
+function AppContent() {
   const [currentPath, setCurrentPath] = useState<string>(() => {
     return window.location.pathname || '/';
   });
@@ -35,6 +41,7 @@ export default function App() {
 
   const [checkerOpen, setCheckerOpen] = useState(false);
   const [checkerInitialDrawId, setCheckerInitialDrawId] = useState<string | undefined>(undefined);
+  const [showCookieModal, setShowCookieModal] = useState(false);
 
   // Sync browser back/forward buttons
   useEffect(() => {
@@ -165,6 +172,14 @@ export default function App() {
           />
         );
 
+      case '/lottery-timings-guide':
+        return (
+          <LotteryTimingsGuidePage
+            onNavigate={navigateTo}
+            onOpenChecker={() => handleOpenCheckerForDraw()}
+          />
+        );
+
       case '/results':
       case '/latest':
         return (
@@ -207,6 +222,18 @@ export default function App() {
       case '/about':
         return <AboutPage />;
 
+      case '/editorial-policy':
+      case '/verification-policy':
+        return <EditorialPolicyPage />;
+
+      case '/privacy':
+      case '/privacy-policy':
+        return <PrivacyPolicyPage onOpenCookieSettings={() => setShowCookieModal(true)} />;
+
+      case '/terms':
+      case '/terms-and-conditions':
+        return <TermsPage />;
+
       case '/disclaimer':
         return <DisclaimerPage />;
 
@@ -240,7 +267,10 @@ export default function App() {
       </main>
 
       {/* Global Footer */}
-      <Footer onNavigate={navigateTo} />
+      <Footer
+        onNavigate={navigateTo}
+        onOpenCookieSettings={() => setShowCookieModal(true)}
+      />
 
       {/* Interactive Ticket Checker Modal */}
       <TicketCheckerModal
@@ -249,6 +279,21 @@ export default function App() {
         initialDrawId={checkerInitialDrawId}
         onNavigateToDraw={(id) => navigateTo(`/results/${id}`)}
       />
+
+      {/* Cookie Consent Banner & Preferences Modal */}
+      <CookieConsent
+        isOpenModalExternally={showCookieModal}
+        onCloseExternalModal={() => setShowCookieModal(false)}
+        onNavigate={navigateTo}
+      />
     </div>
+  );
+}
+
+export default function App() {
+  return (
+    <LanguageProvider>
+      <AppContent />
+    </LanguageProvider>
   );
 }
