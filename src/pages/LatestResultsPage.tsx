@@ -84,11 +84,11 @@ export const LatestResultsPage: React.FC<LatestResultsPageProps> = ({ onSelectDr
     '@type': 'CollectionPage',
     'name': 'Latest Lottery Results - Indian State Lotteries',
     'description': 'Real-time feed of today and recent draw results published by state lottery directorates across India.',
-    'url': 'https://myindialottery.online/latest',
+    'url': 'https://www.myindialottery.online/latest',
     'publisher': {
       '@type': 'Organization',
       'name': 'My India Lottery',
-      'url': 'https://myindialottery.online'
+      'url': 'https://www.myindialottery.online'
     }
   };
 
@@ -98,7 +98,7 @@ export const LatestResultsPage: React.FC<LatestResultsPageProps> = ({ onSelectDr
         title="Latest Indian Lottery Results | Today Draw Winning Numbers - My India Lottery"
         description="Live feed of today's and latest Indian lottery results. Check winning tickets for Nagaland 1 PM, Kerala 3 PM, Dear 6 PM & 8 PM, Sikkim, and Punjab draws."
         jsonLd={latestJsonLd}
-        url="https://myindialottery.online/latest"
+        url="https://www.myindialottery.online/latest"
       />
 
       <Breadcrumbs
