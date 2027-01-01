@@ -26,7 +26,7 @@ export const PrivacyPolicyPage: React.FC<PrivacyPolicyPageProps> = ({ onOpenCook
       <SEOHead
         title="Privacy Policy | My India Lottery Data & Cookie Information"
         description="Read the official Privacy Policy for My India Lottery. Understand how we handle server logs, cookies, analytics, and third-party advertising transparency."
-        url="https://myindialottery.online/privacy"
+        url="https://www.myindialottery.online/privacy"
       />
 
       <Breadcrumbs
@@ -56,7 +56,7 @@ export const PrivacyPolicyPage: React.FC<PrivacyPolicyPageProps> = ({ onOpenCook
           Summary of Our Privacy Practices
         </div>
         <p>
-          My India Lottery (<strong>https://myindialottery.online</strong>) is an independent informational and archival website. We do not require visitors to register an account, purchase subscriptions, or provide financial details. We collect minimal technical information (such as server access logs and basic aggregated analytics) to deliver fast, secure, and reliable lottery result lookups.
+          My India Lottery (<strong>https://www.myindialottery.online</strong>) is an independent informational and archival website. We do not require visitors to register an account, purchase subscriptions, or provide financial details. We collect minimal technical information (such as server access logs and basic aggregated analytics) to deliver fast, secure, and reliable lottery result lookups.
         </p>
       </div>
 
