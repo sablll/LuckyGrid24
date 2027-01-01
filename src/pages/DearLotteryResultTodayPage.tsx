@@ -84,9 +84,9 @@ export const DearLotteryResultTodayPage: React.FC<DearLotteryResultTodayPageProp
     'publisher': {
       '@type': 'Organization',
       'name': 'My India Lottery',
-      'url': 'https://myindialottery.online'
+      'url': 'https://www.myindialottery.online'
     },
-    'mainEntityOfPage': 'https://myindialottery.online/dear-lottery-result-today'
+    'mainEntityOfPage': 'https://www.myindialottery.online/dear-lottery-result-today'
   };
 
   return (
@@ -95,7 +95,7 @@ export const DearLotteryResultTodayPage: React.FC<DearLotteryResultTodayPageProp
         title={`Dear Lottery Result Today (${formattedToday}) | Nagaland & Sikkim ₹1 Crore Winners`}
         description={`Dear lottery result today live updates for 1:00 PM, 6:00 PM & 8:00 PM draws (${formattedToday}). Check 1st prize ₹1 Crore ticket, complete prize tiers and download official gazette.`}
         jsonLd={jsonLd}
-        url="https://myindialottery.online/dear-lottery-result-today"
+        url="https://www.myindialottery.online/dear-lottery-result-today"
       />
 
       <Breadcrumbs
