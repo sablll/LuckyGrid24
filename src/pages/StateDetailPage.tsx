@@ -97,7 +97,7 @@ export const StateDetailPage: React.FC<StateDetailPageProps> = ({
     'publisher': {
       '@type': 'Organization',
       'name': 'My India Lottery',
-      'url': 'https://myindialottery.online'
+      'url': 'https://www.myindialottery.online'
     }
   };
 
