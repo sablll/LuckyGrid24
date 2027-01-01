@@ -82,13 +82,13 @@ export const LotteryResultTodayPage: React.FC<LotteryResultTodayPageProps> = ({
     '@type': 'CollectionPage',
     'name': `Lottery Result Today (${formattedToday}) - Indian State Lotteries`,
     'description': `Lottery result today for Kerala, Nagaland, Sikkim, Punjab, Goa, Mizoram, Maharashtra & West Bengal. Winning numbers and state gazette references.`,
-    'url': 'https://myindialottery.online/lottery-result-today',
+    'url': 'https://www.myindialottery.online/lottery-result-today',
     'datePublished': `${todayStr}T07:00:00+05:30`,
     'dateModified': new Date().toISOString(),
     'publisher': {
       '@type': 'Organization',
       'name': 'My India Lottery',
-      'url': 'https://myindialottery.online'
+      'url': 'https://www.myindialottery.online'
     }
   };
 
@@ -98,7 +98,7 @@ export const LotteryResultTodayPage: React.FC<LotteryResultTodayPageProps> = ({
         title={`Lottery Result Today (${formattedToday}) | Indian State Lotteries & Gazette Archives`}
         description={`Check all Indian lottery results today (${formattedToday}). Live winning numbers for Kerala 3 PM, Nagaland Sambad 1 PM, 6 PM, 8 PM, Sikkim, Goa, Punjab & official state gazettes.`}
         jsonLd={jsonLd}
-        url="https://myindialottery.online/lottery-result-today"
+        url="https://www.myindialottery.online/lottery-result-today"
       />
 
       <Breadcrumbs
