@@ -100,7 +100,7 @@ export const SearchPage: React.FC<SearchPageProps> = ({ initialQuery = '', onSel
     'name': 'My India Lottery Ticket Checker',
     'applicationCategory': 'UtilitiesApplication',
     'operatingSystem': 'All',
-    'url': 'https://myindialottery.online/search',
+    'url': 'https://www.myindialottery.online/search',
     'description': 'How to check lottery results online: Enter your ticket number to instantly verify against official winning tiers for Kerala, Nagaland Dear, Sikkim, and Punjab draws.'
   };
 
@@ -110,7 +110,7 @@ export const SearchPage: React.FC<SearchPageProps> = ({ initialQuery = '', onSel
         title="Check Lottery Ticket Number Online | Verify Indian State Lottery Results"
         description="How to check lottery results online: Enter your ticket number to instantly verify against official winning tiers for Kerala, Nagaland Dear, Sikkim, and Punjab draws."
         jsonLd={jsonLd}
-        url="https://myindialottery.online/search"
+        url="https://www.myindialottery.online/search"
       />
 
       <Breadcrumbs
