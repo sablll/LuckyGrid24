@@ -20,7 +20,7 @@ export const TermsPage: React.FC = () => {
       <SEOHead
         title="Terms and Conditions | My India Lottery Terms of Service"
         description="Review the Terms and Conditions for using My India Lottery. Understand terms regarding informational use, third-party government data, and liability."
-        url="https://myindialottery.online/terms"
+        url="https://www.myindialottery.online/terms"
       />
 
       <Breadcrumbs
@@ -50,7 +50,7 @@ export const TermsPage: React.FC = () => {
           Core Principle: Independent Information Only
         </div>
         <p className="font-bold text-slate-900 text-xs sm:text-sm leading-relaxed">
-          My India Lottery (https://myindialottery.online) is an independent informational and archival website. We do not organize, operate, promote, sell tickets for, or process prize claims for any lottery. All lottery information is compiled from publicly published state government gazettes and official announcements for public research and convenience.
+          My India Lottery (https://www.myindialottery.online) is an independent informational and archival website. We do not organize, operate, promote, sell tickets for, or process prize claims for any lottery. All lottery information is compiled from publicly published state government gazettes and official announcements for public research and convenience.
         </p>
       </div>
 
