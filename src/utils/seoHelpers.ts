@@ -198,9 +198,9 @@ export function resolveStateCode(input: string): string | undefined {
 export function getStateCanonicalUrl(code: string): string {
   const cfg = STATE_SEO_MAP[code.toUpperCase()];
   if (cfg) {
-    return `https://myindialottery.online/states/${cfg.slug}`;
+    return `https://www.myindialottery.online/states/${cfg.slug}`;
   }
-  return `https://myindialottery.online/states/${code.toLowerCase()}`;
+  return `https://www.myindialottery.online/states/${code.toLowerCase()}`;
 }
 
 export function getStateCanonicalPath(code: string): string {
@@ -222,7 +222,7 @@ export function buildBreadcrumbSchema(items: { name: string; url: string }[]): o
       '@type': 'ListItem',
       position: index + 1,
       name: item.name,
-      item: item.url.startsWith('http') ? item.url : `https://myindialottery.online${item.url}`
+      item: item.url.startsWith('http') ? item.url : `https://www.myindialottery.online${item.url}`
     }))
   };
 }
