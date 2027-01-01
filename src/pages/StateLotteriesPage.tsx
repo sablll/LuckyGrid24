@@ -38,11 +38,11 @@ export const StateLotteriesPage: React.FC<StateLotteriesPageProps> = ({ onSelect
     '@type': 'CollectionPage',
     'name': 'Indian State Lottery Directorates & Legal Directory',
     'description': 'Comprehensive directory of authorized state government lotteries in India under the Lotteries (Regulation) Act, 1998.',
-    'url': 'https://myindialottery.online/states',
+    'url': 'https://www.myindialottery.online/states',
     'publisher': {
       '@type': 'Organization',
       'name': 'My India Lottery',
-      'url': 'https://myindialottery.online'
+      'url': 'https://www.myindialottery.online'
     }
   };
 
@@ -52,7 +52,7 @@ export const StateLotteriesPage: React.FC<StateLotteriesPageProps> = ({ onSelect
         title="State-Wise Lottery Results India | Legal State Directory & Directorate Portals"
         description="Comprehensive guide to state-wise lottery results in India, legal frameworks under The Lotteries (Regulation) Act, 1998, daily draw times, and official directorates."
         jsonLd={stateLotteriesJsonLd}
-        url="https://myindialottery.online/states"
+        url="https://www.myindialottery.online/states"
       />
 
       <Breadcrumbs
