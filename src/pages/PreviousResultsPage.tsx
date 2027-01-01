@@ -87,11 +87,11 @@ export const PreviousResultsPage: React.FC<PreviousResultsPageProps> = ({
     '@type': 'CollectionPage',
     'name': 'Previous Lottery Results India | State-Wise Draw Archives',
     'description': 'Search previous lottery results across India by state, scheme name, or date. Historical archives for Kerala 3 PM, Nagaland Dear, Sikkim, and Punjab draws.',
-    'url': 'https://myindialottery.online/previous',
+    'url': 'https://www.myindialottery.online/previous',
     'publisher': {
       '@type': 'Organization',
       'name': 'My India Lottery',
-      'url': 'https://myindialottery.online'
+      'url': 'https://www.myindialottery.online'
     }
   };
 
@@ -101,7 +101,7 @@ export const PreviousResultsPage: React.FC<PreviousResultsPageProps> = ({
         title="Previous Lottery Results India | Search State-Wise Draw Archives by Date"
         description="Search previous lottery results across India by state, scheme name, or date. Historical archives for Kerala 3 PM, Nagaland Dear, Sikkim, and Punjab draws."
         jsonLd={jsonLd}
-        url="https://myindialottery.online/previous"
+        url="https://www.myindialottery.online/previous"
       />
 
       <Breadcrumbs
