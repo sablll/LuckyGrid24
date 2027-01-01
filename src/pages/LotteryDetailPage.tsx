@@ -73,9 +73,9 @@ export const LotteryDetailPage: React.FC<LotteryDetailPageProps> = ({
       'publisher': {
         '@type': 'Organization',
         'name': 'My India Lottery',
-        'url': 'https://myindialottery.online'
+        'url': 'https://www.myindialottery.online'
       },
-      'mainEntityOfPage': `https://myindialottery.online/results/${result.id}`
+      'mainEntityOfPage': `https://www.myindialottery.online/results/${result.id}`
     },
     buildBreadcrumbSchema([
       { name: 'Home', url: '/' },
@@ -104,7 +104,7 @@ export const LotteryDetailPage: React.FC<LotteryDetailPageProps> = ({
         title={`${result.lotteryName} Result Today (${result.drawDate}) | Draw #${result.drawNumber} Winning Numbers`}
         description={`Winning numbers for ${result.lotteryName} on ${result.drawDate} at ${result.drawTime}. 1st prize ${result.firstPrize.amountFormatted} (${result.firstPrize.winningTicket}), 2nd, 3rd, and state gazette reference.`}
         jsonLd={jsonLdData}
-        url={`https://myindialottery.online/results/${result.id}`}
+        url={`https://www.myindialottery.online/results/${result.id}`}
       />
 
       <Breadcrumbs
