@@ -34,7 +34,7 @@ export const StatisticsPage: React.FC = () => {
       <SEOHead
         title="Indian Lottery Draw Statistics & Frequency Analytics | My India Lottery"
         description="Comprehensive draw frequency breakdown, state prize pool distribution, and timing analysis for legal Indian state lotteries."
-        url="https://myindialottery.online/statistics"
+        url="https://www.myindialottery.online/statistics"
       />
 
       <Breadcrumbs
