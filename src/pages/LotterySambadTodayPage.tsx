@@ -117,9 +117,9 @@ export const LotterySambadTodayPage: React.FC<LotterySambadTodayPageProps> = ({
     'publisher': {
       '@type': 'Organization',
       'name': 'My India Lottery',
-      'url': 'https://myindialottery.online'
+      'url': 'https://www.myindialottery.online'
     },
-    'mainEntityOfPage': 'https://myindialottery.online/lottery-sambad-today'
+    'mainEntityOfPage': 'https://www.myindialottery.online/lottery-sambad-today'
   };
 
   return (
@@ -128,7 +128,7 @@ export const LotterySambadTodayPage: React.FC<LotterySambadTodayPageProps> = ({
         title={`Lottery Sambad Result Today (${formattedToday}) | 1 PM, 6 PM, 8 PM Live Winning Numbers`}
         description={`Check Lottery Sambad today result for 1:00 PM, 6:00 PM, and 8:00 PM draws (${formattedToday}). Verified 1st prize ₹1 Crore winning numbers and official PDF gazette download.`}
         jsonLd={jsonLd}
-        url="https://myindialottery.online/lottery-sambad-today"
+        url="https://www.myindialottery.online/lottery-sambad-today"
       />
 
       <Breadcrumbs items={breadcrumbs} onNavigate={onNavigate} />
