@@ -445,7 +445,7 @@ async function startServer() {
   app.get(['/sitemap.xml', '/api/sitemap.xml'], (req, res) => {
     const { results } = store.getAllResults({ limit: 500 });
     const states = store.getAllStates();
-    const domain = 'https://myindialottery.online';
+    const domain = 'https://www.myindialottery.online';
     const today = new Date().toISOString().split('T')[0];
 
     const staticPages = [
@@ -536,7 +536,7 @@ Allow: /
 Disallow: /admin-ingestion
 Disallow: /api/ingestion/trigger
 
-Sitemap: https://myindialottery.online/sitemap.xml
+Sitemap: https://www.myindialottery.online/sitemap.xml
 `;
     res.header('Content-Type', 'text/plain; charset=utf-8');
     res.header('Cache-Control', 'public, max-age=86400, s-maxage=86400');
