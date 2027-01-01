@@ -18,7 +18,7 @@ export const DisclaimerPage: React.FC = () => {
       <SEOHead
         title="Disclaimer, Legal Terms & Statutory Compliance | My India Lottery"
         description="Statutory legal disclaimer under The Lotteries (Regulation) Act, 1998, 18+ policy, state legality notices, and prize claim procedures."
-        url="https://myindialottery.online/disclaimer"
+        url="https://www.myindialottery.online/disclaimer"
       />
 
       <Breadcrumbs
