@@ -64,11 +64,11 @@ export const LotteryTimingsGuidePage: React.FC<LotteryTimingsGuidePageProps> = (
       '@type': 'Article',
       'headline': 'Indian Lottery Result Timings & How to Check Results Online',
       'description': 'Comprehensive guide to Indian lottery result timings (1 PM, 3 PM, 6 PM, 8 PM), how to check and verify winning tickets online, and official state sources.',
-      'url': 'https://myindialottery.online/lottery-timings-guide',
+      'url': 'https://www.myindialottery.online/lottery-timings-guide',
       'publisher': {
         '@type': 'Organization',
         'name': 'My India Lottery',
-        'url': 'https://myindialottery.online'
+        'url': 'https://www.myindialottery.online'
       }
     },
     {
@@ -91,7 +91,7 @@ export const LotteryTimingsGuidePage: React.FC<LotteryTimingsGuidePageProps> = (
         title="Indian Lottery Result Timings & How to Check Results Online | Draw Schedule & Verification Guide"
         description="Comprehensive guide to Indian lottery result timings (1 PM, 3 PM, 6 PM, 8 PM), how to verify winning tickets online, and official state directorate gazette sources."
         jsonLd={jsonLd}
-        url="https://myindialottery.online/lottery-timings-guide"
+        url="https://www.myindialottery.online/lottery-timings-guide"
       />
 
       <Breadcrumbs items={breadcrumbItems} onNavigate={onNavigate} />
