@@ -21,7 +21,7 @@ export const EditorialPolicyPage: React.FC = () => {
       <SEOHead
         title="Editorial Policy & How We Verify Results | My India Lottery"
         description="Learn how My India Lottery gathers, verifies, cross-checks, and publishes official Indian state lottery results with zero fabrication."
-        url="https://myindialottery.online/editorial-policy"
+        url="https://www.myindialottery.online/editorial-policy"
       />
 
       <Breadcrumbs
