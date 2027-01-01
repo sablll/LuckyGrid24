@@ -72,11 +72,11 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenChecker, o
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     'name': 'My India Lottery',
-    'url': 'https://myindialottery.online',
+    'url': 'https://www.myindialottery.online',
     'description': 'Lottery Result Today | Lottery Sambad | Indian State Lottery Results. Live winning numbers for Kerala, Nagaland, Sikkim, Goa, Punjab, West Bengal & Dear 1 PM, 6 PM, 8 PM draws.',
     'potentialAction': {
       '@type': 'SearchAction',
-      'target': 'https://myindialottery.online/search?q={search_term_string}',
+      'target': 'https://www.myindialottery.online/search?q={search_term_string}',
       'query-input': 'required name=search_term_string'
     }
   };
@@ -87,7 +87,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenChecker, o
         title="All India Lottery Result Today | Indian State Lottery Results & Draw Schedule"
         description="Check all India lottery results today with live winning numbers for Kerala 3 PM, Nagaland Sambad 1 PM, 6 PM, 8 PM, Sikkim, and Punjab. Cross-checked with official state gazettes."
         jsonLd={jsonLdHome}
-        url="https://myindialottery.online/"
+        url="https://www.myindialottery.online/"
       />
 
       {/* Hero Quick Search Bar */}
