@@ -396,7 +396,7 @@ export default async function handler(
     if (pathname === '/sitemap.xml') {
       const { results } = store.getAllResults({ limit: 500 });
       const states = store.getAllStates();
-      const domain = 'https://myindialottery.online';
+      const domain = 'https://www.myindialottery.online';
       const today = new Date().toISOString().split('T')[0];
 
       const staticPages = [
@@ -437,7 +437,7 @@ export default async function handler(
 
     // 15. Robots: /robots.txt
     if (pathname === '/robots.txt') {
-      const robotsContent = `User-agent: *\nAllow: /\nDisallow: /admin-ingestion\nDisallow: /api/ingestion/trigger\n\nSitemap: https://myindialottery.online/sitemap.xml\n`;
+      const robotsContent = `User-agent: *\nAllow: /\nDisallow: /admin-ingestion\nDisallow: /api/ingestion/trigger\n\nSitemap: https://www.myindialottery.online/sitemap.xml\n`;
       res.statusCode = 200;
       res.setHeader('Content-Type', 'text/plain; charset=utf-8');
       res.setHeader('Cache-Control', 'public, max-age=86400, s-maxage=86400');
