@@ -103,8 +103,8 @@ export const SEOHead: React.FC<SEOHeadProps> = ({
 
     // 7. Compute Canonical URL
     const canonicalUrl = url || (typeof window !== 'undefined'
-      ? `https://myindialottery.online${window.location.pathname}`
-      : 'https://myindialottery.online/');
+      ? `https://www.myindialottery.online${window.location.pathname}`
+      : 'https://www.myindialottery.online/');
 
     let canonical = document.querySelector('link[rel="canonical"]');
     if (!canonical) {
