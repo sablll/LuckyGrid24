@@ -61,7 +61,7 @@ export const ContactPage: React.FC = () => {
       <SEOHead
         title="Contact Us & Directorate Inquiries | My India Lottery"
         description="Get in touch with the My India Lottery editorial and archival team for inquiries, gazette corrections, or technical assistance."
-        url="https://myindialottery.online/contact"
+        url="https://www.myindialottery.online/contact"
       />
 
       <Breadcrumbs
