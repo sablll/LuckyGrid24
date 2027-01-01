@@ -96,11 +96,11 @@ export const LotterySambadOldResultPage: React.FC<LotterySambadOldResultPageProp
     '@type': 'CollectionPage',
     'name': 'Lottery Sambad Old Result Archive | Previous Draw Winning Numbers & Chart',
     'description': 'Search and download old Lottery Sambad previous results. Check past winning numbers for 1:00 PM, 6:00 PM, and 8:00 PM Dear draws by date and draw number.',
-    'url': 'https://myindialottery.online/lottery-sambad-old-result',
+    'url': 'https://www.myindialottery.online/lottery-sambad-old-result',
     'publisher': {
       '@type': 'Organization',
       'name': 'My India Lottery',
-      'url': 'https://myindialottery.online'
+      'url': 'https://www.myindialottery.online'
     }
   };
 
@@ -110,7 +110,7 @@ export const LotterySambadOldResultPage: React.FC<LotterySambadOldResultPageProp
         title="Lottery Sambad Old Result Archive | Previous Draw Chart & Gazette Download"
         description="Search past Lottery Sambad results by date and draw number. Official winning numbers archive for 1 PM, 6 PM, 8 PM Dear draws with official gazette image downloads."
         jsonLd={jsonLd}
-        url="https://myindialottery.online/lottery-sambad-old-result"
+        url="https://www.myindialottery.online/lottery-sambad-old-result"
       />
 
       <Breadcrumbs
