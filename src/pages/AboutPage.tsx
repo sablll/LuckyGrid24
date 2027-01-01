@@ -21,7 +21,7 @@ export const AboutPage: React.FC = () => {
       <SEOHead
         title="About Us & Official Source Verification | My India Lottery"
         description="Learn about My India Lottery, an independent informational website providing lottery results, draw archives, and gazette references."
-        url="https://myindialottery.online/about"
+        url="https://www.myindialottery.online/about"
       />
 
       <Breadcrumbs
